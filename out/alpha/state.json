@@ -13,19 +13,19 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "gh_query_index": 4,
+  "gh_query_index": 3,
   "gh_page": 1,
-  "last_tick_at": "2026-12-29T21:34:34Z",
-  "elapsed_sec": 3129,
-  "records": 309,
+  "last_tick_at": "2026-12-29T21:35:52Z",
+  "elapsed_sec": 3183,
+  "records": 333,
   "by_category": {
-    "credential_log": 145,
-    "high_value_secret": 134,
+    "credential_log": 162,
+    "high_value_secret": 141,
     "living_fullz": 30
   },
-  "value_usd": 8500.0,
+  "value_usd": 9054.0,
   "errors": [],
-  "iterations": 8,
+  "iterations": 9,
   "directive": {
     "worker": "alpha",
     "mode": "normal",
@@ -38,8 +38,8 @@
     },
     "priority_sources": [],
     "new_seeds": [],
-    "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-    "updated_at": "2026-12-29T21:29:25Z"
+    "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
+    "updated_at": "2026-12-29T21:32:27Z"
   },
   "last_push_ok": true,
   "last_push_at": "2026-12-29T21:31:43Z"
