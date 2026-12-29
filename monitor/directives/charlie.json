@@ -11,5 +11,5 @@
   "priority_sources": [],
   "new_seeds": [],
   "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-  "updated_at": "2026-12-29T20:52:01Z"
+  "updated_at": "2026-12-29T20:54:50Z"
 }
