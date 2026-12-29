@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T21:38:26Z",
+  "updated_at": "2026-12-29T21:38:43Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 3417,
-  "elapsed_min": 57.0,
+  "elapsed_sec": 3434,
+  "elapsed_min": 57.2,
   "total_raw": 1157,
   "total_unique_selected": 500,
   "total_value_usd": 27969.0,
@@ -277,14 +277,14 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:35:36Z",
-      "elapsed_min": 54.1,
-      "total_raw": 1041,
+      "last_tick_at": "2026-12-29T21:38:26Z",
+      "elapsed_min": 57.0,
+      "total_raw": 1157,
       "selected": 500,
-      "selected_value_usd": 9760.0,
+      "selected_value_usd": 10010.0,
       "raw_by_category": {
-        "credential_log": 224,
-        "high_value_secret": 241,
+        "credential_log": 257,
+        "high_value_secret": 324,
         "living_fullz": 246,
         "giveaway_contact": 175,
         "deceased_identity": 155
@@ -377,10 +377,10 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:35:36Z",
-      "elapsed_min": 54.1,
+      "updated_at": "2026-12-29T21:38:26Z",
+      "elapsed_min": 57.0,
       "selected": 500,
-      "value_usd": 9760.0,
+      "value_usd": 10010.0,
       "finalized": false,
       "gapfilled": false,
       "phase": "monitor"
@@ -402,7 +402,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:38:26Z"
+      "updated_at": "2026-12-29T21:38:43Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -417,7 +417,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:38:26Z"
+      "updated_at": "2026-12-29T21:38:43Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -432,7 +432,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:38:26Z"
+      "updated_at": "2026-12-29T21:38:43Z"
     },
     "social": {
       "worker": "social",
@@ -446,13 +446,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:38:26Z"
+      "updated_at": "2026-12-29T21:38:43Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "freeze",
       "freeze": true,
-      "updated_at": "2026-12-29T21:38:26Z",
+      "updated_at": "2026-12-29T21:38:43Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }
