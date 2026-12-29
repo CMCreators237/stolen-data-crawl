@@ -896,10 +896,20 @@ def git_push(worker, message, paths, branch=None, retries=5):
             if p.returncode != 0 and "nothing to commit" not in (p.stdout + p.stderr).lower():
                 pass
             subprocess.run(["git", "fetch", "origin", branch, "--depth=1"], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=60)
-            subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
+            if not branch.startswith("w/"):
+                subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
             p = subprocess.run(["git", "push", "origin", "HEAD:" + branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
             if p.returncode == 0:
                 return True
+            if branch.startswith("w/"):
+                # worker owns its branch; force push to avoid out/ state.json rebase conflicts on restart
+                subprocess.run(["git", "push", "--force", "origin", "HEAD:" + branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
+                if subprocess.run(["git", "ls-remote", "origin", "refs/heads/" + branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=30).stdout.strip():
+                    # verify local HEAD equals remote branch
+                    local = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, stdout=subprocess.PIPE, text=True).stdout.strip()
+                    remote = subprocess.run(["git", "ls-remote", "origin", "refs/heads/" + branch], cwd=ROOT, stdout=subprocess.PIPE, text=True, timeout=30).stdout.split("\t")[0].strip()
+                    if local and local == remote:
+                        return True
         except Exception:
             pass
         time.sleep(4 * (attempt + 1))
