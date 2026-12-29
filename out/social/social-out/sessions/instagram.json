@@ -1,0 +1,103 @@
+{
+  "cookies": [
+    {
+      "name": "ig_did",
+      "value": "35EE11BC-E204-4338-B484-398EEABE9594",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1830114289.760674,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "csrftoken",
+      "value": "aMSzShJvfhLWtLe9Uif8oi",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1833138290.018411,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "datr",
+      "value": "cSA0a-kzdtIL8JUbMS_0OVnQ",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1833138290.018468,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "wd",
+      "value": "390x844",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1799183096,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "dpr",
+      "value": "1",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1799183096,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "mid",
+      "value": "azQgcQAAAAHhvJwsb2--LiiVGEy8",
+      "domain": ".instagram.com",
+      "path": "/",
+      "expires": 1833138292,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.instagram.com",
+      "localStorage": [
+        {
+          "name": "chatd-deviceid",
+          "value": "d568eaca-da8d-446d-a552-38a4f9a6d685"
+        },
+        {
+          "name": "hb_timestamp",
+          "value": "1798578292811"
+        },
+        {
+          "name": "IGSession",
+          "value": "tfom14:1798580102215"
+        },
+        {
+          "name": "pigeon_state",
+          "value": "{\"lastDeviceInfoTime\":0}"
+        },
+        {
+          "name": "signal_flush_timestamp",
+          "value": "1798578292820"
+        },
+        {
+          "name": "Session",
+          "value": "3vrwq3:1798578337215"
+        },
+        {
+          "name": "map_waterfall_state",
+          "value": "443ad663-1511-43c3-85c5-0bf8bc524523|"
+        },
+        {
+          "name": "banzai:last_storage_flush",
+          "value": "1798578293640.2002"
+        }
+      ]
+    }
+  ]
+}

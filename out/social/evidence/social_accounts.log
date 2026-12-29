@@ -11,3 +11,9 @@
 [2026-12-29T21:00:19Z] twitter: mailbox daniel.whitmore.uk@mail.tm (none) vpn=FastVPN-2 216.131.116.85
 [2026-12-29T21:00:40Z] twitter: status=blocked_other otp=false avatar=false reason=signup did not yield session cookie
 [2026-12-29T21:00:40Z] waiting 240s for scheduled instagram
+[2026-12-29T21:04:45Z] VPN FastVPN-3 -> 173.255.162.123 US health=ok
+[2026-12-29T21:04:47Z] mailbox mail.gw failed for instagram: fetch failed
+[2026-12-29T21:04:49Z] mailbox guerrillamail for instagram: mayarodriguezny@guerrillamailblock.com
+[2026-12-29T21:04:49Z] instagram: mailbox mayarodriguezny@guerrillamailblock.com (guerrillamail) vpn=FastVPN-3 173.255.162.123
+[2026-12-29T21:05:06Z] instagram: status=blocked_other otp=false avatar=false reason=signup did not yield session cookie
+[2026-12-29T21:05:06Z] waiting 240s for scheduled facebook
