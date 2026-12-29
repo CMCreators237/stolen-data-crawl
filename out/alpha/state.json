@@ -13,19 +13,19 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "gh_query_index": 0,
+  "gh_query_index": 5,
   "gh_page": 2,
-  "last_tick_at": "2026-12-29T21:37:32Z",
-  "elapsed_sec": 3293,
-  "records": 383,
+  "last_tick_at": "2026-12-29T21:38:06Z",
+  "elapsed_sec": 3362,
+  "records": 408,
   "by_category": {
-    "credential_log": 163,
-    "high_value_secret": 190,
+    "credential_log": 166,
+    "high_value_secret": 212,
     "living_fullz": 30
   },
-  "value_usd": 11036.0,
+  "value_usd": 11952.0,
   "errors": [],
-  "iterations": 11,
+  "iterations": 12,
   "directive": {
     "worker": "alpha",
     "mode": "normal",
@@ -39,7 +39,7 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-    "updated_at": "2026-12-29T21:32:27Z"
+    "updated_at": "2026-12-29T21:35:36Z"
   },
   "last_push_ok": true,
   "last_push_at": "2026-12-29T21:35:57Z"
