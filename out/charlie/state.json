@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T20:54:04Z",
-  "elapsed_sec": 750,
+  "last_tick_at": "2026-12-29T20:57:00Z",
+  "elapsed_sec": 926,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,7 +23,7 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 106,
+  "iterations": 131,
   "last_push_ok": true,
   "last_push_at": "2026-12-29T20:53:57Z",
   "directive": {
@@ -39,6 +39,6 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-    "updated_at": "2026-12-29T20:51:42Z"
+    "updated_at": "2026-12-29T20:52:01Z"
   }
 }
