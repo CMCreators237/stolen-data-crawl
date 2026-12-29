@@ -13,8 +13,8 @@
     "vpn_fallback": false
   },
   "node_pid": 3141,
-  "last_tick_at": "2026-12-29T21:23:41Z",
-  "elapsed_sec": 1745,
+  "last_tick_at": "2026-12-29T21:26:37Z",
+  "elapsed_sec": 1921,
   "records": 120,
   "by_category": {
     "living_fullz": 70,
@@ -24,7 +24,7 @@
   "node_alive": true,
   "node_exit": null,
   "errors": [],
-  "iterations": 3,
+  "iterations": 4,
   "directive": {
     "worker": "social",
     "mode": "normal",
@@ -36,8 +36,8 @@
     },
     "priority_sources": [],
     "new_seeds": [],
-    "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-    "updated_at": "2026-12-29T21:19:55Z"
+    "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
+    "updated_at": "2026-12-29T21:22:58Z"
   },
   "last_push_ok": true,
   "last_push_at": "2026-12-29T21:23:36Z"

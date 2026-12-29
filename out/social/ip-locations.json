@@ -6,22 +6,22 @@
       "expected_country": "DE",
       "expected_city": "Frankfurt",
       "assigned_worker": "social",
-      "egress_ip": "69.16.145.202",
+      "egress_ip": "216.131.114.11",
       "geo": {
-        "ip": "69.16.145.202",
+        "ip": "216.131.114.11",
         "city": "Frankfurt am Main",
         "region": "Hesse",
         "country": "DE",
-        "loc": "50.0979,8.5999",
+        "loc": "50.1137,8.7119",
         "org": "AS62240 Clouvider Limited",
-        "postal": "65933",
+        "postal": "60314",
         "timezone": "Europe/Berlin",
         "readme": "https://ipinfo.io/missingauth"
       },
       "health": "ok",
       "vpn_fallback": false,
-      "connected_at": "2026-12-29T21:21:10Z",
-      "log_tail": "_best_gw result: via 10.1.0.1 dev eth0\n2026-12-29 21:21:07 TUN/TAP device tun0 opened\n2026-12-29 21:21:07 tun/tap device [tun0] opened\n2026-12-29 21:21:07 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 21:21:07 net_iface_up: set tun0 up\n2026-12-29 21:21:07 net_addr_v4_add: 172.21.86.39/23 dev tun0\n2026-12-29 21:21:07 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 21:21:07 dns up command exited with status 0\n2026-12-29 21:21:07 net_route_v4_add: 69.16.145.200/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 21:21:07 net_route_v4_add: 0.0.0.0/1 via 172.21.86.1 dev [NULL] table 0 metric -1\n2026-12-29 21:21:07 net_route_v4_add: 128.0.0.0/1 via 172.21.86.1 dev [NULL] table 0 metric -1\n2026-12-29 21:21:07 Initialization Sequence Completed\n2026-12-29 21:21:07 Data Channel: cipher 'AES-256-GCM', peer-id: 6, compression: 'stub'\n2026-12-29 21:21:07 Timers: ping 20, ping-restart 40\n2026-12-29 21:21:07 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
+      "connected_at": "2026-12-29T21:25:07Z",
+      "log_tail": "best_gw result: via 10.1.0.1 dev eth0\n2026-12-29 21:25:04 TUN/TAP device tun0 opened\n2026-12-29 21:25:04 tun/tap device [tun0] opened\n2026-12-29 21:25:04 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 21:25:04 net_iface_up: set tun0 up\n2026-12-29 21:25:04 net_addr_v4_add: 172.21.86.109/23 dev tun0\n2026-12-29 21:25:04 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 21:25:04 dns up command exited with status 0\n2026-12-29 21:25:04 net_route_v4_add: 216.131.114.9/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 21:25:04 net_route_v4_add: 0.0.0.0/1 via 172.21.86.1 dev [NULL] table 0 metric -1\n2026-12-29 21:25:04 net_route_v4_add: 128.0.0.0/1 via 172.21.86.1 dev [NULL] table 0 metric -1\n2026-12-29 21:25:04 Initialization Sequence Completed\n2026-12-29 21:25:04 Data Channel: cipher 'AES-256-GCM', peer-id: 0, compression: 'stub'\n2026-12-29 21:25:04 Timers: ping 20, ping-restart 40\n2026-12-29 21:25:04 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
     },
     "FastVPN-2": {
       "label": "FastVPN-2",
@@ -127,6 +127,13 @@
       "egress_ip": "216.131.83.49",
       "country": "US",
       "at": "2026-12-29T21:23:48Z"
+    },
+    {
+      "worker": "social",
+      "location": "FastVPN-1",
+      "egress_ip": "216.131.114.11",
+      "country": "DE",
+      "at": "2026-12-29T21:25:07Z"
     }
   ],
   "vpn_fallback": false

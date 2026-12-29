@@ -12,3 +12,12 @@
 [2026-12-29T21:22:58Z] twitter: status=blocked_other otp=false avatar=false reason=signup did not yield session cookie
 [2026-12-29T21:22:58Z] waiting 45s for scheduled instagram
 [2026-12-29T21:23:48Z] VPN FastVPN-3 -> 216.131.83.49 US health=ok
+[2026-12-29T21:23:52Z] mailbox mail.gw failed for instagram: fetch failed
+[2026-12-29T21:23:54Z] mailbox guerrillamail for instagram: mayarodriguezny@guerrillamailblock.com (attempt 1)
+[2026-12-29T21:23:54Z] instagram: mailbox mayarodriguezny@guerrillamailblock.com (guerrillamail) vpn=FastVPN-3 216.131.83.49
+[2026-12-29T21:24:16Z] instagram: status=blocked_other otp=false avatar=false reason=signup did not yield session cookie
+[2026-12-29T21:24:16Z] waiting 45s for scheduled facebook
+[2026-12-29T21:25:07Z] VPN FastVPN-1 -> 216.131.114.11 DE health=ok
+[2026-12-29T21:25:09Z] mailbox mail.gw failed for facebook: fetch failed
+[2026-12-29T21:25:11Z] mailbox guerrillamail for facebook: jonasweberberlin@guerrillamailblock.com (attempt 1)
+[2026-12-29T21:25:11Z] facebook: mailbox jonasweberberlin@guerrillamailblock.com (guerrillamail) vpn=FastVPN-1 216.131.114.11

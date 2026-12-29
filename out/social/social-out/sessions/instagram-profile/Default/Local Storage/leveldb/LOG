@@ -1,2 +1,5 @@
-2026/12/29-21:04:49.126 f0a Creating DB /home/runner/work/stolen-data-crawl/stolen-data-crawl/out/social/social-out/sessions/instagram-profile/Default/Local Storage/leveldb since it was missing.
-2026/12/29-21:04:49.137 f0a Delete type=3 #1
+2026/12/29-21:23:54.459 ded Recovering log #3
+2026/12/29-21:23:54.459 ded Level-0 table #5: started
+2026/12/29-21:23:54.461 ded Level-0 table #5: 866 bytes OK
+2026/12/29-21:23:54.583 ded Delete type=3 #2
+2026/12/29-21:23:54.583 ded Delete type=0 #3

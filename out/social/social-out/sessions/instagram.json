@@ -35,7 +35,7 @@
       "value": "390x844",
       "domain": ".instagram.com",
       "path": "/",
-      "expires": 1799183096,
+      "expires": 1799184239,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -45,7 +45,7 @@
       "value": "1",
       "domain": ".instagram.com",
       "path": "/",
-      "expires": 1799183096,
+      "expires": 1799184239,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -67,7 +67,7 @@
       "localStorage": [
         {
           "name": "chatd-deviceid",
-          "value": "d568eaca-da8d-446d-a552-38a4f9a6d685"
+          "value": "ad7cea40-7311-4c2a-acdb-7bafedc96064"
         },
         {
           "name": "hb_timestamp",
@@ -75,7 +75,7 @@
         },
         {
           "name": "IGSession",
-          "value": "tfom14:1798580102215"
+          "value": "tfom14:1798581248572"
         },
         {
           "name": "pigeon_state",
@@ -87,15 +87,15 @@
         },
         {
           "name": "Session",
-          "value": "3vrwq3:1798578337215"
-        },
-        {
-          "name": "map_waterfall_state",
-          "value": "443ad663-1511-43c3-85c5-0bf8bc524523|"
+          "value": "aqhkij:1798579483572"
         },
         {
           "name": "banzai:last_storage_flush",
           "value": "1798578293640.2002"
+        },
+        {
+          "name": "map_waterfall_state",
+          "value": "443ad663-1511-43c3-85c5-0bf8bc524523|"
         }
       ]
     }
