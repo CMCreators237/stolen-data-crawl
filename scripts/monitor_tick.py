@@ -10,7 +10,7 @@ def fetch_branches():
     subprocess.run(["git", "fetch", "origin", "main", "--depth=1"], cwd=c.ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=60)
 
 def worker_state(worker):
-    ref = "origin/main" if worker == "delta" else "w/" + worker
+    ref = "origin/main" if worker == "delta" else "origin/w/" + worker
     state = agg.read_ref_json(ref, "out/%s/state.json" % worker, {}) or {}
     hb = agg.read_ref_json(ref, "out/%s/heartbeat.json" % worker, {}) or {}
     return state, hb
