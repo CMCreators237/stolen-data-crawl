@@ -10,6 +10,6 @@
   },
   "priority_sources": [],
   "new_seeds": [],
-  "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-  "updated_at": "2026-12-29T21:10:36Z"
+  "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
+  "updated_at": "2026-12-29T21:13:45Z"
 }
