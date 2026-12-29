@@ -233,7 +233,7 @@ async function clickText(page, patterns) {
 async function hasCaptcha(page) {
   try {
     const text = (await page.locator("body").innerText({ timeout: 4000 })).toLowerCase();
-    if (/recaptcha|hcaptcha|verify you are human|are you a robot|captcha|arkose|funcaptcha/.test(text)) return true;
+    if (/verify you are human|are you a robot|prove you(?:'re| are) human|complete the security check|arkose|funcaptcha/.test(text)) return true;
     if (await page.locator('iframe[src*="captcha"], iframe[title*="captcha"], .g-recaptcha, [data-sitekey]').count()) return true;
   } catch {}
   return false;
@@ -251,7 +251,7 @@ async function fillDobSelects(page, dob) {
   const { y, m, d, monthName } = parseDob(dob);
   const sels = await page.locator("select").all();
   for (const s of sels) {
-    const name = ((await s.getAttribute("name")) || "") + " " + ((await s.getAttribute("id")) || "") + " " + ((await s.getAttribute("aria-label")) || "");
+    const name = ((await s.getAttribute("name")) || "") + " " + ((await s.getAttribute("id")) || "") + " " + ((await s.getAttribute("aria-label")) || "") + " " + ((await s.getAttribute("title")) || "");
     const low = name.toLowerCase();
     try {
       if (/(month|birthday_month|birth_month)/.test(low)) await s.selectOption({ label: monthName }).catch(() => s.selectOption(String(m)).catch(() => {}));
@@ -265,19 +265,23 @@ async function fillDobSelects(page, dob) {
 }
 
 async function signupReddit(page, persona, mb) {
-  await page.goto("https://old.reddit.com/register", { waitUntil: "domcontentloaded", timeout: 35000 });
-  await sleep(rand(1200, 2600));
-  await fillFirst(page, ["input[name=user]", "#user_reg"], persona.handle);
-  await fillFirst(page, ["input[name=email]", "#email_reg"], mb.email);
-  await fillFirst(page, ["input[name=passwd]", "#passwd_reg"], persona.password);
-  await fillFirst(page, ["input[name=passwd2]", "#passwd2_reg"], persona.password);
-  let cap = await hasCaptcha(page);
-  await clickFirst(page, ["#registerbtn", "button[type=submit]", "button:has-text('Sign Up')"]);
-  await sleep(rand(3000, 5000));
-  const cap2 = await hasCaptcha(page);
+  await page.goto("https://www.reddit.com/register/", { waitUntil: "domcontentloaded", timeout: 35000 });
+  await sleep(rand(1800, 3000));
+  await clickText(page, [/Alle akzeptieren/i, /Accept all/i, /Accept All/i]);
+  await sleep(600);
+  await fillFirst(page, ["input[name=email]", "input[type=email]", "#reg-email", "input[placeholder*='E-Mail' i]", "input[placeholder*='email' i]"], mb.email);
+  await sleep(rand(500, 1100));
+  await clickFirst(page, ["button[type=submit]", "button:has-text('Weiter')", "button:has-text('Continue')", "button:has-text('Next')"]);
+  await sleep(rand(2200, 3500));
+  await fillFirst(page, ["input[name=username]", "input[name=user]", "#reg-username", "input[placeholder*='Username' i]"], persona.handle);
+  await fillFirst(page, ["input[name=password]", "input[name=passwd]", "#reg-password", "input[type=password]"], persona.password);
+  await sleep(rand(500, 1000));
+  await clickFirst(page, ["button[type=submit]", "button:has-text('Weiter')", "button:has-text('Continue')", "button:has-text('Sign Up')", "button:has-text('Registrieren')", "#registerbtn"]);
+  await sleep(rand(4000, 6000));
+  const cap = await hasCaptcha(page);
   const cookies = await page.context().cookies();
-  const logged = cookies.some((c) => c.name === "reddit_session") || !/register/.test(page.url());
-  return { logged, captcha: cap || cap2, otp_required: false };
+  const logged = cookies.some((c) => c.name === "reddit_session") || !/register|login/.test(page.url());
+  return { logged, captcha: cap, otp_required: false };
 }
 
 async function signupTwitter(page, persona, mb) {
@@ -328,20 +332,34 @@ async function signupTwitter(page, persona, mb) {
 async function signupInstagram(page, persona, mb) {
   await page.goto("https://www.instagram.com/accounts/emailsignup/", { waitUntil: "domcontentloaded", timeout: 35000 });
   await sleep(rand(2500, 4000));
-  await fillFirst(page, ["input[name=email]", "input[aria-label='Email']"], mb.email);
-  await fillFirst(page, ["input[name=fullName]", "input[aria-label='Full Name']"], persona.display_name);
-  await fillFirst(page, ["input[name=username]", "input[aria-label='Username']"], persona.handle);
-  await fillFirst(page, ["input[name=password]", "input[aria-label='Password']"], persona.password);
-  await clickFirst(page, ["button[type=submit]", "button:has-text('Sign up')", "button:has-text('Sign Up')"]);
+  await clickText(page, [/Allow all cookies/i, /Only allow essential/i, /Accept/i]);
+  await sleep(800);
+  await clickText(page, [/Sign up with email/i, /Mit E-Mail registrieren/i, /Continue with email/i]);
+  await sleep(rand(1500, 2500));
+  await fillFirst(page, ["input[name=email]", "input[type=email]", "input[aria-label='Email']", "input[aria-label='E-Mail']"], mb.email);
+  await sleep(rand(400, 900));
+  await clickFirst(page, ["button[type=submit]", "button:has-text('Next')", "button:has-text('Weiter')", "button:has-text('Continue')"]);
+  await sleep(rand(1800, 3000));
+  await fillFirst(page, ["input[name=fullName]", "input[name=full_name]", "input[aria-label='Full name']", "input[aria-label='Full Name']", "input[placeholder*='Full name' i]"], persona.display_name);
+  await fillFirst(page, ["input[name=username]", "input[aria-label='Username']", "input[placeholder*='Username' i]"], persona.handle);
+  await fillFirst(page, ["input[name=password]", "input[type=password]", "input[aria-label='Password']"], persona.password);
+  await sleep(rand(400, 900));
+  await clickFirst(page, ["button[type=submit]", "button:has-text('Next')", "button:has-text('Weiter')", "button:has-text('Sign up')", "button:has-text('Sign Up')"]);
   await sleep(rand(3000, 4500));
-  await fillDobSelects(page, persona.dob);
-  await clickText(page, [/Next/i, /Sign up/i, /Submit/i]);
-  await sleep(rand(3500, 5500));
   let otp = null; let otpReq = false;
-  const body = await page.locator("body").innerText().catch(() => "");
-  if (/confirm|verification|code|security/i.test(body)) {
-    otpReq = true; otp = await pollOtp(mb, "instagram", 60);
-    if (otp) { await fillFirst(page, ["input[name=email_confirmation_code]", "input[aria-label*='code' i]", "input[inputmode=numeric]", "input[type=text]"], otp); await clickText(page, [/Next/i, /Confirm/i, /Submit/i]); await sleep(3500); }
+  for (let step = 0; step < 3; step++) {
+    const body = await page.locator("body").innerText().catch(() => "");
+    if (/confirm|verification|security code|bestätigungscode/i.test(body)) {
+      otpReq = true; otp = await pollOtp(mb, "instagram", 75);
+      if (otp) { await fillFirst(page, ["input[name=email_confirmation_code]", "input[aria-label*='code' i]", "input[inputmode=numeric]", "input[type=text]", "input[type=tel]"], otp); await clickText(page, [/Next/i, /Weiter/i, /Confirm/i, /Submit/i]); await sleep(3500); continue; }
+    }
+    if (/birthday|birth date|Geburtsdatum|date of birth/i.test(body)) {
+      await fillDobSelects(page, persona.dob);
+      await clickText(page, [/Next/i, /Weiter/i, /Sign up/i, /Submit/i]);
+      await sleep(3000);
+      continue;
+    }
+    break;
   }
   const cookies = await page.context().cookies();
   const logged = cookies.some((c) => c.name === "sessionid");
@@ -482,7 +500,7 @@ async function main() {
     const scheduleMin = Number((socialCfg.signup_schedule_min || {})[persona.platform] || 0);
     const targetMs = START + scheduleMin * 60 * 1000;
     if (targetMs > Date.now() && targetMs < DEADLINE - 240000) {
-      const waitMs = Math.min(targetMs - Date.now(), 240000);
+      const waitMs = Math.min(targetMs - Date.now(), 120000);
       shLog(`waiting ${Math.round(waitMs / 1000)}s for scheduled ${persona.platform}`);
       await sleep(waitMs);
     }
@@ -554,7 +572,7 @@ async function main() {
           account.status = "blocked_other";
           account.reason = "signup did not yield session cookie";
         }
-        await screenshot(page, `${persona.platform}-signup-${persona.status}`);
+        await screenshot(page, `${persona.platform}-signup-${account.status}`);
         if (account.status === "active") {
           const up = await withTimeout(uploadAvatarAndBio(page, persona, persona.platform), 90000, persona.platform + "-avatar").catch((e) => ({ uploaded: false, bioSet: false, err: String(e.message).slice(0, 100) }));
           account.avatar_uploaded = !!up.uploaded;
