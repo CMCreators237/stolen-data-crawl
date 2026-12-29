@@ -12,5 +12,36 @@
     "country": "GB",
     "health": "ok",
     "vpn_fallback": false
+  },
+  "pastebin_done": true,
+  "pastes_done": true,
+  "gh_query_index": 1,
+  "gh_page": 1,
+  "last_tick_at": "2026-12-29T21:23:48Z",
+  "elapsed_sec": 308,
+  "records": 180,
+  "by_category": {
+    "giveaway_contact": 50,
+    "living_fullz": 48,
+    "credential_log": 30,
+    "high_value_secret": 52
+  },
+  "value_usd": 3950.0,
+  "errors": [],
+  "iterations": 2,
+  "directive": {
+    "worker": "bravo",
+    "mode": "normal",
+    "freeze": false,
+    "quota_targets": {
+      "credential_log": 20,
+      "living_fullz": 40,
+      "giveaway_contact": 40,
+      "target_value_usd": 1360
+    },
+    "priority_sources": [],
+    "new_seeds": [],
+    "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
+    "updated_at": "2026-12-29T21:19:55Z"
   }
 }
