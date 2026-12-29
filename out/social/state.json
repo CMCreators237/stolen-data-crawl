@@ -1,0 +1,25 @@
+{
+  "worker": "social",
+  "campaign_id": "sdc-500-20261229",
+  "started_at": "2026-12-29T20:54:36Z",
+  "end_at": "2026-12-29T21:54:36Z",
+  "resume": true,
+  "role": "social_accounts+scrape",
+  "initial_vpn": {
+    "label": "FastVPN-1",
+    "egress_ip": "216.131.114.22",
+    "country": "DE",
+    "health": "ok",
+    "vpn_fallback": false
+  },
+  "node_pid": 3309,
+  "last_tick_at": "2026-12-29T20:54:42Z",
+  "elapsed_sec": 6,
+  "records": 0,
+  "by_category": {},
+  "value_usd": 0.0,
+  "node_alive": true,
+  "node_exit": null,
+  "errors": [],
+  "iterations": 1
+}
