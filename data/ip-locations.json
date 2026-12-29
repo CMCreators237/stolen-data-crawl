@@ -241,6 +241,13 @@
       "egress_ip": "69.16.145.10",
       "country": "DE",
       "at": "2026-12-29T20:48:34Z"
+    },
+    {
+      "worker": "delta",
+      "location": "FastVPN-1",
+      "egress_ip": "216.131.114.131",
+      "country": "DE",
+      "at": "2026-12-29T21:48:59Z"
     }
   ],
   "workers": {

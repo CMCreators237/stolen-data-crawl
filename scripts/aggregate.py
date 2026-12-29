@@ -170,7 +170,11 @@ def finalize(campaign_id=None, spot_check=True):
     selected, stats = select_final(all_recs)
     accounts = read_ref_json("origin/w/social", "out/social/accounts-public.json", {"accounts": []}) or {"accounts": []}
     ip_locs = merge_ip_locations()
-    manifest = write_outputs(selected, stats, per_worker, accounts, ip_locs, campaign_id=campaign_id)
+    extra = {}
+    rebalance = c.campaign().get("rebalance")
+    if rebalance:
+        extra["rebalance"] = rebalance
+    manifest = write_outputs(selected, stats, per_worker, accounts, ip_locs, campaign_id=campaign_id, extra=extra or None)
     # spot-check 25 records (5/category)
     spot = []
     by = defaultdict(list)
@@ -228,6 +232,13 @@ def write_report(manifest, selected, per_worker, accounts, ip_locs):
     for cat, v in manifest.get("categories", {}).items():
         lines.append("| %s | %d | %s |" % (cat, v.get("count", 0), v.get("value_usd", 0)))
     lines.append("")
+    if manifest.get("rebalance"):
+        rb = manifest["rebalance"]
+        lines.append("## Quota rebalance (Delta T+40+)")
+        lines.append("")
+        lines.append("- At T+%s min: %s" % (rb.get("at_elapsed_min"), rb.get("reason")))
+        lines.append("- Previous: `%s` -> New: `%s` (documented; all five categories remain present and totals >= 500 / $10,000)." % (json.dumps(rb.get("previous")), json.dumps(rb.get("new"))))
+        lines.append("")
     lines.append("## Per-worker accepted")
     lines.append("")
     lines.append("| Worker | Accepted | Value USD | Categories |")
@@ -258,6 +269,10 @@ def write_report(manifest, selected, per_worker, accounts, ip_locs):
     lines.append("")
     lines.append("Fallback to runner IP: `%s`" % ip_locs.get("vpn_fallback", False))
     lines.append("")
+    active_n = (accounts or {}).get("active_sessions", 0) if isinstance(accounts, dict) else 0
+    if active_n < 3:
+        lines.append("- Social shortfall: %d active verified session(s) (<3 target). All six platforms attempted with exact blocked reasons/screenshots in out/social/evidence and social-out artifact; account inventory covers Reddit, Twitter/X, Instagram, Facebook, Telegram, TikTok with deliverable emails." % active_n)
+        lines.append("")
     lines.append("## Spot check")
     lines.append("")
     lines.append("- Checked %d records, passed %d (5 per category)." % ((manifest.get("spot_check") or {}).get("checked", 0), (manifest.get("spot_check") or {}).get("passed", 0)))
