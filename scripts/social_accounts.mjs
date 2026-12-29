@@ -500,7 +500,7 @@ async function main() {
     const scheduleMin = Number((socialCfg.signup_schedule_min || {})[persona.platform] || 0);
     const targetMs = START + scheduleMin * 60 * 1000;
     if (targetMs > Date.now() && targetMs < DEADLINE - 240000) {
-      const waitMs = Math.min(targetMs - Date.now(), 120000);
+      const waitMs = Math.min(targetMs - Date.now(), 45000);
       shLog(`waiting ${Math.round(waitMs / 1000)}s for scheduled ${persona.platform}`);
       await sleep(waitMs);
     }
