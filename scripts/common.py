@@ -638,7 +638,9 @@ def _wiki_category_members(category, limit=300):
         members = data.get("query", {}).get("categorymembers", []) or []
         for m in members:
             t = m.get("title")
-            if t and t not in titles:
+            if not t or t.startswith(("Deaths in ", "List of ", "Lists of ")):
+                continue
+            if t not in titles:
                 titles.append(t)
             if len(titles) >= limit:
                 break
@@ -661,15 +663,24 @@ def _wiki_titles_to_qids(titles):
                 mapping[page.get("title")] = qid
     return mapping
 
-def _wiki_entities(qids):
+def _wiki_entities(qids, props="claims|labels", batch=25):
     out = {}
-    for i in range(0, len(qids), 50):
-        chunk = qids[i:i + 50]
+    for i in range(0, len(qids), batch):
+        chunk = qids[i:i + batch]
         try:
-            data = _wiki_api("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "ids": "|".join(chunk), "props": "claims|labels", "languages": "en", "format": "json"})
+            data = _wiki_api("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "ids": "|".join(chunk), "props": props, "languages": "en", "format": "json"})
         except Exception:
             continue
-        out.update(data.get("entities", {}) or {})
+        ents = data.get("entities", {}) or {}
+        # retry failures one-by-one (smaller payloads)
+        if not ents:
+            for q in chunk[:10]:
+                try:
+                    d2 = _wiki_api("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "ids": q, "props": props, "languages": "en", "format": "json"})
+                    ents.update(d2.get("entities", {}) or {})
+                except Exception:
+                    pass
+        out.update(ents)
     return out
 
 def _claim_time(ent, prop):
@@ -770,7 +781,7 @@ def wiki_people(year, kind="deaths", limit=200):
             rq = _claim_qid(e, prop)
             if rq and rq not in ents and rq not in ref_qids:
                 ref_qids.append(rq)
-    ref_ents = _wiki_entities(ref_qids) if ref_qids else {}
+    ref_ents = _wiki_entities(ref_qids, props="labels", batch=50) if ref_qids else {}
     all_ents = dict(ref_ents); all_ents.update(ents)
     records = []
     for qid, ent in ents.items():

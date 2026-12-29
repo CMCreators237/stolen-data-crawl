@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import os, sys, json, time, argparse, subprocess
+import os, sys, json, time, argparse, subprocess, threading
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts"))
 import common as c
 import monitor_tick
@@ -34,12 +34,25 @@ def main():
     end_epoch = start_epoch + args.duration
     if end_epoch < now + 60:
         end_epoch = now + 600
-    state.update({"worker": "delta", "campaign_id": args.campaign or c.campaign().get("campaign_id"), "started_at": started_at, "end_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(end_epoch)), "resume": args.resume, "t0_epoch": state.get("t0_epoch", start_epoch)})
+    state.update({"worker": "delta", "campaign_id": args.campaign or c.campaign().get("campaign_id"), "started_at": started_at, "end_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(end_epoch)), "resume": args.resume, "t0_epoch": state.get("t0_epoch", start_epoch), "phase": "starting"})
+    c.write_json(state_path, state)
+    c.write_json(os.path.join(OUTDIR, "heartbeat.json"), {"worker": "delta", "updated_at": c.now_iso(), "phase": "starting", "vpn": None})
+    stop_push = threading.Event()
+    def bg_push():
+        first = True
+        while not stop_push.wait(25 if first else 180):
+            first = False
+            try:
+                c.git_push("delta", "delta: heartbeat T+%.1f raw=%s selected=%s $%s" % (state.get("elapsed_min") or 0, state.get("total_raw"), state.get("selected"), state.get("selected_value_usd")), ["monitor", "data", "reports", "out/delta"], branch="main", retries=2)
+            except Exception:
+                pass
+    threading.Thread(target=bg_push, daemon=True).start()
     try:
         v = vpn.connect_worker("delta", os.path.join(OUTDIR, "ip-locations.json"), allow_fallback=True)
     except Exception as e:
         v = {"label": "runner", "health": "vpn_error", "error": str(e)[:300], "vpn_fallback": True}
     state["vpn"] = {"label": v.get("label"), "egress_ip": v.get("egress_ip"), "country": (v.get("geo") or {}).get("country"), "health": v.get("health"), "vpn_fallback": v.get("vpn_fallback", False)}
+    state["phase"] = "monitor"
     c.write_json(state_path, state)
     last_push = time.time(); last_tick = 0; gapfilled = False; finalized = False; errors = []
     while True:
@@ -89,6 +102,7 @@ def main():
             except Exception:
                 pass
         time.sleep(5)
+    stop_push.set()
     state["finished_at"] = c.now_iso()
     c.write_json(state_path, state)
     for _ in range(5):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import os, sys, json, time, subprocess, traceback
+import os, sys, json, time, subprocess, traceback, threading
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts"))
 import common as c
 import submit
@@ -49,6 +49,19 @@ def main():
         v = {"label": "runner", "health": "vpn_error", "error": str(e)[:300], "vpn_fallback": True}
     state["initial_vpn"] = {"label": v.get("label"), "egress_ip": v.get("egress_ip"), "country": (v.get("geo") or {}).get("country"), "health": v.get("health"), "vpn_fallback": v.get("vpn_fallback", False)}
     c.write_json(state_path, state)
+    stop_push = threading.Event()
+    def bg_push():
+        first = True
+        while not stop_push.wait(25 if first else 180):
+            first = False
+            try:
+                count, by, val = counts()
+                elapsed = int(time.time() - start_epoch)
+                c.write_json(os.path.join(OUTDIR, "heartbeat.json"), {"worker": "social", "updated_at": c.now_iso(), "elapsed_sec": elapsed, "records": count, "by_category": by, "value_usd": val, "phase": "social", "vpn": state.get("initial_vpn")})
+                c.git_push("social", "social: heartbeat %d records $%s at T+%ds" % (count, val, elapsed), ["out/social"], branch="w/social", retries=2)
+            except Exception:
+                pass
+    threading.Thread(target=bg_push, daemon=True).start()
     # Start Playwright social accounts in background
     env = dict(os.environ)
     env["SOCIAL_DURATION_SEC"] = str(max(300, int(end_epoch - time.time() - 240)))
@@ -116,6 +129,7 @@ def main():
             except Exception: node.kill()
     try: node_log.close()
     except Exception: pass
+    stop_push.set()
     count, by, val = counts()
     state.update({"finished_at": c.now_iso(), "final_records": count, "final_by_category": by, "final_value_usd": val, "node_exit": node.poll()})
     c.write_json(state_path, state)
