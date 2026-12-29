@@ -1,0 +1,14 @@
+{
+  "locations": {},
+  "assignments": [
+    {
+      "worker": "charlie",
+      "location": "runner",
+      "egress_ip": "20.29.38.5",
+      "country": "US",
+      "vpn_fallback": true,
+      "at": "2026-12-29T19:56:22Z"
+    }
+  ],
+  "vpn_fallback": true
+}

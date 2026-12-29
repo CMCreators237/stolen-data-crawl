@@ -1,0 +1,24 @@
+{
+  "worker": "charlie",
+  "campaign_id": "sdc-500-20261229",
+  "started_at": "2026-12-29T19:55:36Z",
+  "end_at": "2026-12-29T20:55:36Z",
+  "resume": false,
+  "pid": 3097,
+  "vpn": {
+    "label": "runner",
+    "egress_ip": "20.29.38.5",
+    "country": "US",
+    "health": "fallback_runner_ip",
+    "vpn_fallback": true
+  },
+  "last_tick_at": "2026-12-29T20:13:28Z",
+  "elapsed_sec": 1067,
+  "records": 25,
+  "by_category": {
+    "giveaway_contact": 25
+  },
+  "value_usd": 200.0,
+  "errors": [],
+  "iterations": 2
+}
