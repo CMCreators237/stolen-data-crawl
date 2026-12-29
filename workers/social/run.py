@@ -95,10 +95,10 @@ def main():
         c.write_json(state_path, state)
         c.write_json(os.path.join(OUTDIR, "heartbeat.json"), {"worker": "social", "updated_at": c.now_iso(), "elapsed_sec": elapsed, "records": count, "by_category": by, "value_usd": val, "phase": "social", "node_alive": node_alive, "vpn": state.get("initial_vpn")})
         # living fullz first (fast QLever/Wikidata), bounded timeout
-        if by.get("living_fullz", 0) < 22 and not phase_done["living"]:
+        if by.get("living_fullz", 0) < 40 and not phase_done["living"]:
             try:
-                recs = with_timeout(150, crawl_living.collect_living, "social", 1990, limit=25)
-                added = crawl_living.submit_records("social", recs, limit=25)
+                recs = with_timeout(150, crawl_living.collect_living, "social", 1990, limit=45)
+                added = crawl_living.submit_records("social", recs, limit=45)
                 if added == 0:
                     phase_done["living"] = True
             except Exception as e:
@@ -117,10 +117,10 @@ def main():
                 errors = errors[-10:]
                 phase_done["give"] = True
         count, by, val = counts()
-        if count < 60:
+        if count < 130:
             try:
-                recs = with_timeout(120, crawl_telegram.collect, "social", limit=20, cache_dir=CACHE)
-                crawl_telegram.submit_records("social", recs, limit=20)
+                recs = with_timeout(120, crawl_telegram.collect, "social", limit=40, cache_dir=CACHE)
+                crawl_telegram.submit_records("social", recs, limit=40)
             except Exception as e:
                 errors.append({"at": c.now_iso(), "error": "telegram: " + (str(e) + " " + traceback.format_exc()[:150])[:300]})
                 errors = errors[-10:]
