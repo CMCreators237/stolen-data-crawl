@@ -22,7 +22,6 @@ on:
         default: false
 permissions:
   contents: write
-  actions: read
   actions: write
 concurrency:
   group: crawl-${{ inputs.worker }}
