@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T21:41:51Z",
+  "updated_at": "2026-12-29T21:44:40Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 3622,
-  "elapsed_min": 60.4,
+  "elapsed_sec": 3791,
+  "elapsed_min": 63.2,
   "total_raw": 1322,
   "total_unique_selected": 500,
   "total_value_usd": 33185.0,
@@ -293,8 +293,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:41:33Z",
-      "elapsed_min": 60.1,
+      "last_tick_at": "2026-12-29T21:41:51Z",
+      "elapsed_min": 60.4,
       "total_raw": 1322,
       "selected": 500,
       "selected_value_usd": 9990.0,
@@ -393,8 +393,8 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:41:33Z",
-      "elapsed_min": 60.1,
+      "updated_at": "2026-12-29T21:41:51Z",
+      "elapsed_min": 60.4,
       "selected": 500,
       "value_usd": 9990.0,
       "finalized": false,
@@ -418,7 +418,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:41:51Z"
+      "updated_at": "2026-12-29T21:44:40Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -433,7 +433,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:41:51Z"
+      "updated_at": "2026-12-29T21:44:40Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -448,7 +448,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:41:51Z"
+      "updated_at": "2026-12-29T21:44:40Z"
     },
     "social": {
       "worker": "social",
@@ -462,13 +462,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:41:51Z"
+      "updated_at": "2026-12-29T21:44:40Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "freeze",
       "freeze": true,
-      "updated_at": "2026-12-29T21:41:51Z",
+      "updated_at": "2026-12-29T21:44:40Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }

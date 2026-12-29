@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:41:51Z",
-  "elapsed_min": 60.4,
+  "last_tick_at": "2026-12-29T21:44:40Z",
+  "elapsed_min": 63.2,
   "total_raw": 1322,
   "selected": 500,
   "selected_value_usd": 9990.0,
@@ -26,5 +26,8 @@
     "deceased_identity": 155
   },
   "errors": [],
-  "last_push_ok": true
+  "last_push_ok": true,
+  "finalized_at": "2026-12-29T21:43:31Z",
+  "final_total": 500,
+  "final_value_usd": 9990.0
 }

@@ -1,0 +1,289 @@
+{
+  "campaign_id": "sdc-500-20261229",
+  "generated_at": "2026-12-29T21:43:31Z",
+  "total_records": 500,
+  "unique_records": 500,
+  "total_value_usd": 9990.0,
+  "meets_500": true,
+  "meets_10k": false,
+  "categories": {
+    "deceased_identity": {
+      "count": 120,
+      "value_usd": 3000.0
+    },
+    "living_fullz": {
+      "count": 120,
+      "value_usd": 2400.0
+    },
+    "credential_log": {
+      "count": 120,
+      "value_usd": 1440.0
+    },
+    "giveaway_contact": {
+      "count": 100,
+      "value_usd": 800.0
+    },
+    "high_value_secret": {
+      "count": 40,
+      "value_usd": 2350.0
+    }
+  },
+  "validation": {
+    "available_valid": 1047,
+    "invalid": 0,
+    "duplicates": 275,
+    "selected_by_category": {
+      "deceased_identity": 120,
+      "living_fullz": 120,
+      "credential_log": 120,
+      "giveaway_contact": 100,
+      "high_value_secret": 40
+    },
+    "selected_total": 500,
+    "total_value_usd": 9990.0,
+    "available_by_category": {
+      "high_value_secret": 353,
+      "deceased_identity": 136,
+      "living_fullz": 198,
+      "credential_log": 246,
+      "giveaway_contact": 114
+    }
+  },
+  "source_yield": {
+    "wikidata": 237,
+    "github": 163,
+    "social": 100
+  },
+  "records_sha256": "775c71ab78bb7dd01cc5a7e938f46610a14c08fe0488618e249969330b70449a",
+  "records_file": "data/accepted/records.jsonl",
+  "per_worker": {
+    "alpha": {
+      "accepted": 454,
+      "value_usd": 13234.0,
+      "categories": {
+        "credential_log": 187,
+        "high_value_secret": 237,
+        "living_fullz": 30
+      }
+    },
+    "bravo": {
+      "accepted": 299,
+      "value_usd": 7884.0,
+      "categories": {
+        "giveaway_contact": 50,
+        "living_fullz": 48,
+        "credential_log": 77,
+        "high_value_secret": 124
+      }
+    },
+    "charlie": {
+      "accepted": 185,
+      "value_usd": 4075.0,
+      "categories": {
+        "giveaway_contact": 25,
+        "deceased_identity": 135,
+        "living_fullz": 25
+      }
+    },
+    "social": {
+      "accepted": 120,
+      "value_usd": 1800.0,
+      "categories": {
+        "living_fullz": 70,
+        "giveaway_contact": 50
+      }
+    },
+    "delta": {
+      "accepted": 264,
+      "value_usd": 6192.0,
+      "categories": {
+        "living_fullz": 73,
+        "credential_log": 61,
+        "high_value_secret": 60,
+        "deceased_identity": 20,
+        "giveaway_contact": 50
+      }
+    }
+  },
+  "spot_check": {
+    "checked": 25,
+    "passed": 25,
+    "items": [
+      {
+        "id": "b55be5cc870b01d2",
+        "category": "deceased_identity",
+        "primary_key": "julián herranz casado|2026-12-29",
+        "source": "https://www.wikidata.org/wiki/Q711525",
+        "validation": "pass"
+      },
+      {
+        "id": "fd0b16b7a6cb6159",
+        "category": "deceased_identity",
+        "primary_key": "sitara begum|2026-12-29",
+        "source": "https://www.wikidata.org/wiki/Q13060022",
+        "validation": "pass"
+      },
+      {
+        "id": "84ddb7f522e70a5c",
+        "category": "deceased_identity",
+        "primary_key": "tatyana markhel|2026-12-29",
+        "source": "https://www.wikidata.org/wiki/Q4283065",
+        "validation": "pass"
+      },
+      {
+        "id": "fbc464ecfaadffe6",
+        "category": "deceased_identity",
+        "primary_key": "vadim sharifijanov|2026-12-29",
+        "source": "https://www.wikidata.org/wiki/Q504561",
+        "validation": "pass"
+      },
+      {
+        "id": "c050275a27fed1d8",
+        "category": "deceased_identity",
+        "primary_key": "joseph menconi|2026-12-29",
+        "source": "https://www.wikidata.org/wiki/Q3185357",
+        "validation": "pass"
+      },
+      {
+        "id": "e61d2810862eefb7",
+        "category": "living_fullz",
+        "primary_key": "omar abdelqader|1988-11-26",
+        "source": "https://raw.githubusercontent.com/Seller4ds/Fullz-dumps-combo-cc-vclub-/HEAD/Dump.txt",
+        "validation": "pass"
+      },
+      {
+        "id": "6ca15db1acf9b9e4",
+        "category": "living_fullz",
+        "primary_key": "mahmoud abdeljabar|1983-06-08",
+        "source": "https://raw.githubusercontent.com/Seller4ds/Fullz-dumps-combo-cc-vclub-/HEAD/Dump.txt",
+        "validation": "pass"
+      },
+      {
+        "id": "3e9098fdec185da3",
+        "category": "living_fullz",
+        "primary_key": "sanad jbara|1996-08-03",
+        "source": "https://raw.githubusercontent.com/Seller4ds/Fullz-dumps-combo-cc-vclub-/HEAD/Dump.txt",
+        "validation": "pass"
+      },
+      {
+        "id": "27d1037a4bfbc775",
+        "category": "living_fullz",
+        "primary_key": "ulrike adeberg|1970-12-29",
+        "source": "https://www.wikidata.org/wiki/Q152317",
+        "validation": "pass"
+      },
+      {
+        "id": "9d49bfdeec4feef6",
+        "category": "living_fullz",
+        "primary_key": "ronny ackermann|1977-05-16",
+        "source": "https://www.wikidata.org/wiki/Q61278",
+        "validation": "pass"
+      },
+      {
+        "id": "31048f8159e5897a",
+        "category": "credential_log",
+        "primary_key": "root|db.mysql-service",
+        "source": "https://github.com/baijunyao/laravel-bjyblog/blob/a79d4935d591b1de137612d691781b286e017282/.env.k8s",
+        "validation": "pass"
+      },
+      {
+        "id": "e416d0d451519038",
+        "category": "credential_log",
+        "primary_key": "crlibre-api-username|db.localhost",
+        "source": "https://github.com/CRLibre/API_Hacienda/blob/28a080a9391875d6681e63b93e75108852633d3f/ejemplo.env.txt",
+        "validation": "pass"
+      },
+      {
+        "id": "9a7f75f684aef39f",
+        "category": "credential_log",
+        "primary_key": "pyrodactyluser|db.127.0.0.1",
+        "source": "https://github.com/pyrohost/pyrodactyl/blob/b79403619ec79c9581183ec2c71f07cf867973b0/.env.nix",
+        "validation": "pass"
+      },
+      {
+        "id": "02a2466f0803475f",
+        "category": "credential_log",
+        "primary_key": "template|db.localhost",
+        "source": "https://github.com/krgamestudios/MERN-template/blob/21f1eac5548115eba9464bd84a6f2fb1830919ad/.envdev",
+        "validation": "pass"
+      },
+      {
+        "id": "6196ed6bd6ff5d40",
+        "category": "credential_log",
+        "primary_key": "db_user|db.localhost",
+        "source": "https://github.com/choras-org/CHORAS/blob/82ee838f062f21f9f80bedb6a7cdac08cf148c4f/.env.db",
+        "validation": "pass"
+      },
+      {
+        "id": "515a9cfa51f1b7cd",
+        "category": "giveaway_contact",
+        "primary_key": "u/trancelifeus|3dwithus 10 years anniversary giveaway: 5 winners - snapmaker artisan 3-in-1 machine • revopoint pop 3 plus 3d scanner •",
+        "source": "https://www.reddit.com/r/giveaways/comments/1mpbfqq/3dwithus_10_years_anniversary_giveaway_5_winners/",
+        "validation": "pass"
+      },
+      {
+        "id": "050136a7388e8b7a",
+        "category": "giveaway_contact",
+        "primary_key": "u/darla412|win a $250 amazon gift card {??} (9/5/2025)",
+        "source": "https://www.reddit.com/r/giveaways/comments/1mpas29/win_a_250_amazon_gift_card_952025/",
+        "validation": "pass"
+      },
+      {
+        "id": "67c35f8ddf429d45",
+        "category": "giveaway_contact",
+        "primary_key": "u/darla412|win 10 paperbacks + a $250 amazon gift card {??} (9/5/2025)",
+        "source": "https://www.reddit.com/r/giveaways/comments/1mparyc/win_10_paperbacks_a_250_amazon_gift_card_952025/",
+        "validation": "pass"
+      },
+      {
+        "id": "f95029e8f2880072",
+        "category": "giveaway_contact",
+        "primary_key": "u/sweet_olive_817|2 concert tickets & 2 lenovo earbud sets giveaway",
+        "source": "https://www.reddit.com/r/giveaways/comments/1mpaqpu/2_concert_tickets_2_lenovo_earbud_sets_giveaway/",
+        "validation": "pass"
+      },
+      {
+        "id": "c8eef4ba71827e87",
+        "category": "giveaway_contact",
+        "primary_key": "u/puppylover77|lafco fruity fragrances collection giveaway ($225 value) {us} (08/31/2025)",
+        "source": "https://www.reddit.com/r/giveaways/comments/1mpaluf/lafco_fruity_fragrances_collection_giveaway_225/",
+        "validation": "pass"
+      },
+      {
+        "id": "a4b6189ffe11d976",
+        "category": "high_value_secret",
+        "primary_key": "private_key:c90ba7aefd59636a",
+        "source": "https://github.com/dspereira/42Cursus-transcendence/blob/6d038c7fc77c3939534d1f10263614e9b221bd9b/env.md",
+        "validation": "pass"
+      },
+      {
+        "id": "07fa570dcf40f950",
+        "category": "high_value_secret",
+        "primary_key": "private_key:d321fbffc5a982f3",
+        "source": "https://github.com/demoiselle/framework-documentation/blob/4d78b9261bdc49f9c1ac3f592b4c2461cda4d668/jwt.md",
+        "validation": "pass"
+      },
+      {
+        "id": "2a96a9c3da12a97b",
+        "category": "high_value_secret",
+        "primary_key": "private_key:024112f7ad5e5e5d",
+        "source": "https://github.com/demoiselle/framework-documentation/blob/4d78b9261bdc49f9c1ac3f592b4c2461cda4d668/jwt.md",
+        "validation": "pass"
+      },
+      {
+        "id": "563c4e7089def1d6",
+        "category": "high_value_secret",
+        "primary_key": "private_key:670f289946f2a3ef",
+        "source": "https://github.com/winlibs/libssh2/blob/7817741ff29d52165b0e8c157acbe4c0ec582117/NEWS",
+        "validation": "pass"
+      },
+      {
+        "id": "c8ff718699020ceb",
+        "category": "high_value_secret",
+        "primary_key": "private_key:1670d3dc8115801e",
+        "source": "https://github.com/MopLand/notes/blob/c671c3a22c140c6448faec2ae8927b950d113cdf/ssh.md",
+        "validation": "pass"
+      }
+    ]
+  }
+}
