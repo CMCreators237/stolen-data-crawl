@@ -13,19 +13,19 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "gh_query_index": 4,
-  "gh_page": 1,
-  "last_tick_at": "2026-12-29T21:31:03Z",
-  "elapsed_sec": 2919,
-  "records": 209,
+  "gh_query_index": 5,
+  "gh_page": 2,
+  "last_tick_at": "2026-12-29T21:31:36Z",
+  "elapsed_sec": 2970,
+  "records": 234,
   "by_category": {
-    "credential_log": 105,
-    "high_value_secret": 74,
+    "credential_log": 115,
+    "high_value_secret": 89,
     "living_fullz": 30
   },
-  "value_usd": 5280.0,
+  "value_usd": 6000.0,
   "errors": [],
-  "iterations": 4,
+  "iterations": 5,
   "directive": {
     "worker": "alpha",
     "mode": "normal",

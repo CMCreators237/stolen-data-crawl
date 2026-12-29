@@ -1,14 +1,14 @@
 {
   "worker": "alpha",
-  "updated_at": "2026-12-29T21:31:17Z",
-  "elapsed_sec": 2982,
-  "records": 209,
+  "updated_at": "2026-12-29T21:31:36Z",
+  "elapsed_sec": 2970,
+  "records": 234,
   "by_category": {
-    "credential_log": 105,
-    "high_value_secret": 74,
+    "credential_log": 115,
+    "high_value_secret": 89,
     "living_fullz": 30
   },
-  "value_usd": 5280.0,
+  "value_usd": 6000.0,
   "vpn": {
     "label": "FastVPN-1",
     "egress_ip": "216.131.114.118",
