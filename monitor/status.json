@@ -1,52 +1,48 @@
 {
-  "updated_at": "2026-12-29T21:16:55Z",
+  "updated_at": "2026-12-29T21:19:55Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 2126,
-  "elapsed_min": 35.4,
-  "total_raw": 554,
-  "total_unique_selected": 500,
-  "total_value_usd": 10875.0,
-  "selected_value_usd": 9936.0,
+  "elapsed_sec": 2306,
+  "elapsed_min": 38.4,
+  "total_raw": 414,
+  "total_unique_selected": 373,
+  "total_value_usd": 8011.0,
+  "selected_value_usd": 7176.0,
   "raw_by_category": {
-    "credential_log": 100,
-    "high_value_secret": 51,
-    "giveaway_contact": 125,
-    "living_fullz": 123,
+    "credential_log": 83,
+    "high_value_secret": 16,
+    "living_fullz": 85,
+    "giveaway_contact": 75,
     "deceased_identity": 155
   },
   "available_by_category": {
-    "high_value_secret": 48,
+    "high_value_secret": 13,
     "deceased_identity": 136,
-    "living_fullz": 123,
-    "credential_log": 83,
-    "giveaway_contact": 114
+    "credential_log": 66,
+    "living_fullz": 85,
+    "giveaway_contact": 73
   },
   "selected_by_category": {
     "deceased_identity": 120,
-    "living_fullz": 120,
-    "credential_log": 83,
-    "giveaway_contact": 100,
-    "high_value_secret": 40
+    "living_fullz": 85,
+    "credential_log": 66,
+    "giveaway_contact": 73,
+    "high_value_secret": 13
   },
   "per_worker": {
     "alpha": {
-      "raw": 55,
-      "value": 812.0,
+      "raw": 94,
+      "value": 1792.0,
       "categories": {
-        "credential_log": 51,
-        "high_value_secret": 4
+        "credential_log": 66,
+        "high_value_secret": 13,
+        "living_fullz": 15
       }
     },
     "bravo": {
-      "raw": 179,
-      "value": 3844.0,
-      "categories": {
-        "giveaway_contact": 50,
-        "living_fullz": 53,
-        "credential_log": 32,
-        "high_value_secret": 44
-      }
+      "raw": 0,
+      "value": 0,
+      "categories": {}
     },
     "charlie": {
       "raw": 185,
@@ -83,11 +79,11 @@
       "started_at": "2026-12-29T20:41:35Z",
       "end_at": "2026-12-29T21:41:35Z",
       "resume": true,
-      "pid": 2620,
+      "pid": 2836,
       "phase": "collect",
       "vpn": {
         "label": "FastVPN-1",
-        "egress_ip": "216.131.114.166",
+        "egress_ip": "69.16.145.214",
         "country": "DE",
         "health": "ok",
         "vpn_fallback": false
@@ -96,50 +92,17 @@
     "bravo": {
       "worker": "bravo",
       "campaign_id": "sdc-500-20261229",
-      "started_at": "2026-12-29T20:41:55Z",
-      "end_at": "2026-12-29T21:41:55Z",
-      "resume": false,
-      "pid": 3545,
+      "started_at": "2026-12-29T21:17:46Z",
+      "end_at": "2026-12-29T22:17:46Z",
+      "resume": true,
+      "pid": 2625,
       "phase": "collect",
       "vpn": {
         "label": "FastVPN-2",
-        "egress_ip": "216.131.116.103",
+        "egress_ip": "216.131.116.72",
         "country": "GB",
         "health": "ok",
         "vpn_fallback": false
-      },
-      "pastebin_done": true,
-      "pastes_done": true,
-      "gh_query_index": 3,
-      "gh_page": 2,
-      "last_tick_at": "2026-12-29T21:16:23Z",
-      "elapsed_sec": 2066,
-      "records": 179,
-      "by_category": {
-        "giveaway_contact": 50,
-        "living_fullz": 53,
-        "credential_log": 32,
-        "high_value_secret": 44
-      },
-      "value_usd": 3844.0,
-      "errors": [],
-      "iterations": 395,
-      "last_push_ok": true,
-      "last_push_at": "2026-12-29T21:14:01Z",
-      "directive": {
-        "worker": "bravo",
-        "mode": "normal",
-        "freeze": false,
-        "quota_targets": {
-          "credential_log": 20,
-          "living_fullz": 40,
-          "giveaway_contact": 40,
-          "target_value_usd": 1360
-        },
-        "priority_sources": [],
-        "new_seeds": [],
-        "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-        "updated_at": "2026-12-29T21:13:45Z"
       }
     },
     "charlie": {
@@ -157,8 +120,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:15:28Z",
-      "elapsed_sec": 2034,
+      "last_tick_at": "2026-12-29T21:18:33Z",
+      "elapsed_sec": 2219,
       "records": 185,
       "by_category": {
         "giveaway_contact": 25,
@@ -167,9 +130,9 @@
       },
       "value_usd": 4075.0,
       "errors": [],
-      "iterations": 287,
+      "iterations": 313,
       "last_push_ok": true,
-      "last_push_at": "2026-12-29T21:12:25Z",
+      "last_push_at": "2026-12-29T21:15:30Z",
       "directive": {
         "worker": "charlie",
         "mode": "normal",
@@ -182,8 +145,8 @@
         },
         "priority_sources": [],
         "new_seeds": [],
-        "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-        "updated_at": "2026-12-29T21:10:36Z"
+        "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
+        "updated_at": "2026-12-29T21:16:55Z"
       }
     },
     "social": {
@@ -245,8 +208,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:13:45Z",
-      "elapsed_min": 32.3,
+      "last_tick_at": "2026-12-29T21:16:55Z",
+      "elapsed_min": 35.4,
       "total_raw": 554,
       "selected": 500,
       "selected_value_usd": 9936.0,
@@ -264,8 +227,8 @@
   "heartbeats": {
     "alpha": {
       "worker": "alpha",
-      "updated_at": "2026-12-29T21:00:19Z",
-      "elapsed_sec": 1124,
+      "updated_at": "2026-12-29T21:19:12Z",
+      "elapsed_sec": 2257,
       "records": 55,
       "by_category": {
         "credential_log": 51,
@@ -274,7 +237,7 @@
       "value_usd": 812.0,
       "vpn": {
         "label": "FastVPN-1",
-        "egress_ip": "216.131.114.166",
+        "egress_ip": "69.16.145.214",
         "country": "DE",
         "health": "ok",
         "vpn_fallback": false
@@ -283,19 +246,14 @@
     },
     "bravo": {
       "worker": "bravo",
-      "updated_at": "2026-12-29T21:16:27Z",
-      "elapsed_sec": 2072,
-      "records": 179,
-      "by_category": {
-        "giveaway_contact": 50,
-        "living_fullz": 53,
-        "credential_log": 32,
-        "high_value_secret": 44
-      },
-      "value_usd": 3844.0,
+      "updated_at": "2026-12-29T21:18:16Z",
+      "elapsed_sec": 30,
+      "records": 0,
+      "by_category": {},
+      "value_usd": 0.0,
       "vpn": {
         "label": "FastVPN-2",
-        "egress_ip": "216.131.116.103",
+        "egress_ip": "216.131.116.72",
         "country": "GB",
         "health": "ok",
         "vpn_fallback": false
@@ -304,8 +262,8 @@
     },
     "charlie": {
       "worker": "charlie",
-      "updated_at": "2026-12-29T21:15:28Z",
-      "elapsed_sec": 2034,
+      "updated_at": "2026-12-29T21:18:33Z",
+      "elapsed_sec": 2219,
       "records": 185,
       "by_category": {
         "giveaway_contact": 25,
@@ -344,8 +302,8 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:13:45Z",
-      "elapsed_min": 32.3,
+      "updated_at": "2026-12-29T21:16:55Z",
+      "elapsed_min": 35.4,
       "selected": 500,
       "value_usd": 9936.0,
       "finalized": false,
@@ -353,8 +311,8 @@
       "phase": "monitor"
     }
   },
-  "gap_to_500": 0,
-  "gap_to_10k": 64.0,
+  "gap_to_500": 127,
+  "gap_to_10k": 2824.0,
   "directives": {
     "alpha": {
       "worker": "alpha",
@@ -369,7 +327,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-      "updated_at": "2026-12-29T21:16:55Z"
+      "updated_at": "2026-12-29T21:19:55Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -384,7 +342,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-      "updated_at": "2026-12-29T21:16:55Z"
+      "updated_at": "2026-12-29T21:19:55Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -399,7 +357,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-      "updated_at": "2026-12-29T21:16:55Z"
+      "updated_at": "2026-12-29T21:19:55Z"
     },
     "social": {
       "worker": "social",
@@ -413,13 +371,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-      "updated_at": "2026-12-29T21:16:55Z"
+      "updated_at": "2026-12-29T21:19:55Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "normal",
       "freeze": false,
-      "updated_at": "2026-12-29T21:16:55Z",
+      "updated_at": "2026-12-29T21:19:55Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }
