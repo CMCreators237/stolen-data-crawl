@@ -1,0 +1,13 @@
+{
+  "name": "stolen-data-crawl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "1-hour public-source stolen data crawl (500 records, $10k street value) on GitHub Actions via FastVPN",
+  "scripts": {
+    "social": "node scripts/social_accounts.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  }
+}

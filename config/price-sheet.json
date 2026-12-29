@@ -1,0 +1,29 @@
+{
+  "currency": "USD",
+  "unit_values": {
+    "deceased_identity": 25,
+    "living_fullz": 20,
+    "credential_log": 12,
+    "giveaway_contact": 8
+  },
+  "secret_types": {
+    "crypto": 100,
+    "private_key": 100,
+    "aws": 60,
+    "stripe": 60,
+    "smtp": 50,
+    "api": 50,
+    "oauth": 45,
+    "jwt": 40,
+    "bot": 40,
+    "db": 40
+  },
+  "targets": {
+    "deceased_identity": 120,
+    "living_fullz": 120,
+    "credential_log": 120,
+    "giveaway_contact": 100,
+    "high_value_secret": 40
+  },
+  "value_basis": "Estimated black-market street values from public carding/leak market listings and community price benchmarks (2024-2026): dead fullz $15-$40 (used $25), living fullz $10-$30 (used $20), fresh email:pass credential logs $5-$20 per 1k or single verified login $8-$15 (used $12), giveaway/contact leads $5-$12 (used $8). Secrets: AWS/cloud access keys $50-$150 (used $60), Stripe live keys $40-$120 (used $60), crypto mnemonic/private keys $50-$300 (used $100), PEM private keys $50-$150 (used $100), SMTP/API creds $20-$80 (used $50), JWT/bot/db URLs $15-$60 (used $40-$45). Values are estimates, not guaranteed sale prices."
+}

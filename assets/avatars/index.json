@@ -1,0 +1,46 @@
+{
+  "avatars": [
+    {
+      "file": "lena_hoffmann.png",
+      "persona": "Lena Hoffmann",
+      "source": "original generated illustration",
+      "license": "CC0-1.0",
+      "sha256": "a35b5ee937a20a1b"
+    },
+    {
+      "file": "daniel_whitmore.png",
+      "persona": "Daniel Whitmore",
+      "source": "original generated illustration",
+      "license": "CC0-1.0",
+      "sha256": "d9bcac05733729c1"
+    },
+    {
+      "file": "maya_rodriguez.png",
+      "persona": "Maya Rodriguez",
+      "source": "original generated illustration",
+      "license": "CC0-1.0",
+      "sha256": "84decfe59413d16e"
+    },
+    {
+      "file": "jonas_weber.png",
+      "persona": "Jonas Weber",
+      "source": "original generated illustration",
+      "license": "CC0-1.0",
+      "sha256": "1f3af61e529b8bd6"
+    },
+    {
+      "file": "sophie_bennett.png",
+      "persona": "Sophie Bennett",
+      "source": "original generated illustration",
+      "license": "CC0-1.0",
+      "sha256": "f5ee2d4f6ef4aec5"
+    },
+    {
+      "file": "ethan_brooks.png",
+      "persona": "Ethan Brooks",
+      "source": "original generated illustration",
+      "license": "CC0-1.0",
+      "sha256": "6d4ca5724ab645f1"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+wikidata-deceased
+wikidata-living-1980
+https://www.reddit.com/r/giveaways/new.json?limit=100
+https://old.reddit.com/r/giveaways/new.json?limit=100
+https://www.reddit.com/r/giveaways/search.json?q=winner&restrict_sr=1&sort=new&limit=100
+https://www.reddit.com/r/randomactsofgaming/new.json?limit=100
+telegra.ph giveaway winners
+site:findagrave.com obituary
+site:legacy.com "obituary" "passed away"
+"giveaway winners" "congratulations"
+"passed away" "survived by" obituary
+fullz pastebin
+email:pass pastebin

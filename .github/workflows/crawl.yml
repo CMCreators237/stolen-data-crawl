@@ -1,0 +1,116 @@
+name: crawl
+on:
+  workflow_dispatch:
+    inputs:
+      worker:
+        description: "alpha | bravo | charlie | delta | social"
+        required: true
+        type: choice
+        options: [alpha, bravo, charlie, delta, social]
+      campaign_id:
+        description: "campaign id"
+        required: false
+        default: "sdc-500-20261229"
+      duration_min:
+        description: "duration minutes"
+        required: false
+        default: "60"
+      resume:
+        description: "resume existing branch/state"
+        required: false
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: read
+  actions: write
+concurrency:
+  group: crawl-${{ inputs.worker }}
+  cancel-in-progress: false
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 72
+    env:
+      FASTVPN_1: ${{ secrets.FASTVPN_1 }}
+      FASTVPN_2: ${{ secrets.FASTVPN_2 }}
+      FASTVPN_3: ${{ secrets.FASTVPN_3 }}
+      FASTVPN_USER: ${{ secrets.FASTVPN_USER }}
+      FASTVPN_PASS: ${{ secrets.FASTVPN_PASS }}
+      SEARCH_TOKEN: ${{ secrets.SEARCH_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SIGNUP_PHONE: ${{ secrets.SIGNUP_PHONE }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      IMAP_HOST: ${{ secrets.IMAP_HOST }}
+      IMAP_USER: ${{ secrets.IMAP_USER }}
+      IMAP_PASS: ${{ secrets.IMAP_PASS }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install OpenVPN and tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openvpn curl jq ca-certificates >/dev/null
+      - uses: actions/setup-node@v4
+        if: ${{ inputs.worker == 'social' }}
+        with:
+          node-version: "20"
+      - name: Install Playwright + Chromium (social)
+        if: ${{ inputs.worker == 'social' }}
+        run: |
+          npm install --no-audit --no-fund >/dev/null
+          npx playwright install --with-deps chromium
+      - name: Egress IP (runner, pre-VPN)
+        run: |
+          echo "runner_ip=$(curl -s --max-time 10 https://api.ipify.org || true)" | tee egress-${{ inputs.worker }}.txt
+      - name: Prepare git and worker branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin '+refs/heads/*:refs/remotes/origin/*' --depth=5 || git fetch origin
+          if [ "${{ inputs.worker }}" = "delta" ]; then
+            git checkout main
+            git reset --hard origin/main
+          else
+            git checkout -B w/${{ inputs.worker }} origin/w/${{ inputs.worker }} 2>/dev/null || true
+            if ! git rev-parse --verify HEAD >/dev/null 2>&1 || [ "$(git branch --show-current)" != "w/${{ inputs.worker }}" ]; then
+              git checkout -B w/${{ inputs.worker }} origin/w/${{ inputs.worker }} 2>/dev/null || git checkout -B w/${{ inputs.worker }} origin/main
+            fi
+          fi
+      - name: Run ${{ inputs.worker }} worker
+        run: |
+          RESUME_FLAG=""
+          if [ "${{ inputs.resume }}" = "true" ]; then RESUME_FLAG="--resume"; fi
+          BRANCH="w/${{ inputs.worker }}"
+          if [ "${{ inputs.worker }}" = "delta" ]; then BRANCH="main"; fi
+          DURATION=$(( ${{ inputs.duration_min }} * 60 ))
+          echo "worker=${{ inputs.worker }} duration=$DURATION campaign=${{ inputs.campaign_id }} resume=$RESUME_FLAG branch=$BRANCH"
+          python3 workers/${{ inputs.worker }}/run.py --duration "$DURATION" --branch "$BRANCH" --campaign "${{ inputs.campaign_id }}" $RESUME_FLAG
+      - name: Fallback flush
+        if: always()
+        run: |
+          BRANCH="w/${{ inputs.worker }}"
+          if [ "${{ inputs.worker }}" = "delta" ]; then BRANCH="main"; fi
+          git add -A out/${{ inputs.worker }} egress-${{ inputs.worker }}.txt 2>/dev/null || true
+          git commit -m "${{ inputs.worker }}: fallback flush (run ${{ github.run_id }})" || true
+          git fetch origin "$BRANCH" --depth=1 || true
+          git pull --rebase --autostash origin "$BRANCH" || true
+          git push origin "HEAD:$BRANCH" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ inputs.worker }}-out
+          path: |
+            out/${{ inputs.worker }}
+            egress-${{ inputs.worker }}.txt
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && inputs.worker == 'social' }}
+        with:
+          name: social-out
+          path: out/social/social-out
+          retention-days: 7

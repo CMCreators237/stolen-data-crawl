@@ -1,0 +1,9 @@
+wikidata-living-1970
+smtp_pass filename:.env
+AKIA
+sk_live_
+https://www.reddit.com/r/giveaways/new.json?limit=100
+https://old.reddit.com/r/giveaways/new.json?limit=100
+site:t.me giveaway winners
+site:pastebin.com "email:pass"
+fullz name address phone dob ssn

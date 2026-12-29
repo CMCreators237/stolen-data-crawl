@@ -1,0 +1,37 @@
+{
+  "campaign_id": "sdc-500-20261229",
+  "duration_min": 60,
+  "repository": "CMCreators237/stolen-data-crawl",
+  "github_account": "CMCreators237",
+  "branches": {
+    "alpha": "w/alpha",
+    "bravo": "w/bravo",
+    "charlie": "w/charlie",
+    "social": "w/social",
+    "delta": "main"
+  },
+  "targets": {
+    "total_records": 500,
+    "min_value_usd": 10000,
+    "categories": {
+      "deceased_identity": 120,
+      "living_fullz": 120,
+      "credential_log": 120,
+      "giveaway_contact": 100,
+      "high_value_secret": 40
+    }
+  },
+  "worker_quotas": {
+    "alpha": {"credential_log": 100, "high_value_secret": 40, "living_fullz": 40, "target_value_usd": 4360},
+    "bravo": {"credential_log": 20, "living_fullz": 40, "giveaway_contact": 40, "target_value_usd": 1360},
+    "charlie": {"deceased_identity": 120, "living_fullz": 20, "giveaway_contact": 20, "target_value_usd": 3560},
+    "social": {"giveaway_contact": 40, "living_fullz": 20, "target_value_usd": 720},
+    "delta": {"cap": 60}
+  },
+  "freeze_at_elapsed_sec": 3300,
+  "finalize_after_elapsed_sec": 3600,
+  "monitor_tick_sec": 180,
+  "push_interval_sec": 180,
+  "social_platforms": ["reddit", "twitter", "instagram", "facebook", "telegram", "tiktok"],
+  "vpn_locations": ["FastVPN-1", "FastVPN-2", "FastVPN-3"]
+}

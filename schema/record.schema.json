@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stolen Data Crawl record",
+  "type": "object",
+  "required": ["id", "category", "primary_key", "record", "source", "evidence", "confidence", "estimated_value_usd", "value_basis", "collected_by", "collected_at"],
+  "properties": {
+    "id": {"type": "string", "minLength": 8, "maxLength": 32},
+    "category": {"enum": ["credential_log", "high_value_secret", "living_fullz", "deceased_identity", "giveaway_contact"]},
+    "primary_key": {"type": "string", "minLength": 3, "maxLength": 500},
+    "record": {"type": "object"},
+    "source": {
+      "type": "object",
+      "required": ["site", "url", "observed_at"],
+      "properties": {
+        "site": {"type": "string"},
+        "url": {"type": "string", "pattern": "^https?://"},
+        "repo": {"type": "string"},
+        "path": {"type": "string"},
+        "observed_at": {"type": "string"}
+      }
+    },
+    "evidence": {"type": "string", "maxLength": 500},
+    "evidence_ref": {"type": "string"},
+    "confidence": {"enum": ["high", "medium"]},
+    "estimated_value_usd": {"type": "number", "minimum": 1},
+    "value_basis": {"type": "string"},
+    "collected_by": {"enum": ["alpha", "bravo", "charlie", "delta", "social"]},
+    "collected_at": {"type": "string"}
+  }
+}

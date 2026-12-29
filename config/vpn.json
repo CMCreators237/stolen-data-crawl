@@ -1,0 +1,58 @@
+{
+  "provider": "FastVPN (Namecheap, OpenVPN)",
+  "locations": [
+    {
+      "label": "FastVPN-1",
+      "city": "Frankfurt",
+      "country": "DE",
+      "country_name": "Germany",
+      "secret": "FASTVPN_1",
+      "profile": "tcp/NCVPN-DE-Frankfurt-TCP.ovpn",
+      "profile_udp": "udp/NCVPN-DE-Frankfurt-UDP.ovpn",
+      "expected_remote_prefix": "fra-",
+      "assigned_worker": "alpha",
+      "persona_locale": "de-DE",
+      "persona_timezone": "Europe/Berlin",
+      "persona_country": "Germany"
+    },
+    {
+      "label": "FastVPN-2",
+      "city": "London",
+      "country": "GB",
+      "country_name": "United Kingdom",
+      "secret": "FASTVPN_2",
+      "profile": "tcp/NCVPN-UK-London-TCP.ovpn",
+      "profile_udp": "udp/NCVPN-UK-London-UDP.ovpn",
+      "expected_remote_prefix": "lon-",
+      "assigned_worker": "bravo",
+      "persona_locale": "en-GB",
+      "persona_timezone": "Europe/London",
+      "persona_country": "United Kingdom"
+    },
+    {
+      "label": "FastVPN-3",
+      "city": "New York",
+      "country": "US",
+      "country_name": "United States",
+      "secret": "FASTVPN_3",
+      "profile": "tcp/NCVPN-US-New York-TCP.ovpn",
+      "profile_udp": "udp/NCVPN-US-New York-UDP.ovpn",
+      "expected_remote_prefix": "nyc-",
+      "assigned_worker": "charlie",
+      "persona_locale": "en-US",
+      "persona_timezone": "America/New_York",
+      "persona_country": "United States"
+    }
+  ],
+  "assignment": {
+    "alpha": "FastVPN-1",
+    "bravo": "FastVPN-2",
+    "charlie": "FastVPN-3",
+    "social": "rotate:FastVPN-1,FastVPN-2,FastVPN-3",
+    "delta": "least-used"
+  },
+  "fallback": {
+    "allow_runner_ip": true,
+    "set_flag": "vpn_fallback"
+  }
+}

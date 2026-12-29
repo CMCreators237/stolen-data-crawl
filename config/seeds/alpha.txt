@@ -1,0 +1,28 @@
+AKIA
+sk_live_
+BEGIN RSA PRIVATE KEY
+BEGIN OPENSSH PRIVATE KEY
+seed phrase
+mnemonic
+SMTP_PASS filename:.env
+DB_PASSWORD filename:.env
+MAIL_PASSWORD filename:.env
+smtp_password filename:.env
+password= username= path:.env
+JWT_SECRET filename:.env
+APP_KEY filename:.env
+rk_live_
+ghp_
+github_pat_
+xoxb-
+AIza
+sk-proj-
+SG. key-
+TWILIO
+mongodb+srv://
+postgres://
+redis://
+Telegram bot token
+email:pass
+combolist
+fullz
