@@ -378,3 +378,10 @@
 - raw categories: {"credential_log": 100, "high_value_secret": 51, "giveaway_contact": 75, "living_fullz": 123, "deceased_identity": 155}
 - heartbeats: {"alpha": "2026-12-29T20:42:05Z", "bravo": "2026-12-29T20:55:52Z", "charlie": "2026-12-29T20:57:08Z", "social": "2026-12-29T20:55:07Z", "delta": "2026-12-29T20:55:07Z"}
 
+## T+16.8 min (2026-12-29T20:58:16Z)
+
+- raw=504 selected=458 value=$10475.0 gap500=42 gap10k=$400.0
+- per-worker: {"alpha": 55, "bravo": 179, "charlie": 185, "social": 25, "delta": 60}
+- raw categories: {"credential_log": 100, "high_value_secret": 51, "giveaway_contact": 75, "living_fullz": 123, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T20:42:05Z", "bravo": "2026-12-29T20:57:56Z", "charlie": "2026-12-29T20:57:08Z", "social": "2026-12-29T20:55:07Z", "delta": "2026-12-29T20:57:58Z"}
+
