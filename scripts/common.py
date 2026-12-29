@@ -891,7 +891,10 @@ def git_push(worker, message, paths, branch=None, retries=5):
     branch = branch or ("w/" + worker if worker != "delta" else "main")
     for attempt in range(retries):
         try:
-            git("add", "-A", *paths, check=False)
+            existing = [p for p in paths if os.path.exists(os.path.join(ROOT, p))]
+            if not existing:
+                existing = ["."]
+            git("add", "-A", *existing, check=False)
             p = subprocess.run(["git", "commit", "-m", message], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
             if p.returncode != 0 and "nothing to commit" not in (p.stdout + p.stderr).lower():
                 pass
