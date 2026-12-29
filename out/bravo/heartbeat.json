@@ -1,0 +1,16 @@
+{
+  "worker": "bravo",
+  "updated_at": "2026-12-29T21:18:16Z",
+  "elapsed_sec": 30,
+  "records": 0,
+  "by_category": {},
+  "value_usd": 0.0,
+  "vpn": {
+    "label": "FastVPN-2",
+    "egress_ip": "216.131.116.72",
+    "country": "GB",
+    "health": "ok",
+    "vpn_fallback": false
+  },
+  "phase": "collect"
+}

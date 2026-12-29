@@ -1,0 +1,16 @@
+{
+  "worker": "bravo",
+  "campaign_id": "sdc-500-20261229",
+  "started_at": "2026-12-29T21:17:46Z",
+  "end_at": "2026-12-29T22:17:46Z",
+  "resume": true,
+  "pid": 2625,
+  "phase": "collect",
+  "vpn": {
+    "label": "FastVPN-2",
+    "egress_ip": "216.131.116.72",
+    "country": "GB",
+    "health": "ok",
+    "vpn_fallback": false
+  }
+}
