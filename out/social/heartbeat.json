@@ -1,13 +1,15 @@
 {
   "worker": "social",
-  "updated_at": "2026-12-29T20:58:18Z",
-  "elapsed_sec": 222,
-  "records": 25,
+  "updated_at": "2026-12-29T21:00:53Z",
+  "elapsed_sec": 377,
+  "records": 75,
   "by_category": {
-    "living_fullz": 25
+    "living_fullz": 25,
+    "giveaway_contact": 50
   },
-  "value_usd": 500.0,
+  "value_usd": 900.0,
   "phase": "social",
+  "node_alive": true,
   "vpn": {
     "label": "FastVPN-1",
     "egress_ip": "216.131.114.22",

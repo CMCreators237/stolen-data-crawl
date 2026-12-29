@@ -13,11 +13,14 @@
     "vpn_fallback": false
   },
   "node_pid": 3309,
-  "last_tick_at": "2026-12-29T20:54:42Z",
-  "elapsed_sec": 6,
-  "records": 0,
-  "by_category": {},
-  "value_usd": 0.0,
+  "last_tick_at": "2026-12-29T21:00:53Z",
+  "elapsed_sec": 377,
+  "records": 75,
+  "by_category": {
+    "living_fullz": 25,
+    "giveaway_contact": 50
+  },
+  "value_usd": 900.0,
   "node_alive": true,
   "node_exit": null,
   "errors": [],

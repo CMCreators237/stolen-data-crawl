@@ -1,0 +1,27 @@
+{
+  "cookies": [
+    {
+      "name": "guest_id",
+      "value": "v1%3A179857802055625162",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1832792420.733015,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "jiPw.8b3nLEMv9hMWcW7qIAZuICWMVJoWbhVnTE_D2E-1798578020.504471-1.0.1.1-Gsokw_HlFShEBmw34FmVtxCS6MjwYwX9xYEhFm7i9mVYFSkmXaVzg8vzFCdhvAuaLOQ3R.6PR3kb6w64nRV8y4f4HctjDmxUW1hdMpIP0Ru7sEXYYfR0aRfi3o39uZhQ",
+      "domain": ".x.com",
+      "path": "/",
+      "expires": 1798579820.733138,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://x.com",
+      "_crHasCrossSiteAncestor": false
+    }
+  ],
+  "origins": []
+}

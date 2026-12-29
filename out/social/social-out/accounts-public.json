@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:56:10Z",
+  "generated_at": "2026-12-29T21:00:40Z",
   "run_id": "52611445782",
   "campaign_id": "sdc-500-20261229",
   "active_sessions": 0,
@@ -23,6 +23,27 @@
       "avatar_reason": "skipped: session not active (blocked_captcha)",
       "bio_set": false,
       "created_at": "2026-12-29T20:55:53Z",
+      "records_produced": 0
+    },
+    {
+      "platform": "twitter",
+      "handle": "danielwhitmore_uk",
+      "display_name": "Daniel Whitmore",
+      "email": "daniel.whitmore.uk@mail.tm",
+      "email_type": "temp",
+      "email_provider": "none",
+      "otp_verified": false,
+      "status": "blocked_other",
+      "reason": "signup did not yield session cookie",
+      "vpn_location": "FastVPN-2",
+      "vpn_country": "GB",
+      "vpn_city": "London",
+      "vpn_ip": "216.131.116.85",
+      "vpn_fallback": false,
+      "avatar_uploaded": false,
+      "avatar_reason": "skipped: session not active (blocked_other)",
+      "bio_set": false,
+      "created_at": "2026-12-29T21:00:19Z",
       "records_produced": 0
     }
   ]
