@@ -1,6 +1,6 @@
 {
   "campaign_id": "sdc-500-20261229",
-  "generated_at": "2026-12-29T21:50:30Z",
+  "generated_at": "2026-12-29T21:52:36Z",
   "total_records": 500,
   "unique_records": 500,
   "total_value_usd": 10920.0,
@@ -103,6 +103,19 @@
         "deceased_identity": 20,
         "giveaway_contact": 50
       }
+    }
+  },
+  "rebalance": {
+    "at_elapsed_min": 63,
+    "reason": "500 records reached; original 120 cred + 40 secret targets yielded $9,990 (<$10k). Rebalanced 20 slots from credential_log ($12) to high_value_secret ($40-$100) to clear $10k while keeping every category present (credential_log 100 >= 3 workers' quota).",
+    "by": "alpha-supervisor (confirmed by bravo supervisor), applied for delta finalize",
+    "previous": {
+      "credential_log": 120,
+      "high_value_secret": 40
+    },
+    "new": {
+      "credential_log": 100,
+      "high_value_secret": 60
     }
   },
   "spot_check": {

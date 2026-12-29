@@ -171,7 +171,7 @@ def finalize(campaign_id=None, spot_check=True):
     accounts = read_ref_json("origin/w/social", "out/social/accounts-public.json", {"accounts": []}) or {"accounts": []}
     ip_locs = merge_ip_locations()
     extra = {}
-    rebalance = c.campaign().get("rebalance")
+    rebalance = c.campaign().get("rebalance") or c.campaign().get("targets", {}).get("rebalance")
     if rebalance:
         extra["rebalance"] = rebalance
     manifest = write_outputs(selected, stats, per_worker, accounts, ip_locs, campaign_id=campaign_id, extra=extra or None)
