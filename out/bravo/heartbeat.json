@@ -1,15 +1,15 @@
 {
   "worker": "bravo",
-  "updated_at": "2026-12-29T21:24:29Z",
-  "elapsed_sec": 403,
-  "records": 180,
+  "updated_at": "2026-12-29T21:38:19Z",
+  "elapsed_sec": 1231,
+  "records": 300,
   "by_category": {
     "giveaway_contact": 50,
     "living_fullz": 48,
-    "credential_log": 30,
-    "high_value_secret": 52
+    "credential_log": 77,
+    "high_value_secret": 125
   },
-  "value_usd": 3950.0,
+  "value_usd": 7934.0,
   "vpn": {
     "label": "FastVPN-2",
     "egress_ip": "216.131.116.72",
