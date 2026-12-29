@@ -7,14 +7,14 @@
   "role": "social_accounts+scrape",
   "initial_vpn": {
     "label": "FastVPN-1",
-    "egress_ip": "216.131.114.22",
+    "egress_ip": "69.16.145.69",
     "country": "DE",
     "health": "ok",
     "vpn_fallback": false
   },
-  "node_pid": 3309,
-  "last_tick_at": "2026-12-29T21:07:02Z",
-  "elapsed_sec": 746,
+  "node_pid": 3141,
+  "last_tick_at": "2026-12-29T21:20:19Z",
+  "elapsed_sec": 1543,
   "records": 75,
   "by_category": {
     "living_fullz": 25,
@@ -24,7 +24,7 @@
   "node_alive": true,
   "node_exit": null,
   "errors": [],
-  "iterations": 71,
+  "iterations": 1,
   "directive": {
     "worker": "social",
     "mode": "normal",
