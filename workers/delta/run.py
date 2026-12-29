@@ -17,6 +17,7 @@ def counts_from_workers():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--duration", type=int, default=3900)
+    ap.add_argument("--branch", default="main")
     ap.add_argument("--campaign", default="")
     ap.add_argument("--resume", action="store_true")
     args = ap.parse_args()
