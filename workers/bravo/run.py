@@ -34,14 +34,14 @@ def collect_cycle(state):
             recs = crawl_living.collect_living("bravo", 1970, limit=45)
             crawl_living.submit_records("bravo", recs, limit=45)
     count, by, val = worker_base.worker_counts("bravo")
-    if by.get("credential_log", 0) < 22:
-        recs = crawl_blackhat.collect("bravo", limit=25, cache_dir=CACHE)
-        crawl_blackhat.submit_records("bravo", recs, limit=25)
+    if by.get("credential_log", 0) < 70:
+        recs = crawl_blackhat.collect("bravo", limit=40, cache_dir=CACHE)
+        crawl_blackhat.submit_records("bravo", recs, limit=40)
         count, by, val = worker_base.worker_counts("bravo")
-        if by.get("credential_log", 0) < 22:
+        if by.get("credential_log", 0) < 70:
             qs = ["DB_PASSWORD filename:.env", "MAIL_PASSWORD filename:.env", "password= username= path:.env", "smtp_password filename:.env"]
-            recs = crawl_github.collect("bravo", limit=25, state=state, cache_dir=CACHE, query_subset=qs)
-            crawl_github.submit_records("bravo", recs, limit=25)
+            recs = crawl_github.collect("bravo", limit=40, state=state, cache_dir=CACHE, query_subset=qs)
+            crawl_github.submit_records("bravo", recs, limit=40)
     time.sleep(2)
 
 def main():
