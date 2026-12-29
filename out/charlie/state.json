@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:33:56Z",
-  "elapsed_sec": 3142,
+  "last_tick_at": "2026-12-29T21:36:33Z",
+  "elapsed_sec": 3299,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,9 +23,9 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 443,
+  "iterations": 465,
   "last_push_ok": true,
-  "last_push_at": "2026-12-29T21:30:53Z",
+  "last_push_at": "2026-12-29T21:33:58Z",
   "directive": {
     "worker": "charlie",
     "mode": "normal",
@@ -39,6 +39,6 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-    "updated_at": "2026-12-29T21:32:27Z"
+    "updated_at": "2026-12-29T21:35:36Z"
   }
 }
