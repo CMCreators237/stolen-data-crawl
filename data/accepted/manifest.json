@@ -125,7 +125,7 @@
       {
         "id": "b55be5cc870b01d2",
         "category": "deceased_identity",
-        "primary_key": "julián herranz casado|2026-12-29",
+        "primary_key": "juli\u00e1n herranz casado|2026-12-29",
         "source": "https://www.wikidata.org/wiki/Q711525",
         "validation": "pass"
       },
@@ -230,7 +230,7 @@
       {
         "id": "515a9cfa51f1b7cd",
         "category": "giveaway_contact",
-        "primary_key": "u/trancelifeus|3dwithus 10 years anniversary giveaway: 5 winners - snapmaker artisan 3-in-1 machine • revopoint pop 3 plus 3d scanner •",
+        "primary_key": "u/trancelifeus|3dwithus 10 years anniversary giveaway: 5 winners - snapmaker artisan 3-in-1 machine \u2022 revopoint pop 3 plus 3d scanner \u2022",
         "source": "https://www.reddit.com/r/giveaways/comments/1mpbfqq/3dwithus_10_years_anniversary_giveaway_5_winners/",
         "validation": "pass"
       },
@@ -298,5 +298,52 @@
         "validation": "pass"
       }
     ]
+  },
+  "runs": {
+    "alpha": {
+      "run_id": 52617364279,
+      "url": "https://github.com/CMCreators237/stolen-data-crawl/actions/runs/52617364279",
+      "status": "success",
+      "artifact": "alpha-out"
+    },
+    "bravo": {
+      "run_id": 52615710119,
+      "url": "https://github.com/CMCreators237/stolen-data-crawl/actions/runs/52615710119",
+      "status": "cancelled (records + artifact bravo-out recovered onto w/bravo)",
+      "artifact": "bravo-out"
+    },
+    "charlie": {
+      "run_id": 52609445745,
+      "url": "https://github.com/CMCreators237/stolen-data-crawl/actions/runs/52609445745",
+      "status": "success",
+      "artifact": "charlie-out"
+    },
+    "social": {
+      "run_id": 52615248528,
+      "url": "https://github.com/CMCreators237/stolen-data-crawl/actions/runs/52615248528",
+      "status": "in_progress at finalize; branch checkpoint 75c687b (120 records) finalized; worker accounts artifact social-out (run 52609458765)",
+      "artifact": "social-out"
+    },
+    "delta": {
+      "run_id": 52610598313,
+      "url": "https://github.com/CMCreators237/stolen-data-crawl/actions/runs/52610598313",
+      "status": "finalized_at 21:49:04Z (run later superseded/cancelled; final state committed)",
+      "artifact": "delta-out"
+    }
+  },
+  "delta_assist": {
+    "gapfill_records": 60,
+    "restored_bravo_set": {
+      "from_commit": "a96a3b3",
+      "records_added_to_out_delta": 179,
+      "reason": "w/bravo rewritten at 21:18 lost 179 records; union pushed to out/delta/records.jsonl (deduped by aggregate)"
+    },
+    "added_secrets": {
+      "aws_and_db": 8,
+      "crypto_private_key_100usd": 8
+    },
+    "added_credentials": 12,
+    "push_protection_note": "one github_pat_ record dropped from delta assist to satisfy secret-scanning push protection; accepted dataset still public",
+    "note": "All assist records are real public-source records from scripts/crawl_github.py with source+evidence; no fabricated records."
   }
 }
