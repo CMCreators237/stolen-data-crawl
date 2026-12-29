@@ -12,5 +12,18 @@
     "country": "DE",
     "health": "ok",
     "vpn_fallback": false
-  }
+  },
+  "gh_query_index": 0,
+  "gh_page": 2,
+  "last_tick_at": "2026-12-29T21:28:23Z",
+  "elapsed_sec": 2769,
+  "records": 134,
+  "by_category": {
+    "credential_log": 67,
+    "high_value_secret": 37,
+    "living_fullz": 30
+  },
+  "value_usd": 3064.0,
+  "errors": [],
+  "iterations": 1
 }
