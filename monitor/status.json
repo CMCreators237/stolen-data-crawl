@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-29T20:55:07Z",
+  "updated_at": "2026-12-29T20:57:58Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 818,
-  "elapsed_min": 13.6,
-  "total_raw": 553,
-  "total_unique_selected": 500,
-  "total_value_usd": 10867.0,
-  "selected_value_usd": 9936.0,
+  "elapsed_sec": 989,
+  "elapsed_min": 16.5,
+  "total_raw": 504,
+  "total_unique_selected": 458,
+  "total_value_usd": 10475.0,
+  "selected_value_usd": 9600.0,
   "raw_by_category": {
     "credential_log": 100,
     "high_value_secret": 51,
-    "giveaway_contact": 124,
+    "giveaway_contact": 75,
     "living_fullz": 123,
     "deceased_identity": 155
   },
@@ -20,13 +20,13 @@
     "deceased_identity": 136,
     "living_fullz": 123,
     "credential_log": 83,
-    "giveaway_contact": 113
+    "giveaway_contact": 68
   },
   "selected_by_category": {
     "deceased_identity": 120,
     "living_fullz": 120,
     "credential_log": 83,
-    "giveaway_contact": 100,
+    "giveaway_contact": 68,
     "high_value_secret": 40
   },
   "per_worker": {
@@ -58,10 +58,9 @@
       }
     },
     "social": {
-      "raw": 74,
-      "value": 892.0,
+      "raw": 25,
+      "value": 500.0,
       "categories": {
-        "giveaway_contact": 49,
         "living_fullz": 25
       }
     },
@@ -112,8 +111,8 @@
       "pastes_done": true,
       "gh_query_index": 3,
       "gh_page": 2,
-      "last_tick_at": "2026-12-29T20:54:48Z",
-      "elapsed_sec": 771,
+      "last_tick_at": "2026-12-29T20:55:52Z",
+      "elapsed_sec": 835,
       "records": 179,
       "by_category": {
         "giveaway_contact": 50,
@@ -123,7 +122,7 @@
       },
       "value_usd": 3844.0,
       "errors": [],
-      "iterations": 86,
+      "iterations": 102,
       "last_push_ok": true,
       "last_push_at": "2026-12-29T20:52:57Z",
       "directive": {
@@ -157,8 +156,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T20:54:04Z",
-      "elapsed_sec": 750,
+      "last_tick_at": "2026-12-29T20:57:00Z",
+      "elapsed_sec": 926,
       "records": 185,
       "by_category": {
         "giveaway_contact": 25,
@@ -167,9 +166,9 @@
       },
       "value_usd": 4075.0,
       "errors": [],
-      "iterations": 106,
+      "iterations": 131,
       "last_push_ok": true,
-      "last_push_at": "2026-12-29T20:53:57Z",
+      "last_push_at": "2026-12-29T20:57:02Z",
       "directive": {
         "worker": "charlie",
         "mode": "normal",
@@ -183,52 +182,33 @@
         "priority_sources": [],
         "new_seeds": [],
         "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-        "updated_at": "2026-12-29T20:51:42Z"
+        "updated_at": "2026-12-29T20:52:01Z"
       }
     },
     "social": {
       "worker": "social",
       "campaign_id": "sdc-500-20261229",
-      "started_at": "2026-12-29T20:41:57Z",
-      "end_at": "2026-12-29T21:41:57Z",
-      "resume": false,
+      "started_at": "2026-12-29T20:54:36Z",
+      "end_at": "2026-12-29T21:54:36Z",
+      "resume": true,
       "role": "social_accounts+scrape",
       "initial_vpn": {
         "label": "FastVPN-1",
-        "egress_ip": "69.16.145.183",
+        "egress_ip": "216.131.114.22",
         "country": "DE",
         "health": "ok",
         "vpn_fallback": false
       },
-      "node_pid": 3326,
-      "last_tick_at": "2026-12-29T20:53:24Z",
-      "elapsed_sec": 687,
-      "records": 74,
-      "by_category": {
-        "giveaway_contact": 49,
-        "living_fullz": 25
-      },
-      "value_usd": 892.0,
+      "node_pid": 3309,
+      "last_tick_at": "2026-12-29T20:54:42Z",
+      "elapsed_sec": 6,
+      "records": 0,
+      "by_category": {},
+      "value_usd": 0.0,
       "node_alive": true,
       "node_exit": null,
       "errors": [],
-      "iterations": 10,
-      "directive": {
-        "worker": "social",
-        "mode": "normal",
-        "freeze": false,
-        "quota_targets": {
-          "giveaway_contact": 40,
-          "living_fullz": 20,
-          "target_value_usd": 720
-        },
-        "priority_sources": [],
-        "new_seeds": [],
-        "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-        "updated_at": "2026-12-29T20:52:01Z"
-      },
-      "last_push_ok": true,
-      "last_push_at": "2026-12-29T20:52:39Z"
+      "iterations": 1
     },
     "delta": {
       "worker": "delta",
@@ -245,8 +225,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T20:54:50Z",
-      "elapsed_min": 13.3,
+      "last_tick_at": "2026-12-29T20:55:07Z",
+      "elapsed_min": 13.6,
       "total_raw": 553,
       "selected": 500,
       "selected_value_usd": 9936.0,
@@ -283,8 +263,8 @@
     },
     "bravo": {
       "worker": "bravo",
-      "updated_at": "2026-12-29T20:54:50Z",
-      "elapsed_sec": 775,
+      "updated_at": "2026-12-29T20:55:52Z",
+      "elapsed_sec": 835,
       "records": 179,
       "by_category": {
         "giveaway_contact": 50,
@@ -304,8 +284,8 @@
     },
     "charlie": {
       "worker": "charlie",
-      "updated_at": "2026-12-29T20:54:06Z",
-      "elapsed_sec": 757,
+      "updated_at": "2026-12-29T20:57:08Z",
+      "elapsed_sec": 939,
       "records": 185,
       "by_category": {
         "giveaway_contact": 25,
@@ -324,19 +304,17 @@
     },
     "social": {
       "worker": "social",
-      "updated_at": "2026-12-29T20:53:24Z",
-      "elapsed_sec": 687,
-      "records": 74,
+      "updated_at": "2026-12-29T20:55:07Z",
+      "elapsed_sec": 31,
+      "records": 25,
       "by_category": {
-        "giveaway_contact": 49,
         "living_fullz": 25
       },
-      "value_usd": 892.0,
+      "value_usd": 500.0,
       "phase": "social",
-      "node_alive": true,
       "vpn": {
         "label": "FastVPN-1",
-        "egress_ip": "69.16.145.183",
+        "egress_ip": "216.131.114.22",
         "country": "DE",
         "health": "ok",
         "vpn_fallback": false
@@ -344,8 +322,8 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T20:54:50Z",
-      "elapsed_min": 13.3,
+      "updated_at": "2026-12-29T20:55:07Z",
+      "elapsed_min": 13.6,
       "selected": 500,
       "value_usd": 9936.0,
       "finalized": false,
@@ -353,8 +331,8 @@
       "phase": "monitor"
     }
   },
-  "gap_to_500": 0,
-  "gap_to_10k": 64.0,
+  "gap_to_500": 42,
+  "gap_to_10k": 400.0,
   "directives": {
     "alpha": {
       "worker": "alpha",
@@ -369,7 +347,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-      "updated_at": "2026-12-29T20:55:07Z"
+      "updated_at": "2026-12-29T20:57:58Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -384,7 +362,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-      "updated_at": "2026-12-29T20:55:07Z"
+      "updated_at": "2026-12-29T20:57:58Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -399,7 +377,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-      "updated_at": "2026-12-29T20:55:07Z"
+      "updated_at": "2026-12-29T20:57:58Z"
     },
     "social": {
       "worker": "social",
@@ -413,13 +391,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-      "updated_at": "2026-12-29T20:55:07Z"
+      "updated_at": "2026-12-29T20:57:58Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "normal",
       "freeze": false,
-      "updated_at": "2026-12-29T20:55:07Z",
+      "updated_at": "2026-12-29T20:57:58Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }
