@@ -42,10 +42,10 @@ def queries():
     return out or ["SMTP_PASS filename:.env", "AKIA", "sk_live_"]
 
 def fetch_raw(repo, path):
-    for ref in ("HEAD", "main", "master"):
+    for ref in ("HEAD",):
         url = "https://raw.githubusercontent.com/%s/%s/%s" % (repo, ref, urllib.parse.quote(path))
         try:
-            body = c.http_text(url, timeout=8, retries=0, max_bytes=400000)
+            body = c.http_text(url, timeout=7, retries=0, max_bytes=300000)
             if body and not body.startswith("404"):
                 return body, url
         except Exception:
@@ -72,7 +72,8 @@ def collect(worker="alpha", limit=60, state=None, cache_dir=None, query_subset=N
     idx = int(state.get("gh_query_index", 0))
     page = int(state.get("gh_page", 1))
     rounds = 0
-    while len(out) < limit and rounds < 6:
+    t_start = time.time()
+    while len(out) < limit and rounds < 6 and (time.time() - t_start) < 70:
         rounds += 1
         q = qs[idx % len(qs)]
         items = gh_search_code(q, page=page, per_page=100)
@@ -96,7 +97,7 @@ def collect(worker="alpha", limit=60, state=None, cache_dir=None, query_subset=N
                 # Prefer raw fetch for full context; skip huge/binary extensions
                 body = ""
                 raw_url = html_url
-                if not re.search(r"\.(png|jpg|jpeg|gif|pdf|zip|gz|ico|woff2?|ttf|mp4|exe|so|dll|jar|class|map)$", path, re.I):
+                if not re.search(r"\.(png|jpg|jpeg|gif|pdf|zip|gz|ico|woff2?|ttf|mp4|exe|so|dll|jar|class|map)$", path, re.I) and fetched < 10 and (time.time() - t_start) < 55:
                     body, raw_url = fetch_raw(repo, path)
                     fetched += 1
                 if not body:
