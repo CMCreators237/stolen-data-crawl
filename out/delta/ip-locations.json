@@ -1,0 +1,14 @@
+{
+  "locations": {},
+  "assignments": [
+    {
+      "worker": "delta",
+      "location": "runner",
+      "egress_ip": "13.66.135.51",
+      "country": "US",
+      "vpn_fallback": true,
+      "at": "2026-12-29T19:58:10Z"
+    }
+  ],
+  "vpn_fallback": true
+}

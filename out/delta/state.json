@@ -1,0 +1,23 @@
+{
+  "worker": "delta",
+  "campaign_id": "sdc-500-20261229",
+  "started_at": "2026-12-29T19:57:24Z",
+  "end_at": "2026-12-29T20:57:24Z",
+  "resume": false,
+  "t0_epoch": 1798574244.0,
+  "vpn": {
+    "label": "runner",
+    "egress_ip": "13.66.135.51",
+    "country": "US",
+    "health": "fallback_runner_ip",
+    "vpn_fallback": true
+  },
+  "last_tick_at": "2026-12-29T20:17:11Z",
+  "elapsed_min": 19.8,
+  "total_raw": 0,
+  "selected": 0,
+  "selected_value_usd": 0,
+  "raw_by_category": {},
+  "errors": [],
+  "last_push_ok": true
+}
