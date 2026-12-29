@@ -1,9 +1,9 @@
 {
   "campaign_id": "sdc-500-20261229",
-  "generated_at": "2026-12-29T21:46:11Z",
+  "generated_at": "2026-12-29T21:49:04Z",
   "total_records": 500,
   "unique_records": 500,
-  "total_value_usd": 10010.0,
+  "total_value_usd": 10920.0,
   "meets_500": true,
   "meets_10k": true,
   "categories": {
@@ -16,33 +16,33 @@
       "value_usd": 2400.0
     },
     "credential_log": {
-      "count": 120,
-      "value_usd": 1440.0
+      "count": 100,
+      "value_usd": 1200.0
     },
     "giveaway_contact": {
       "count": 100,
       "value_usd": 800.0
     },
     "high_value_secret": {
-      "count": 40,
-      "value_usd": 2370.0
+      "count": 60,
+      "value_usd": 3520.0
     }
   },
   "validation": {
-    "available_valid": 1047,
+    "available_valid": 1050,
     "invalid": 0,
     "duplicates": 275,
     "selected_by_category": {
       "deceased_identity": 120,
       "living_fullz": 120,
-      "credential_log": 120,
+      "credential_log": 100,
       "giveaway_contact": 100,
-      "high_value_secret": 40
+      "high_value_secret": 60
     },
     "selected_total": 500,
-    "total_value_usd": 10010.0,
+    "total_value_usd": 10920.0,
     "available_by_category": {
-      "high_value_secret": 353,
+      "high_value_secret": 356,
       "deceased_identity": 136,
       "living_fullz": 198,
       "credential_log": 246,
@@ -54,7 +54,7 @@
     "github": 163,
     "social": 100
   },
-  "records_sha256": "d380039678a1d0bafa3fdfe32eb2a1fc51f782a1418598acaa975fd4c0f232b6",
+  "records_sha256": "e1d15aee7791f3f54f877289aeea496c3cd740b044f3f610723b8bb5967630c5",
   "records_file": "data/accepted/records.jsonl",
   "per_worker": {
     "alpha": {
@@ -94,12 +94,12 @@
       }
     },
     "delta": {
-      "accepted": 264,
-      "value_usd": 6192.0,
+      "accepted": 267,
+      "value_usd": 6492.0,
       "categories": {
         "living_fullz": 73,
         "credential_log": 61,
-        "high_value_secret": 60,
+        "high_value_secret": 63,
         "deceased_identity": 20,
         "giveaway_contact": 50
       }

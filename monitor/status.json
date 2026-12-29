@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-29T21:44:59Z",
+  "updated_at": "2026-12-29T21:49:13Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 3810,
-  "elapsed_min": 63.5,
-  "total_raw": 1322,
+  "elapsed_sec": 4064,
+  "elapsed_min": 67.7,
+  "total_raw": 1325,
   "total_unique_selected": 500,
-  "total_value_usd": 33185.0,
-  "selected_value_usd": 9990.0,
+  "total_value_usd": 33485.0,
+  "selected_value_usd": 10920.0,
   "raw_by_category": {
     "credential_log": 325,
-    "high_value_secret": 421,
+    "high_value_secret": 424,
     "living_fullz": 246,
     "giveaway_contact": 175,
     "deceased_identity": 155
   },
   "available_by_category": {
-    "high_value_secret": 353,
+    "high_value_secret": 356,
     "deceased_identity": 136,
     "living_fullz": 198,
     "credential_log": 246,
@@ -25,9 +25,9 @@
   "selected_by_category": {
     "deceased_identity": 120,
     "living_fullz": 120,
-    "credential_log": 120,
+    "credential_log": 100,
     "giveaway_contact": 100,
-    "high_value_secret": 40
+    "high_value_secret": 60
   },
   "per_worker": {
     "alpha": {
@@ -67,12 +67,12 @@
       }
     },
     "delta": {
-      "raw": 264,
-      "value": 6192.0,
+      "raw": 267,
+      "value": 6492.0,
       "categories": {
         "living_fullz": 73,
         "credential_log": 61,
-        "high_value_secret": 60,
+        "high_value_secret": 63,
         "deceased_identity": 20,
         "giveaway_contact": 50
       }
@@ -293,8 +293,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:44:40Z",
-      "elapsed_min": 63.2,
+      "last_tick_at": "2026-12-29T21:46:08Z",
+      "elapsed_min": 64.7,
       "total_raw": 1322,
       "selected": 500,
       "selected_value_usd": 9990.0,
@@ -396,8 +396,8 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:44:40Z",
-      "elapsed_min": 63.2,
+      "updated_at": "2026-12-29T21:46:08Z",
+      "elapsed_min": 64.7,
       "selected": 500,
       "value_usd": 9990.0,
       "finalized": true,
@@ -406,7 +406,7 @@
     }
   },
   "gap_to_500": 0,
-  "gap_to_10k": 10.0,
+  "gap_to_10k": 0,
   "directives": {
     "alpha": {
       "worker": "alpha",
@@ -421,7 +421,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:44:59Z"
+      "updated_at": "2026-12-29T21:49:13Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -436,7 +436,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:44:59Z"
+      "updated_at": "2026-12-29T21:49:13Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -451,7 +451,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:44:59Z"
+      "updated_at": "2026-12-29T21:49:13Z"
     },
     "social": {
       "worker": "social",
@@ -465,13 +465,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:44:59Z"
+      "updated_at": "2026-12-29T21:49:13Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "freeze",
       "freeze": true,
-      "updated_at": "2026-12-29T21:44:59Z",
+      "updated_at": "2026-12-29T21:49:13Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }
