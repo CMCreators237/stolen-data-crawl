@@ -1,26 +1,27 @@
 {
   "worker": "charlie",
   "campaign_id": "sdc-500-20261229",
-  "started_at": "2026-12-29T19:55:36Z",
-  "end_at": "2026-12-29T20:55:36Z",
+  "started_at": "2026-12-29T20:41:29Z",
+  "end_at": "2026-12-29T21:41:29Z",
   "resume": false,
-  "pid": 3097,
+  "pid": 2919,
+  "phase": "collect",
   "vpn": {
-    "label": "runner",
-    "egress_ip": "20.29.38.5",
+    "label": "FastVPN-3",
+    "egress_ip": "173.255.162.64",
     "country": "US",
-    "health": "fallback_runner_ip",
-    "vpn_fallback": true
+    "health": "ok",
+    "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T20:19:37Z",
-  "elapsed_sec": 1436,
-  "records": 25,
+  "last_tick_at": "2026-12-29T20:41:53Z",
+  "elapsed_sec": 19,
+  "records": 185,
   "by_category": {
-    "giveaway_contact": 25
+    "giveaway_contact": 25,
+    "deceased_identity": 135,
+    "living_fullz": 25
   },
-  "value_usd": 200.0,
+  "value_usd": 4075.0,
   "errors": [],
-  "iterations": 54,
-  "last_push_ok": true,
-  "last_push_at": "2026-12-29T20:16:35Z"
+  "iterations": 3
 }
