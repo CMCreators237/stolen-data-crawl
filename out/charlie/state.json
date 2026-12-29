@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:24:21Z",
-  "elapsed_sec": 2567,
+  "last_tick_at": "2026-12-29T21:24:42Z",
+  "elapsed_sec": 2588,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,7 +23,7 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 362,
+  "iterations": 365,
   "last_push_ok": true,
   "last_push_at": "2026-12-29T21:21:39Z",
   "directive": {
