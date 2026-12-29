@@ -29,9 +29,9 @@
       "expected_country": "GB",
       "expected_city": "London",
       "assigned_worker": "social",
-      "egress_ip": "216.131.116.180",
+      "egress_ip": "216.131.116.73",
       "geo": {
-        "ip": "216.131.116.180",
+        "ip": "216.131.116.73",
         "city": "London",
         "region": "England",
         "country": "GB",
@@ -43,8 +43,8 @@
       },
       "health": "ok",
       "vpn_fallback": false,
-      "connected_at": "2026-12-29T21:22:31Z",
-      "log_tail": "est_gw result: via 10.1.0.1 dev eth0\n2026-12-29 21:22:29 TUN/TAP device tun0 opened\n2026-12-29 21:22:29 tun/tap device [tun0] opened\n2026-12-29 21:22:29 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 21:22:29 net_iface_up: set tun0 up\n2026-12-29 21:22:29 net_addr_v4_add: 172.21.89.45/23 dev tun0\n2026-12-29 21:22:29 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 21:22:29 dns up command exited with status 0\n2026-12-29 21:22:29 net_route_v4_add: 216.131.116.179/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 21:22:29 net_route_v4_add: 0.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 21:22:29 net_route_v4_add: 128.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 21:22:29 Initialization Sequence Completed\n2026-12-29 21:22:29 Data Channel: cipher 'AES-256-GCM', peer-id: 1, compression: 'stub'\n2026-12-29 21:22:29 Timers: ping 20, ping-restart 40\n2026-12-29 21:22:29 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
+      "connected_at": "2026-12-29T21:26:54Z",
+      "log_tail": "est_gw result: via 10.1.0.1 dev eth0\n2026-12-29 21:26:52 TUN/TAP device tun0 opened\n2026-12-29 21:26:52 tun/tap device [tun0] opened\n2026-12-29 21:26:52 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 21:26:52 net_iface_up: set tun0 up\n2026-12-29 21:26:52 net_addr_v4_add: 172.21.84.253/23 dev tun0\n2026-12-29 21:26:52 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 21:26:52 dns up command exited with status 0\n2026-12-29 21:26:52 net_route_v4_add: 216.131.116.71/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 21:26:52 net_route_v4_add: 0.0.0.0/1 via 172.21.84.1 dev [NULL] table 0 metric -1\n2026-12-29 21:26:52 net_route_v4_add: 128.0.0.0/1 via 172.21.84.1 dev [NULL] table 0 metric -1\n2026-12-29 21:26:52 Initialization Sequence Completed\n2026-12-29 21:26:52 Data Channel: cipher 'AES-256-GCM', peer-id: 1, compression: 'stub'\n2026-12-29 21:26:52 Timers: ping 20, ping-restart 40\n2026-12-29 21:26:52 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
     },
     "FastVPN-3": {
       "label": "FastVPN-3",
@@ -52,10 +52,10 @@
       "expected_country": "US",
       "expected_city": "New York",
       "assigned_worker": "social",
-      "egress_ip": "216.131.83.49",
+      "egress_ip": "216.131.83.8",
       "geo": {
-        "ip": "216.131.83.49",
-        "hostname": "216-131-83-49.jfk.as62651.net",
+        "ip": "216.131.83.8",
+        "hostname": "216-131-83-8.jfk.as62651.net",
         "city": "New York City",
         "region": "New York",
         "country": "US",
@@ -67,8 +67,8 @@
       },
       "health": "ok",
       "vpn_fallback": false,
-      "connected_at": "2026-12-29T21:23:48Z",
-      "log_tail": "best_gw result: via 10.1.0.1 dev eth0\n2026-12-29 21:23:46 TUN/TAP device tun0 opened\n2026-12-29 21:23:46 tun/tap device [tun0] opened\n2026-12-29 21:23:46 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 21:23:46 net_iface_up: set tun0 up\n2026-12-29 21:23:46 net_addr_v4_add: 172.21.88.197/23 dev tun0\n2026-12-29 21:23:46 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 21:23:46 dns up command exited with status 0\n2026-12-29 21:23:46 net_route_v4_add: 216.131.83.48/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 21:23:46 net_route_v4_add: 0.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 21:23:46 net_route_v4_add: 128.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 21:23:46 Initialization Sequence Completed\n2026-12-29 21:23:46 Data Channel: cipher 'AES-256-GCM', peer-id: 1, compression: 'stub'\n2026-12-29 21:23:46 Timers: ping 20, ping-restart 40\n2026-12-29 21:23:46 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
+      "connected_at": "2026-12-29T21:27:14Z",
+      "log_tail": "_best_gw result: via 10.1.0.1 dev eth0\n2026-12-29 21:27:12 TUN/TAP device tun0 opened\n2026-12-29 21:27:12 tun/tap device [tun0] opened\n2026-12-29 21:27:12 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 21:27:12 net_iface_up: set tun0 up\n2026-12-29 21:27:12 net_addr_v4_add: 172.21.88.211/23 dev tun0\n2026-12-29 21:27:12 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 21:27:12 dns up command exited with status 0\n2026-12-29 21:27:12 net_route_v4_add: 216.131.83.6/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 21:27:12 net_route_v4_add: 0.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 21:27:12 net_route_v4_add: 128.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 21:27:12 Initialization Sequence Completed\n2026-12-29 21:27:12 Data Channel: cipher 'AES-256-GCM', peer-id: 1, compression: 'stub'\n2026-12-29 21:27:12 Timers: ping 20, ping-restart 40\n2026-12-29 21:27:12 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
     }
   },
   "assignments": [
@@ -134,6 +134,20 @@
       "egress_ip": "216.131.114.11",
       "country": "DE",
       "at": "2026-12-29T21:25:07Z"
+    },
+    {
+      "worker": "social",
+      "location": "FastVPN-2",
+      "egress_ip": "216.131.116.73",
+      "country": "GB",
+      "at": "2026-12-29T21:26:54Z"
+    },
+    {
+      "worker": "social",
+      "location": "FastVPN-3",
+      "egress_ip": "216.131.83.8",
+      "country": "US",
+      "at": "2026-12-29T21:27:14Z"
     }
   ],
   "vpn_fallback": false

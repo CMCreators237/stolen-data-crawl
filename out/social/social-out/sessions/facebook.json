@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "datr",
+      "value": "PyU0aw0uFGxpCw4Cxxy4_Coq",
+      "domain": ".facebook.com",
+      "path": "/",
+      "expires": 1833139605.1748,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

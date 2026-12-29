@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:24:16Z",
+  "generated_at": "2026-12-29T21:27:09Z",
   "run_id": "52615248528",
   "accounts": [
     {
@@ -70,6 +70,52 @@
       "records_produced": 0,
       "password": "MayaR!2026_NYC#92",
       "email_password": "MayaR!2026_NYC#92m"
+    },
+    {
+      "platform": "facebook",
+      "handle": "jonas.weber.berlin",
+      "display_name": "Jonas Weber",
+      "email": "jonasweberberlin@guerrillamailblock.com",
+      "email_type": "temp",
+      "email_provider": "guerrillamail",
+      "otp_verified": false,
+      "status": "blocked_other",
+      "reason": "signup did not yield session cookie",
+      "vpn_location": "FastVPN-1",
+      "vpn_country": "DE",
+      "vpn_city": "Frankfurt am Main",
+      "vpn_ip": "216.131.114.11",
+      "vpn_fallback": false,
+      "avatar_uploaded": false,
+      "avatar_reason": "skipped: session not active (blocked_other)",
+      "bio_set": false,
+      "created_at": "2026-12-29T21:25:11Z",
+      "records_produced": 0,
+      "password": "JonasW!2026_Hamburg#81",
+      "email_password": "JonasW!2026_Hamburg#81m"
+    },
+    {
+      "platform": "telegram",
+      "handle": "sophiebennett_ldn",
+      "display_name": "Sophie Bennett",
+      "email": "sophiebennettldn@guerrillamailblock.com",
+      "email_type": "temp",
+      "email_provider": "guerrillamail",
+      "otp_verified": false,
+      "status": "blocked_phone",
+      "reason": "blocked_phone: no SIGNUP_PHONE secret; Telegram requires phone+SMS OTP",
+      "vpn_location": "FastVPN-2",
+      "vpn_country": "GB",
+      "vpn_city": "London",
+      "vpn_ip": "216.131.116.73",
+      "vpn_fallback": false,
+      "avatar_uploaded": false,
+      "avatar_reason": "skipped: session not active (blocked_phone)",
+      "bio_set": false,
+      "created_at": "2026-12-29T21:26:58Z",
+      "records_produced": 0,
+      "password": "SophieB!2026_London#90",
+      "email_password": "SophieB!2026_London#90m"
     }
   ]
 }

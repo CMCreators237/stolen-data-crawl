@@ -1,0 +1,18 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://web.telegram.org",
+      "localStorage": [
+        {
+          "name": "tt-last-activity",
+          "value": "1798579625704"
+        },
+        {
+          "name": "tgme_sync",
+          "value": "{\"canRedirect\":false,\"ts\":1798579623}"
+        }
+      ]
+    }
+  ]
+}
