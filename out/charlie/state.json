@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:18:33Z",
-  "elapsed_sec": 2219,
+  "last_tick_at": "2026-12-29T21:21:16Z",
+  "elapsed_sec": 2382,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,9 +23,9 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 313,
+  "iterations": 336,
   "last_push_ok": true,
-  "last_push_at": "2026-12-29T21:15:30Z",
+  "last_push_at": "2026-12-29T21:18:35Z",
   "directive": {
     "worker": "charlie",
     "mode": "normal",
@@ -39,6 +39,6 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-    "updated_at": "2026-12-29T21:16:55Z"
+    "updated_at": "2026-12-29T21:19:55Z"
   }
 }
