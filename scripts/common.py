@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Shared helpers for the stolen-data-crawl project (stdlib only)."""
-import os, re, json, time, random, hashlib, ssl, socket, subprocess, tempfile
+import os, re, json, time, random, hashlib, ssl, socket, subprocess, tempfile, threading
 import urllib.request, urllib.parse, urllib.error, http.client
 from datetime import datetime, timezone, date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PUSH_LOCK = threading.Lock()
 UA_POOL = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Safari/605.1.15",
@@ -889,6 +890,10 @@ def git(*args, cwd=None, check=True):
 
 def git_push(worker, message, paths, branch=None, retries=5):
     branch = branch or ("w/" + worker if worker != "delta" else "main")
+    with PUSH_LOCK:
+        return _git_push_locked(worker, message, paths, branch, retries)
+
+def _git_push_locked(worker, message, paths, branch, retries=5):
     for attempt in range(retries):
         try:
             existing = [p for p in paths if os.path.exists(os.path.join(ROOT, p))]
