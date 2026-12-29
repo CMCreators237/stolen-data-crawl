@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T21:49:13Z",
+  "updated_at": "2026-12-29T21:52:00Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 4064,
-  "elapsed_min": 67.7,
+  "elapsed_sec": 4231,
+  "elapsed_min": 70.5,
   "total_raw": 1325,
   "total_unique_selected": 500,
   "total_value_usd": 33485.0,
@@ -282,34 +282,34 @@
       "worker": "delta",
       "campaign_id": "sdc-500-20261229",
       "started_at": "2026-12-29T20:48:28Z",
-      "end_at": "2026-12-29T21:48:28Z",
-      "resume": false,
+      "end_at": "2026-12-29T21:58:53Z",
+      "resume": true,
       "t0_epoch": 1798576889.0,
       "phase": "monitor",
       "vpn": {
         "label": "FastVPN-1",
-        "egress_ip": "69.16.145.10",
+        "egress_ip": "216.131.114.131",
         "country": "DE",
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:46:08Z",
-      "elapsed_min": 64.7,
-      "total_raw": 1322,
+      "last_tick_at": "2026-12-29T21:49:13Z",
+      "elapsed_min": 67.7,
+      "total_raw": 1325,
       "selected": 500,
-      "selected_value_usd": 9990.0,
+      "selected_value_usd": 10920.0,
       "raw_by_category": {
         "credential_log": 325,
-        "high_value_secret": 421,
+        "high_value_secret": 424,
         "living_fullz": 246,
         "giveaway_contact": 175,
         "deceased_identity": 155
       },
       "errors": [],
       "last_push_ok": true,
-      "finalized_at": "2026-12-29T21:43:31Z",
+      "finalized_at": "2026-12-29T21:49:04Z",
       "final_total": 500,
-      "final_value_usd": 9990.0
+      "final_value_usd": 10920.0
     }
   },
   "heartbeats": {
@@ -396,10 +396,10 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:46:08Z",
-      "elapsed_min": 64.7,
+      "updated_at": "2026-12-29T21:49:13Z",
+      "elapsed_min": 67.7,
       "selected": 500,
-      "value_usd": 9990.0,
+      "value_usd": 10920.0,
       "finalized": true,
       "gapfilled": false,
       "phase": "monitor"
@@ -421,7 +421,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:49:13Z"
+      "updated_at": "2026-12-29T21:52:00Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -436,7 +436,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:49:13Z"
+      "updated_at": "2026-12-29T21:52:00Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -451,7 +451,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:49:13Z"
+      "updated_at": "2026-12-29T21:52:00Z"
     },
     "social": {
       "worker": "social",
@@ -465,13 +465,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+50: soft freeze low-yield sources; final flush expected by your 60-min end.",
-      "updated_at": "2026-12-29T21:49:13Z"
+      "updated_at": "2026-12-29T21:52:00Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "freeze",
       "freeze": true,
-      "updated_at": "2026-12-29T21:49:13Z",
+      "updated_at": "2026-12-29T21:52:00Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }

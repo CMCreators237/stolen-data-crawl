@@ -2219,3 +2219,122 @@
 - raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
 - heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:46:08Z"}
 
+## T+67.9 min (2026-12-29T21:49:23Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:46:08Z"}
+
+## T+68.1 min (2026-12-29T21:49:33Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+68.2 min (2026-12-29T21:49:42Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+68.4 min (2026-12-29T21:49:52Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+68.5 min (2026-12-29T21:50:02Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+68.7 min (2026-12-29T21:50:12Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+68.9 min (2026-12-29T21:50:22Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+69.0 min (2026-12-29T21:50:32Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+69.2 min (2026-12-29T21:50:41Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+69.4 min (2026-12-29T21:50:52Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+69.5 min (2026-12-29T21:51:01Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+69.7 min (2026-12-29T21:51:11Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+69.9 min (2026-12-29T21:51:21Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+70.0 min (2026-12-29T21:51:31Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+70.2 min (2026-12-29T21:51:40Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+70.3 min (2026-12-29T21:51:50Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+
+## T+70.5 min (2026-12-29T21:52:00Z)
+
+- raw=1325 selected=500 value=$33485.0 gap500=0 gap10k=$0
+- per-worker: {"alpha": 454, "bravo": 299, "charlie": 185, "social": 120, "delta": 267}
+- raw categories: {"credential_log": 325, "high_value_secret": 424, "living_fullz": 246, "giveaway_contact": 175, "deceased_identity": 155}
+- heartbeats: {"alpha": "2026-12-29T21:40:22Z", "bravo": "2026-12-29T21:38:19Z", "charlie": "2026-12-29T21:38:56Z", "social": "2026-12-29T21:37:45Z", "delta": "2026-12-29T21:49:13Z"}
+

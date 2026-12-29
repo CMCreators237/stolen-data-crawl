@@ -2,6 +2,6 @@
   "worker": "delta",
   "mode": "freeze",
   "freeze": true,
-  "updated_at": "2026-12-29T21:49:13Z",
+  "updated_at": "2026-12-29T21:52:00Z",
   "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
 }
