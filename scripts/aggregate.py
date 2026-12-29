@@ -37,7 +37,7 @@ def read_ref_json(ref, path, default=None):
 def load_all_records(include_delta=True):
     all_recs = []
     per_worker = {}
-    refs = [("w/" + w, w) for w in WORKERS]
+    refs = [("origin/w/" + w, w) for w in WORKERS]
     if include_delta:
         refs.append(("origin/main", "delta"))
     for ref, worker in refs:
@@ -168,7 +168,7 @@ def write_outputs(selected, stats, per_worker=None, accounts_public=None, ip_loc
 def finalize(campaign_id=None, spot_check=True):
     all_recs, per_worker = load_all_records()
     selected, stats = select_final(all_recs)
-    accounts = read_ref_json("w/social", "out/social/accounts-public.json", {"accounts": []}) or {"accounts": []}
+    accounts = read_ref_json("origin/w/social", "out/social/accounts-public.json", {"accounts": []}) or {"accounts": []}
     ip_locs = merge_ip_locations()
     manifest = write_outputs(selected, stats, per_worker, accounts, ip_locs, campaign_id=campaign_id)
     # spot-check 25 records (5/category)
@@ -188,7 +188,7 @@ def finalize(campaign_id=None, spot_check=True):
 def merge_ip_locations():
     merged = {"locations": {}, "assignments": [], "workers": {}, "vpn_fallback": False}
     for w in WORKERS:
-        data = read_ref_json("w/" + w, "out/%s/ip-locations.json" % w, {}) or {}
+        data = read_ref_json("origin/w/" + w, "out/%s/ip-locations.json" % w, {}) or {}
         if data.get("locations"):
             for k, v in data.get("locations", {}).items():
                 merged["locations"][k] = v

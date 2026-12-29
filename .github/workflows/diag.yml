@@ -1,0 +1,43 @@
+name: diag
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      FASTVPN_1: ${{ secrets.FASTVPN_1 }}
+      FASTVPN_2: ${{ secrets.FASTVPN_2 }}
+      FASTVPN_3: ${{ secrets.FASTVPN_3 }}
+      FASTVPN_USER: ${{ secrets.FASTVPN_USER }}
+      FASTVPN_PASS: ${{ secrets.FASTVPN_PASS }}
+      SEARCH_TOKEN: ${{ secrets.SEARCH_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: install
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq openvpn curl jq >/dev/null
+      - name: vpn test
+        run: |
+          set -x
+          echo "runner $(curl -s --max-time 10 https://ipinfo.io/json | jq -c '{ip,country,city}')"
+          timeout 120 python3 scripts/vpn.py connect --location FastVPN-1 --worker test --record /tmp/ip.json; echo "VPN_EXIT=$?"
+          echo "--- openvpn log tail ---"
+          tail -25 /tmp/stolen-vpn/openvpn.log || true
+          echo "--- egress ---"
+          curl -s --max-time 12 https://ipinfo.io/json || true
+          echo
+          echo "--- wiki test ---"
+          timeout 60 python3 -c "import sys; sys.path.insert(0,'scripts'); import common as c; ps=c.wiki_people(2024,'deaths',limit=3); print('WIKI',len(ps),ps[:1])"; echo "WIKI_EXIT=$?"
+          echo "--- pullpush test ---"
+          timeout 30 python3 -c "import sys; sys.path.insert(0,'scripts'); import crawl_giveaways as g; p=g.pullpush_posts('giveaways',3); print('PP',len(p))"; echo "PP_EXIT=$?"
+          echo "--- git push dry-run ---"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git push --dry-run origin HEAD:main; echo "PUSH_EXIT=$?"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diag
+          path: /tmp/ip.json
