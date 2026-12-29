@@ -20,8 +20,9 @@ def _flush(tag):
 
 def collect_cycle(state):
     # 1) fast bounded GitHub code search batch for creds/secrets/fullz
-    state.setdefault("gh_query_index", 3)
-    qs = ["DB_PASSWORD filename:.env", "SMTP_PASS filename:.env", "password= username= path:.env", "AKIA", "sk_live_"]
+    qs = ["JWT_SECRET filename:.env", "APP_KEY= filename:.env", "smtp_password", "AIza", "xoxb-", "mongodb+srv://", "password= username= path:.env"]
+    state["gh_query_index"] = int(time.time()) % len(qs)
+    state["gh_page"] = 1
     recs = crawl_github.collect("alpha", limit=25, state=state, cache_dir=CACHE, query_subset=qs)
     crawl_github.submit_records("alpha", recs, limit=25)
     _flush("github phase")

@@ -888,39 +888,48 @@ def git(*args, cwd=None, check=True):
         raise RuntimeError("git %s failed: %s" % (" ".join(args), p.stderr.strip()[:500]))
     return p.stdout
 
+def _git_run(args, timeout=30, capture=False):
+    try:
+        if capture:
+            p = subprocess.run(args, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, timeout=timeout)
+        else:
+            p = subprocess.run(args, cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=timeout)
+        return p
+    except Exception:
+        return None
+
 def git_push(worker, message, paths, branch=None, retries=5):
     branch = branch or ("w/" + worker if worker != "delta" else "main")
     with PUSH_LOCK:
         return _git_push_locked(worker, message, paths, branch, retries)
 
 def _git_push_locked(worker, message, paths, branch, retries=5):
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0")
     for attempt in range(retries):
         try:
             existing = [p for p in paths if os.path.exists(os.path.join(ROOT, p))]
             if not existing:
                 existing = ["."]
-            git("add", "-A", *existing, check=False)
-            p = subprocess.run(["git", "commit", "-m", message], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
-            if p.returncode != 0 and "nothing to commit" not in (p.stdout + p.stderr).lower():
-                pass
-            subprocess.run(["git", "fetch", "origin", branch, "--depth=1"], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=60)
+            subprocess.run(["git", "add", "-A", *existing], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=20)
+            subprocess.run(["git", "commit", "-m", message], cwd=ROOT, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=25)
+            _git_run(["git", "fetch", "origin", branch, "--depth=1"], timeout=20)
             if not branch.startswith("w/"):
-                subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
-            p = subprocess.run(["git", "push", "origin", "HEAD:" + branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
-            if p.returncode == 0:
+                _git_run(["git", "pull", "--rebase", "--autostash", "origin", branch], timeout=30)
+            p = _git_run(["git", "push", "origin", "HEAD:" + branch], timeout=35)
+            if p is not None and p.returncode == 0:
                 return True
             if branch.startswith("w/"):
-                # worker owns its branch; force push to avoid out/ state.json rebase conflicts on restart
-                subprocess.run(["git", "push", "--force", "origin", "HEAD:" + branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=90)
-                if subprocess.run(["git", "ls-remote", "origin", "refs/heads/" + branch], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, timeout=30).stdout.strip():
-                    # verify local HEAD equals remote branch
-                    local = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, stdout=subprocess.PIPE, text=True).stdout.strip()
-                    remote = subprocess.run(["git", "ls-remote", "origin", "refs/heads/" + branch], cwd=ROOT, stdout=subprocess.PIPE, text=True, timeout=30).stdout.split("\t")[0].strip()
-                    if local and local == remote:
+                _git_run(["git", "push", "--force", "origin", "HEAD:" + branch], timeout=35)
+                local = _git_run(["git", "rev-parse", "HEAD"], timeout=10, capture=True)
+                remote = _git_run(["git", "ls-remote", "origin", "refs/heads/" + branch], timeout=15, capture=True)
+                if local is not None and remote is not None:
+                    lsha = (local.stdout or "").strip()
+                    rsha = (remote.stdout or "").split("\t")[0].strip()
+                    if lsha and lsha == rsha:
                         return True
         except Exception:
             pass
-        time.sleep(4 * (attempt + 1))
+        time.sleep(2 * (attempt + 1))
     return False
 
 def fetch_main_file(path, worker=None):
