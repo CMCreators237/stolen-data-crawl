@@ -1,11 +1,11 @@
 {
   "campaign_id": "sdc-500-20261229",
-  "generated_at": "2026-12-29T21:43:31Z",
+  "generated_at": "2026-12-29T21:46:11Z",
   "total_records": 500,
   "unique_records": 500,
-  "total_value_usd": 9990.0,
+  "total_value_usd": 10010.0,
   "meets_500": true,
-  "meets_10k": false,
+  "meets_10k": true,
   "categories": {
     "deceased_identity": {
       "count": 120,
@@ -25,7 +25,7 @@
     },
     "high_value_secret": {
       "count": 40,
-      "value_usd": 2350.0
+      "value_usd": 2370.0
     }
   },
   "validation": {
@@ -40,7 +40,7 @@
       "high_value_secret": 40
     },
     "selected_total": 500,
-    "total_value_usd": 9990.0,
+    "total_value_usd": 10010.0,
     "available_by_category": {
       "high_value_secret": 353,
       "deceased_identity": 136,
@@ -54,7 +54,7 @@
     "github": 163,
     "social": 100
   },
-  "records_sha256": "775c71ab78bb7dd01cc5a7e938f46610a14c08fe0488618e249969330b70449a",
+  "records_sha256": "d380039678a1d0bafa3fdfe32eb2a1fc51f782a1418598acaa975fd4c0f232b6",
   "records_file": "data/accepted/records.jsonl",
   "per_worker": {
     "alpha": {

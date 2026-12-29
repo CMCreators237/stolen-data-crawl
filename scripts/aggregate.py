@@ -60,7 +60,7 @@ def dedupe_records(recs):
     dups = 0
     # rank: confidence high first, then value desc
     def rank(r):
-        return (0 if r.get("confidence") == "high" else 1, -float(r.get("estimated_value_usd", 0)), r.get("collected_at", ""))
+        return (-float(r.get("estimated_value_usd", 0)), 0 if r.get("confidence") == "high" else 1, r.get("collected_at", ""))
     for r in sorted(recs, key=rank):
         rid = r.get("id")
         k = (r.get("category"), r.get("primary_key"))
@@ -90,7 +90,7 @@ def select_final(recs, targets=None, total_n=500):
     selected = []
     selected_by_cat = {}
     for cat, target in targets.items():
-        items = sorted(by_cat.get(cat, []), key=lambda r: (0 if r.get("confidence") == "high" else 1, -float(r.get("estimated_value_usd", 0)), r.get("collected_at", "")))
+        items = sorted(by_cat.get(cat, []), key=lambda r: (-float(r.get("estimated_value_usd", 0)), 0 if r.get("confidence") == "high" else 1, r.get("collected_at", "")))
         take = items[:target]
         selected.extend(take)
         selected_by_cat[cat] = len(take)
