@@ -13,8 +13,8 @@
     "vpn_fallback": false
   },
   "node_pid": 3309,
-  "last_tick_at": "2026-12-29T21:04:00Z",
-  "elapsed_sec": 564,
+  "last_tick_at": "2026-12-29T21:04:36Z",
+  "elapsed_sec": 600,
   "records": 75,
   "by_category": {
     "living_fullz": 25,
@@ -24,7 +24,7 @@
   "node_alive": true,
   "node_exit": null,
   "errors": [],
-  "iterations": 36,
+  "iterations": 42,
   "directive": {
     "worker": "social",
     "mode": "normal",
@@ -40,5 +40,5 @@
     "updated_at": "2026-12-29T21:01:25Z"
   },
   "last_push_ok": true,
-  "last_push_at": "2026-12-29T21:01:03Z"
+  "last_push_at": "2026-12-29T21:04:06Z"
 }
