@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T20:51:00Z",
-  "elapsed_sec": 566,
+  "last_tick_at": "2026-12-29T20:53:55Z",
+  "elapsed_sec": 741,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,7 +23,7 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 80,
+  "iterations": 105,
   "last_push_ok": true,
   "last_push_at": "2026-12-29T20:50:53Z",
   "directive": {
@@ -38,7 +38,7 @@
     },
     "priority_sources": [],
     "new_seeds": [],
-    "notes": "Warm-up: confirm FastVPN egress and first accepted records; push every ~3 min.",
-    "updated_at": "2026-12-29T20:48:50Z"
+    "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
+    "updated_at": "2026-12-29T20:51:42Z"
   }
 }
