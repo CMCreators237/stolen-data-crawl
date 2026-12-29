@@ -79,6 +79,9 @@ jobs:
             if ! git rev-parse --verify HEAD >/dev/null 2>&1 || [ "$(git branch --show-current)" != "w/${{ inputs.worker }}" ]; then
               git checkout -B w/${{ inputs.worker }} origin/w/${{ inputs.worker }} 2>/dev/null || git checkout -B w/${{ inputs.worker }} origin/main
             fi
+            # Always run the latest scripts/config from main while keeping this worker's out/ history
+            git checkout origin/main -- scripts workers config schema assets package.json README.md .github 2>/dev/null || true
+            git commit -m "sync latest main code into w/${{ inputs.worker }}" || true
           fi
       - name: Run ${{ inputs.worker }} worker
         run: |
