@@ -6,9 +6,9 @@
       "expected_country": "DE",
       "expected_city": "Frankfurt",
       "assigned_worker": "delta",
-      "egress_ip": "216.131.114.35",
+      "egress_ip": "216.131.114.167",
       "geo": {
-        "ip": "216.131.114.35",
+        "ip": "216.131.114.167",
         "city": "Frankfurt am Main",
         "region": "Hesse",
         "country": "DE",
@@ -20,8 +20,8 @@
       },
       "health": "ok",
       "vpn_fallback": false,
-      "connected_at": "2026-12-29T20:22:08Z",
-      "log_tail": "best_gw result: via 10.1.0.1 dev eth0\n2026-12-29 20:22:05 TUN/TAP device tun0 opened\n2026-12-29 20:22:05 tun/tap device [tun0] opened\n2026-12-29 20:22:05 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 20:22:05 net_iface_up: set tun0 up\n2026-12-29 20:22:05 net_addr_v4_add: 172.21.85.63/23 dev tun0\n2026-12-29 20:22:05 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 20:22:05 dns up command exited with status 0\n2026-12-29 20:22:05 net_route_v4_add: 216.131.114.33/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 20:22:05 net_route_v4_add: 0.0.0.0/1 via 172.21.84.1 dev [NULL] table 0 metric -1\n2026-12-29 20:22:05 net_route_v4_add: 128.0.0.0/1 via 172.21.84.1 dev [NULL] table 0 metric -1\n2026-12-29 20:22:05 Initialization Sequence Completed\n2026-12-29 20:22:05 Data Channel: cipher 'AES-256-GCM', peer-id: 6, compression: 'stub'\n2026-12-29 20:22:05 Timers: ping 20, ping-restart 40\n2026-12-29 20:22:05 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
+      "connected_at": "2026-12-29T20:34:32Z",
+      "log_tail": "est_gw result: via 10.1.0.1 dev eth0\n2026-12-29 20:34:30 TUN/TAP device tun0 opened\n2026-12-29 20:34:30 tun/tap device [tun0] opened\n2026-12-29 20:34:30 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 20:34:30 net_iface_up: set tun0 up\n2026-12-29 20:34:30 net_addr_v4_add: 172.21.89.10/23 dev tun0\n2026-12-29 20:34:30 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvconf\n2026-12-29 20:34:30 dns up command exited with status 0\n2026-12-29 20:34:30 net_route_v4_add: 216.131.114.165/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 20:34:30 net_route_v4_add: 0.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 20:34:30 net_route_v4_add: 128.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 20:34:30 Initialization Sequence Completed\n2026-12-29 20:34:30 Data Channel: cipher 'AES-256-GCM', peer-id: 1, compression: 'stub'\n2026-12-29 20:34:30 Timers: ping 20, ping-restart 40\n2026-12-29 20:34:30 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
     }
   },
   "assignments": [
@@ -46,6 +46,13 @@
       "egress_ip": "216.131.114.35",
       "country": "DE",
       "at": "2026-12-29T20:22:08Z"
+    },
+    {
+      "worker": "delta",
+      "location": "FastVPN-1",
+      "egress_ip": "216.131.114.167",
+      "country": "DE",
+      "at": "2026-12-29T20:34:32Z"
     }
   ],
   "vpn_fallback": true

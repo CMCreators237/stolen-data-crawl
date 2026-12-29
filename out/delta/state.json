@@ -7,13 +7,13 @@
   "t0_epoch": 1798574136.0,
   "vpn": {
     "label": "FastVPN-1",
-    "egress_ip": "216.131.114.35",
+    "egress_ip": "216.131.114.167",
     "country": "DE",
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T20:33:11Z",
-  "elapsed_min": 37.6,
+  "last_tick_at": "2026-12-29T20:34:53Z",
+  "elapsed_min": 39.3,
   "total_raw": 165,
   "selected": 158,
   "selected_value_usd": 2320.0,
@@ -24,5 +24,6 @@
     "living_fullz": 8
   },
   "errors": [],
-  "last_push_ok": true
+  "last_push_ok": true,
+  "phase": "monitor"
 }
