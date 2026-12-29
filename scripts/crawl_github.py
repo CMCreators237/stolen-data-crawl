@@ -45,7 +45,7 @@ def fetch_raw(repo, path):
     for ref in ("HEAD", "main", "master"):
         url = "https://raw.githubusercontent.com/%s/%s/%s" % (repo, ref, urllib.parse.quote(path))
         try:
-            body = c.http_text(url, timeout=20, retries=0, max_bytes=600000)
+            body = c.http_text(url, timeout=8, retries=0, max_bytes=400000)
             if body and not body.startswith("404"):
                 return body, url
         except Exception:
@@ -106,7 +106,7 @@ def collect(worker="alpha", limit=60, state=None, cache_dir=None, query_subset=N
                     continue
                 recs = c.extract_generic_records(body[:400000], html_url, "github", worker, repo=repo, path=path, include_fullz=bool(re.search(r"fullz|leak|combo|dump|csv|txt", path + " " + q, re.I)), max_creds=25, max_secrets=20)
                 add(recs)
-                if fetched >= 35:
+                if fetched >= 12:
                     break
             if not used_api:
                 pass

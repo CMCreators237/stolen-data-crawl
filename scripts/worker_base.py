@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import os, sys, json, time, traceback
+import os, sys, json, time, traceback, threading
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common as c
 import vpn
@@ -35,14 +35,31 @@ def run_worker(worker, collect_cycle, duration=3600, campaign_id=None, resume=Fa
     state.update({
         "worker": worker, "campaign_id": campaign_id or c.campaign().get("campaign_id"),
         "started_at": started_at, "end_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(end_epoch)),
-        "resume": bool(resume), "pid": os.getpid(),
+        "resume": bool(resume), "pid": os.getpid(), "phase": "starting",
     })
+    c.write_json(state_path, state)
+    c.write_json(hb_path, {"worker": worker, "updated_at": c.now_iso(), "elapsed_sec": 0, "records": 0, "phase": "starting", "vpn": None})
+    stop_push = threading.Event()
+    def push_loop():
+        first = True
+        while not stop_push.wait(30 if first else 180):
+            first = False
+            try:
+                count, by, val = worker_counts(worker)
+                elapsed = int(time.time() - start_epoch)
+                c.write_json(hb_path, {"worker": worker, "updated_at": c.now_iso(), "elapsed_sec": elapsed, "records": count, "by_category": by, "value_usd": val, "vpn": state.get("vpn"), "phase": state.get("phase", "collect")})
+                c.git_push(worker, "%s: heartbeat %d records $%s at T+%ds" % (worker, count, val, elapsed), ["out/" + worker], branch=("main" if worker == "delta" else "w/" + worker), retries=2)
+            except Exception:
+                pass
+    t = threading.Thread(target=push_loop, daemon=True)
+    t.start()
     # Connect FastVPN
     try:
         vpn_res = vpn.connect_worker(worker, os.path.join(outdir, "ip-locations.json"), allow_fallback=True)
     except Exception as e:
         vpn_res = {"label": "runner", "health": "vpn_error", "error": str(e)[:300], "vpn_fallback": True}
     state["vpn"] = {"label": vpn_res.get("label"), "egress_ip": vpn_res.get("egress_ip"), "country": (vpn_res.get("geo") or {}).get("country"), "health": vpn_res.get("health"), "vpn_fallback": vpn_res.get("vpn_fallback", False)}
+    state["phase"] = "collect"
     c.write_json(state_path, state)
     last_push = time.time()
     last_directive = 0
@@ -90,6 +107,7 @@ def run_worker(worker, collect_cycle, duration=3600, campaign_id=None, resume=Fa
             except Exception:
                 pass
         time.sleep(2)
+    stop_push.set()
     # final flush
     count, by, val = worker_counts(worker)
     state.update({"finished_at": c.now_iso(), "final_records": count, "final_by_category": by, "final_value_usd": val, "errors": errors})

@@ -105,6 +105,7 @@ def connect_location(loc, record_path=None, worker="", timeout=45):
     p = sh(cmd, timeout=30)
     if p.returncode != 0:
         raise RuntimeError("openvpn start failed: " + (p.stderr or p.stdout)[-400:])
+    sh(["sudo", "chmod", "644", log_path], timeout=10)
     start = time.time()
     info = None
     candidate_ips = []
@@ -123,12 +124,16 @@ def connect_location(loc, record_path=None, worker="", timeout=45):
     fallback = False
     if not info or str(info.get("country", "")).upper() != loc.get("country", "").upper():
         health = "country_mismatch" if info else "failed"
+    try:
+        log_tail = open(log_path, encoding="utf-8", errors="replace").read()[-1000:] if os.path.exists(log_path) else ""
+    except Exception:
+        log_tail = ""
     entry = {
         "label": loc["label"], "secret": loc["secret"], "expected_country": loc.get("country"),
         "expected_city": loc.get("city"), "assigned_worker": worker or loc.get("assigned_worker", ""),
         "egress_ip": (info or {}).get("ip"), "geo": info or {}, "health": health,
         "vpn_fallback": fallback, "connected_at": c.now_iso(),
-        "log_tail": (open(log_path).read()[-1000:] if os.path.exists(log_path) else ""),
+        "log_tail": log_tail,
     }
     if record_path:
         existing = c.read_json(record_path, {"locations": {}, "assignments": [], "vpn_fallback": False}) or {}
