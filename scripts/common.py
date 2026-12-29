@@ -699,9 +699,67 @@ def _entity_label(ent, qid):
     except Exception:
         return ""
 
+def _qlever_sparql(query, timeout=45):
+    url = "https://qlever.dev/api/wikidata?query=" + urllib.parse.quote(query)
+    headers = {"Accept": "application/sparql-results+json", "User-Agent": "stolen-data-crawl/1.0 (public data research)"}
+    data = http_json(url, headers=headers, timeout=timeout, retries=1)
+    return data.get("results", {}).get("bindings", [])
+
+def _wiki_people_qlever(year, kind="deaths", limit=200):
+    pre = "PREFIX wdt: <http://www.wikidata.org/prop/direct/> PREFIX wd: <http://www.wikidata.org/entity/> PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> "
+    if kind == "deaths":
+        q = pre + """SELECT ?item ?name ?dob ?dod ?placeName ?countryName WHERE {
+  ?item wdt:P31 wd:Q5; wdt:P570 ?dod; wdt:P569 ?dob; wdt:P20 ?place .
+  ?place wdt:P17 ?country .
+  ?item rdfs:label ?name . FILTER(LANG(?name) = "en")
+  ?place rdfs:label ?placeName . FILTER(LANG(?placeName) = "en")
+  ?country rdfs:label ?countryName . FILTER(LANG(?countryName) = "en")
+  FILTER(YEAR(?dod) = %d && ?dob < ?dod)
+} ORDER BY DESC(?dod) LIMIT %d""" % (year, limit)
+    else:
+        q = pre + """SELECT ?item ?name ?dob ?placeName ?countryName WHERE {
+  ?item wdt:P31 wd:Q5; wdt:P569 ?dob; wdt:P19 ?place .
+  ?place wdt:P17 ?country .
+  ?item rdfs:label ?name . FILTER(LANG(?name) = "en")
+  ?place rdfs:label ?placeName . FILTER(LANG(?placeName) = "en")
+  ?country rdfs:label ?countryName . FILTER(LANG(?countryName) = "en")
+  FILTER(YEAR(?dob) = %d)
+  FILTER NOT EXISTS { ?item wdt:P570 ?death }
+} ORDER BY ?dob LIMIT %d""" % (year, limit)
+    rows = _qlever_sparql(q, timeout=45)
+    out = []
+    for b in rows:
+        try:
+            qid = b["item"]["value"].rstrip("/").split("/")[-1]
+            name = b.get("name", {}).get("value", "").strip()
+            dob = b.get("dob", {}).get("value", "")[:10]
+            place = b.get("placeName", {}).get("value", "").strip()
+            country = b.get("countryName", {}).get("value", "").strip()
+            if not name or " " not in name or not dob or not place or not country:
+                continue
+            item = {"qid": qid, "name": name, "dob": dob, "place": place, "country": country}
+            if kind == "deaths":
+                dod = b.get("dod", {}).get("value", "")[:10]
+                if not dod or dob >= dod:
+                    continue
+                item["dod"] = dod
+            out.append(item)
+            if len(out) >= limit:
+                break
+        except Exception:
+            continue
+    return out
+
 def wiki_people(year, kind="deaths", limit=200):
+    try:
+        qp = _wiki_people_qlever(year, kind, limit=limit)
+        if qp:
+            return qp
+    except Exception:
+        pass
     cat = "%d %s" % (year, kind)
     titles = _wiki_category_members(cat, limit=limit + 60)
+    titles = [t for t in titles if not t.startswith("Deaths in ") and not t.startswith("List of ") and not t.startswith("Births in ")]
     t2q = _wiki_titles_to_qids(titles)
     qids = list(dict.fromkeys(t2q.values()))
     ents = _wiki_entities(qids)
