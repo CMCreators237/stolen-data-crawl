@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T21:04:18Z",
+  "updated_at": "2026-12-29T21:07:27Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 1369,
-  "elapsed_min": 22.8,
+  "elapsed_sec": 1558,
+  "elapsed_min": 26.0,
   "total_raw": 554,
   "total_unique_selected": 500,
   "total_value_usd": 10875.0,
@@ -112,8 +112,8 @@
       "pastes_done": true,
       "gh_query_index": 3,
       "gh_page": 2,
-      "last_tick_at": "2026-12-29T21:04:04Z",
-      "elapsed_sec": 1327,
+      "last_tick_at": "2026-12-29T21:07:11Z",
+      "elapsed_sec": 1514,
       "records": 179,
       "by_category": {
         "giveaway_contact": 50,
@@ -123,9 +123,9 @@
       },
       "value_usd": 3844.0,
       "errors": [],
-      "iterations": 219,
+      "iterations": 263,
       "last_push_ok": true,
-      "last_push_at": "2026-12-29T21:01:58Z",
+      "last_push_at": "2026-12-29T21:05:00Z",
       "directive": {
         "worker": "bravo",
         "mode": "normal",
@@ -138,8 +138,8 @@
         },
         "priority_sources": [],
         "new_seeds": [],
-        "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-        "updated_at": "2026-12-29T21:01:25Z"
+        "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
+        "updated_at": "2026-12-29T21:04:18Z"
       }
     },
     "charlie": {
@@ -157,8 +157,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:03:10Z",
-      "elapsed_sec": 1296,
+      "last_tick_at": "2026-12-29T21:06:15Z",
+      "elapsed_sec": 1481,
       "records": 185,
       "by_category": {
         "giveaway_contact": 25,
@@ -167,9 +167,9 @@
       },
       "value_usd": 4075.0,
       "errors": [],
-      "iterations": 183,
+      "iterations": 209,
       "last_push_ok": true,
-      "last_push_at": "2026-12-29T21:00:07Z",
+      "last_push_at": "2026-12-29T21:03:12Z",
       "directive": {
         "worker": "charlie",
         "mode": "normal",
@@ -182,8 +182,8 @@
         },
         "priority_sources": [],
         "new_seeds": [],
-        "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-        "updated_at": "2026-12-29T21:01:25Z"
+        "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
+        "updated_at": "2026-12-29T21:04:18Z"
       }
     },
     "social": {
@@ -201,8 +201,8 @@
         "vpn_fallback": false
       },
       "node_pid": 3309,
-      "last_tick_at": "2026-12-29T21:04:00Z",
-      "elapsed_sec": 564,
+      "last_tick_at": "2026-12-29T21:07:02Z",
+      "elapsed_sec": 746,
       "records": 75,
       "by_category": {
         "living_fullz": 25,
@@ -212,7 +212,7 @@
       "node_alive": true,
       "node_exit": null,
       "errors": [],
-      "iterations": 36,
+      "iterations": 71,
       "directive": {
         "worker": "social",
         "mode": "normal",
@@ -224,11 +224,11 @@
         },
         "priority_sources": [],
         "new_seeds": [],
-        "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
-        "updated_at": "2026-12-29T21:01:25Z"
+        "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
+        "updated_at": "2026-12-29T21:04:18Z"
       },
       "last_push_ok": true,
-      "last_push_at": "2026-12-29T21:01:03Z"
+      "last_push_at": "2026-12-29T21:04:06Z"
     },
     "delta": {
       "worker": "delta",
@@ -245,8 +245,8 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:01:25Z",
-      "elapsed_min": 19.9,
+      "last_tick_at": "2026-12-29T21:04:18Z",
+      "elapsed_min": 22.8,
       "total_raw": 554,
       "selected": 500,
       "selected_value_usd": 9936.0,
@@ -283,8 +283,8 @@
     },
     "bravo": {
       "worker": "bravo",
-      "updated_at": "2026-12-29T21:04:06Z",
-      "elapsed_sec": 1331,
+      "updated_at": "2026-12-29T21:07:11Z",
+      "elapsed_sec": 1516,
       "records": 179,
       "by_category": {
         "giveaway_contact": 50,
@@ -304,8 +304,8 @@
     },
     "charlie": {
       "worker": "charlie",
-      "updated_at": "2026-12-29T21:03:12Z",
-      "elapsed_sec": 1303,
+      "updated_at": "2026-12-29T21:06:15Z",
+      "elapsed_sec": 1481,
       "records": 185,
       "by_category": {
         "giveaway_contact": 25,
@@ -324,8 +324,8 @@
     },
     "social": {
       "worker": "social",
-      "updated_at": "2026-12-29T21:04:00Z",
-      "elapsed_sec": 564,
+      "updated_at": "2026-12-29T21:07:02Z",
+      "elapsed_sec": 746,
       "records": 75,
       "by_category": {
         "living_fullz": 25,
@@ -344,8 +344,8 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:01:25Z",
-      "elapsed_min": 19.9,
+      "updated_at": "2026-12-29T21:04:18Z",
+      "elapsed_min": 22.8,
       "selected": 500,
       "value_usd": 9936.0,
       "finalized": false,
@@ -369,7 +369,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-      "updated_at": "2026-12-29T21:04:18Z"
+      "updated_at": "2026-12-29T21:07:27Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -384,7 +384,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-      "updated_at": "2026-12-29T21:04:18Z"
+      "updated_at": "2026-12-29T21:07:27Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -399,7 +399,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-      "updated_at": "2026-12-29T21:04:18Z"
+      "updated_at": "2026-12-29T21:07:27Z"
     },
     "social": {
       "worker": "social",
@@ -413,13 +413,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-      "updated_at": "2026-12-29T21:04:18Z"
+      "updated_at": "2026-12-29T21:07:27Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "normal",
       "freeze": false,
-      "updated_at": "2026-12-29T21:04:18Z",
+      "updated_at": "2026-12-29T21:07:27Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }
