@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:27:47Z",
-  "elapsed_sec": 2773,
+  "last_tick_at": "2026-12-29T21:30:23Z",
+  "elapsed_sec": 2929,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,9 +23,9 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 391,
+  "iterations": 413,
   "last_push_ok": true,
-  "last_push_at": "2026-12-29T21:24:44Z",
+  "last_push_at": "2026-12-29T21:27:48Z",
   "directive": {
     "worker": "charlie",
     "mode": "normal",
@@ -39,6 +39,6 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-    "updated_at": "2026-12-29T21:22:58Z"
+    "updated_at": "2026-12-29T21:26:06Z"
   }
 }
