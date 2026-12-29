@@ -95,28 +95,29 @@ async function createMailbox(persona) {
     }
   }
   // Guerrilla Mail fallback (mail.tm/mail.gw often have no domains or are unreachable)
-  try {
-    const localAlnum = local.replace(/[^a-z0-9]/g, "") || ("user" + rand(1000, 9999));
-    const base = "https://api.guerrillamail.com/ajax.php";
-    const r1 = await (await fetch(`${base}?f=get_email_address&lang=en&site=guerrillamail.com`, { signal: AbortSignal.timeout(15000) })).json();
-    let sid = r1.sid_token, addr = r1.email_addr || "";
-    if (sid) {
+  // Retry: right after a VPN reconnect DNS/TLS can fail transiently for a few seconds.
+  const localAlnum = local.replace(/[^a-z0-9]/g, "") || ("user" + rand(1000, 9999));
+  const base = "https://api.guerrillamail.com/ajax.php";
+  for (let attempt = 0; attempt < 4; attempt++) {
+    try {
+      if (attempt > 0) await sleep(2500);
+      const r1 = await (await fetch(`${base}?f=get_email_address&lang=en&site=guerrillamail.com`, { signal: AbortSignal.timeout(15000) })).json();
+      let sid = r1.sid_token, addr = r1.email_addr || "";
+      if (!sid || !addr) throw new Error("empty get_email_address response");
       const r2 = await (await fetch(`${base}?f=set_email_user&email_user=${encodeURIComponent(localAlnum)}&lang=en&site=guerrillamail.com&sid_token=${sid}`, { signal: AbortSignal.timeout(15000) })).json();
       if (r2.email_addr) addr = r2.email_addr;
       if (r2.sid_token) sid = r2.sid_token;
-    }
-    if (addr && sid) {
       const mb = { provider: "guerrillamail", email: addr, password: pass, token: sid, tokenAt: Date.now() };
       try {
         const lst = await (await fetch(`${base}?f=check_email&seq=0&sid_token=${sid}`, { signal: AbortSignal.timeout(12000) })).json();
         const key = persona.platform + "|" + addr;
         mailSeen.set(key, new Set((lst.list || []).map((m) => String(m.mail_id))));
       } catch {}
-      shLog(`mailbox guerrillamail for ${persona.platform}: ${addr}`);
+      shLog(`mailbox guerrillamail for ${persona.platform}: ${addr} (attempt ${attempt + 1})`);
       return mb;
+    } catch (e) {
+      shLog(`mailbox guerrillamail attempt ${attempt + 1} failed for ${persona.platform}: ${String(e.message).slice(0, 120)}`);
     }
-  } catch (e) {
-    shLog(`mailbox guerrillamail failed for ${persona.platform}: ${String(e.message).slice(0, 140)}`);
   }
   return { provider: "none", email: `${local}@mail.tm`, password: pass, token: null };
 }
