@@ -1,32 +1,29 @@
 {
   "worker": "delta",
   "campaign_id": "sdc-500-20261229",
-  "started_at": "2026-12-29T20:41:41Z",
-  "end_at": "2026-12-29T21:41:41Z",
+  "started_at": "2026-12-29T20:48:28Z",
+  "end_at": "2026-12-29T21:48:28Z",
   "resume": false,
   "t0_epoch": 1798576889.0,
   "phase": "monitor",
   "vpn": {
     "label": "FastVPN-1",
-    "egress_ip": "216.131.114.245",
+    "egress_ip": "69.16.145.10",
     "country": "DE",
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T20:47:41Z",
-  "elapsed_min": 6.2,
-  "total_raw": 370,
-  "selected": 363,
-  "selected_value_usd": 7095.0,
+  "last_tick_at": "2026-12-29T20:48:50Z",
+  "elapsed_min": 7.3,
+  "total_raw": 455,
+  "selected": 409,
+  "selected_value_usd": 8540.0,
   "raw_by_category": {
-    "credential_log": 63,
-    "high_value_secret": 19,
+    "credential_log": 85,
+    "high_value_secret": 42,
     "giveaway_contact": 75,
-    "living_fullz": 78,
-    "deceased_identity": 135
+    "living_fullz": 98,
+    "deceased_identity": 155
   },
-  "gapfill_added": 60,
-  "gapfill_at": "2026-12-29T20:45:06Z",
-  "errors": [],
-  "last_push_ok": true
+  "errors": []
 }

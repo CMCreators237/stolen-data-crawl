@@ -1,0 +1,15 @@
+{
+  "worker": "charlie",
+  "mode": "normal",
+  "freeze": false,
+  "quota_targets": {
+    "deceased_identity": 120,
+    "living_fullz": 20,
+    "giveaway_contact": 20,
+    "target_value_usd": 3560
+  },
+  "priority_sources": [],
+  "new_seeds": [],
+  "notes": "Warm-up: confirm FastVPN egress and first accepted records; push every ~3 min.",
+  "updated_at": "2026-12-29T20:48:50Z"
+}

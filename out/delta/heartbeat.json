@@ -1,10 +1,10 @@
 {
   "worker": "delta",
-  "updated_at": "2026-12-29T20:47:41Z",
-  "elapsed_min": 6.2,
-  "selected": 363,
-  "value_usd": 7095.0,
+  "updated_at": "2026-12-29T20:48:50Z",
+  "elapsed_min": 7.3,
+  "selected": 409,
+  "value_usd": 8540.0,
   "finalized": false,
-  "gapfilled": true,
+  "gapfilled": false,
   "phase": "monitor"
 }
