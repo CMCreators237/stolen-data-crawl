@@ -1,0 +1,16 @@
+{
+  "worker": "alpha",
+  "campaign_id": "sdc-500-20261229",
+  "started_at": "2026-12-29T20:41:35Z",
+  "end_at": "2026-12-29T21:41:35Z",
+  "resume": false,
+  "pid": 2891,
+  "phase": "collect",
+  "vpn": {
+    "label": "FastVPN-1",
+    "egress_ip": "69.16.145.64",
+    "country": "DE",
+    "health": "ok",
+    "vpn_fallback": false
+  }
+}

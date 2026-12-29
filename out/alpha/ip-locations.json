@@ -1,0 +1,37 @@
+{
+  "locations": {
+    "FastVPN-1": {
+      "label": "FastVPN-1",
+      "secret": "FASTVPN_1",
+      "expected_country": "DE",
+      "expected_city": "Frankfurt",
+      "assigned_worker": "alpha",
+      "egress_ip": "69.16.145.64",
+      "geo": {
+        "ip": "69.16.145.64",
+        "city": "Frankfurt am Main",
+        "region": "Hesse",
+        "country": "DE",
+        "loc": "50.0979,8.5999",
+        "org": "AS62240 Clouvider Limited",
+        "postal": "65933",
+        "timezone": "Europe/Berlin",
+        "readme": "https://ipinfo.io/missingauth"
+      },
+      "health": "ok",
+      "vpn_fallback": false,
+      "connected_at": "2026-12-29T20:41:40Z",
+      "log_tail": "gw result: via 10.0.128.1 dev enp39s0\n2026-12-29 20:41:38 TUN/TAP device tun0 opened\n2026-12-29 20:41:38 tun/tap device [tun0] opened\n2026-12-29 20:41:38 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 20:41:38 net_iface_up: set tun0 up\n2026-12-29 20:41:38 net_addr_v4_add: 172.21.88.28/23 dev tun0\n2026-12-29 20:41:38 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvectl\n2026-12-29 20:41:38 dns up command exited with status 0\n2026-12-29 20:41:38 net_route_v4_add: 69.16.145.62/32 via 10.0.128.1 dev [NULL] table 0 metric -1\n2026-12-29 20:41:38 net_route_v4_add: 0.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 20:41:38 net_route_v4_add: 128.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 20:41:38 Initialization Sequence Completed\n2026-12-29 20:41:38 Data Channel: cipher 'AES-256-GCM', peer-id: 2, compression: 'stub'\n2026-12-29 20:41:38 Timers: ping 20, ping-restart 40\n2026-12-29 20:41:38 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
+    }
+  },
+  "assignments": [
+    {
+      "worker": "alpha",
+      "location": "FastVPN-1",
+      "egress_ip": "69.16.145.64",
+      "country": "DE",
+      "at": "2026-12-29T20:41:40Z"
+    }
+  ],
+  "vpn_fallback": false
+}

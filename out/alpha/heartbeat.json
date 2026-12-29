@@ -1,0 +1,19 @@
+{
+  "worker": "alpha",
+  "updated_at": "2026-12-29T20:42:05Z",
+  "elapsed_sec": 30,
+  "records": 55,
+  "by_category": {
+    "credential_log": 51,
+    "high_value_secret": 4
+  },
+  "value_usd": 812.0,
+  "vpn": {
+    "label": "FastVPN-1",
+    "egress_ip": "69.16.145.64",
+    "country": "DE",
+    "health": "ok",
+    "vpn_fallback": false
+  },
+  "phase": "collect"
+}
