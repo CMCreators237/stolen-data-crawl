@@ -94,6 +94,30 @@ async function createMailbox(persona) {
       shLog(`mailbox ${provider} failed for ${persona.platform}: ${String(e.message).slice(0, 160)}`);
     }
   }
+  // Guerrilla Mail fallback (mail.tm/mail.gw often have no domains or are unreachable)
+  try {
+    const localAlnum = local.replace(/[^a-z0-9]/g, "") || ("user" + rand(1000, 9999));
+    const base = "https://api.guerrillamail.com/ajax.php";
+    const r1 = await (await fetch(`${base}?f=get_email_address&lang=en&site=guerrillamail.com`, { signal: AbortSignal.timeout(15000) })).json();
+    let sid = r1.sid_token, addr = r1.email_addr || "";
+    if (sid) {
+      const r2 = await (await fetch(`${base}?f=set_email_user&email_user=${encodeURIComponent(localAlnum)}&lang=en&site=guerrillamail.com&sid_token=${sid}`, { signal: AbortSignal.timeout(15000) })).json();
+      if (r2.email_addr) addr = r2.email_addr;
+      if (r2.sid_token) sid = r2.sid_token;
+    }
+    if (addr && sid) {
+      const mb = { provider: "guerrillamail", email: addr, password: pass, token: sid, tokenAt: Date.now() };
+      try {
+        const lst = await (await fetch(`${base}?f=check_email&seq=0&sid_token=${sid}`, { signal: AbortSignal.timeout(12000) })).json();
+        const key = persona.platform + "|" + addr;
+        mailSeen.set(key, new Set((lst.list || []).map((m) => String(m.mail_id))));
+      } catch {}
+      shLog(`mailbox guerrillamail for ${persona.platform}: ${addr}`);
+      return mb;
+    }
+  } catch (e) {
+    shLog(`mailbox guerrillamail failed for ${persona.platform}: ${String(e.message).slice(0, 140)}`);
+  }
   return { provider: "none", email: `${local}@mail.tm`, password: pass, token: null };
 }
 
@@ -120,6 +144,28 @@ async function pollOtp(mb, platform, timeoutSec = 80) {
   const seenKey = platform + "|" + mb.email;
   if (!mailSeen.has(seenKey)) mailSeen.set(seenKey, new Set());
   const seen = mailSeen.get(seenKey);
+  if (mb.provider === "guerrillamail") {
+    const gbase = "https://api.guerrillamail.com/ajax.php";
+    while (Date.now() < deadline) {
+      try {
+        const lst = await (await fetch(`${gbase}?f=check_email&seq=0&sid_token=${mb.token}`, { signal: AbortSignal.timeout(12000) })).json();
+        for (const m of (lst.list || [])) {
+          const id = String(m.mail_id);
+          if (seen.has(id)) continue;
+          seen.add(id);
+          let body = [m.mail_subject, m.mail_excerpt].filter(Boolean).join("\n");
+          try {
+            const det = await (await fetch(`${gbase}?f=fetch_email&email_id=${id}&sid_token=${mb.token}`, { signal: AbortSignal.timeout(12000) })).json();
+            body = [det.mail_subject, det.mail_body || det.mail_excerpt].filter(Boolean).join("\n");
+          } catch {}
+          const code = extractCode(body) || extractCode(m.mail_subject || "");
+          if (code) { shLog(`OTP for ${platform}: ${code}`); return code; }
+        }
+      } catch (e) { shLog(`OTP poll guerrillamail ${platform}: ${String(e.message).slice(0, 100)}`); }
+      await sleep(4500);
+    }
+    return null;
+  }
   while (Date.now() < deadline) {
     mb = await refreshMailToken(mb);
     try {
@@ -530,7 +576,10 @@ async function main() {
       account.reason = "playwright/chromium unavailable in job";
     }
     accounts.push(account);
-    // private inventory updated incrementally
+    // public + private inventories updated incrementally after every platform (so partial results survive freeze)
+    const pubNow = { generated_at: nowIso(), run_id: RUN_ID, campaign_id: campaignCfg.campaign_id, active_sessions: accounts.filter((a) => a.status === "active").length, accounts: accounts.map((a) => ({ ...a })) };
+    writeJson(path.join(OUT, "accounts-public.json"), pubNow);
+    writeJson(path.join(SOCIAL_OUT, "accounts-public.json"), pubNow);
     writeJson(path.join(SOCIAL_OUT, "accounts.json"), { generated_at: nowIso(), run_id: RUN_ID, accounts: accounts.map((a) => ({ ...a, password: (personas.find((p) => p.platform === a.platform) || {}).password || "", email_password: mailboxes[a.platform]?.password || "", email_provider: mailboxes[a.platform]?.provider || "" })) });
     shLog(`${persona.platform}: status=${account.status} otp=${account.otp_verified} avatar=${account.avatar_uploaded} reason=${account.reason}`);
   }
