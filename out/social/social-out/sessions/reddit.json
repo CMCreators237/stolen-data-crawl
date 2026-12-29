@@ -1,0 +1,112 @@
+{
+  "cookies": [
+    {
+      "name": "_GRECAPTCHA",
+      "value": "09AKhCRwiVYcfW5g8m3GmwBrwidNA2S89GoXHkxqP3p9SL3qd1Lwq_86oZfuz7zujOTf0H00f1ghJ8E4etE-1IUqU",
+      "domain": "www.google.com",
+      "path": "/recaptcha",
+      "expires": 1814129762.795274,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "loid",
+      "value": "000000002u2jouw28i.2.1798577754762.Z0FBQUFBQnJOQjVhcU5DRC1ERE1BMEItWkZOUlJLTkxRTnBQdGhjbllXRzhwUGpvQlZ4Q29xal92ZW1kcFc2TmVjZXZra3A5OU15UDRNeHlfZlNYb2F0REZzajMwQXhwRmNFNEY3dW11NGV6NHVJSWFrMHhpMWNHNFRWeW50WHAzOWJzeXN5T2hLNHM",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": 1833137755.047283,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "csrf_token",
+      "value": "19ec525b167f4fc6f61caa071cd8df6a",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "token_v2",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IlNIQTI1NjpzS3dsMnlsV0VtMjVmcXhwTU40cWY4MXE2OWFFdWFyMnpLMUdhVGxjdWNZIiwidHlwIjoiSldUIn0.eyJpc3MiOiJodHRwczovL3d3dy5yZWRkaXQuY29tIiwic3ViIjoibG9pZCIsImV4cCI6MTc5ODY2NDE1NC43NjI2OTgsImlhdCI6MTc5ODU3Nzc1NC43NjI2OTgsImp0aSI6InJVNnhiUFktSkdhajRTV3F0ZDZLUWNBOExnVDhGdyIsImNpZCI6IjBSLVdBTWh1b28tTXlRIiwibGlkIjoidDJfMnUyam91dzI4aSIsImxjYSI6MTc5ODU3Nzc1NDc2Miwic2NwIjoiZUp4a2tWSE8zREFJaE9fQ3MwX1FxMVJWNWRoa0Z6VTJFZUNzOXZZVldaT045TDhOOEdVTWs5LVFxMklsZy1SS01GZElnQzNUQmdsMkl1LVh3cU9mUk84OGVzR0czUlFTRk1GYTZaVFRZOTB5Q1NSNGtockxHeEpReFc1a0xqYzZzT1dlSHdnSkd0ZkNmYVhIcFUxb0djYmlkbzFyV0RXdUcwOXE3dFc0ZHJicHd2YkUtR1pudFNrVnRfV2pUUEs2VXZrVUxfcm5ON1czanVXN19TNTBaTU9HcXZtQjNwbEpDTzRzZnJybXc5OVRrMUZzQ0ZhMTkzYVNPcFoyM3E1ajBTSzBPSGQ4MXZQWFpqSXVwMmw1WnZ0MTF5OGh3MXVlMXpEcUFHYXNNWTh5eHBGMXpLODZnTVlWSlJ0TEVOOUdJRmN1Zl8yWFlMODJfVG00ZmVLSDcwYmM5WWJmbW9GNkxrR2MtaVZrQ0hfLUR3QVExZVRSIiwiZmxvIjoxfQ.py8J9kviIsaOdyOlIfU3mNdEBXaaqbRPiOiUq0nhEokhBbWE2fjq9_JM87-YGD6dR6_lkkt7NLLEaRdfVLBnOci7zMd2uu76iXb-LIhc53MDIjSafeqvOGkvnH0eb2IT9VCaD9zPe12OfzPlj0WOr9twYhPGiREkYccOLAhzL85TkE6kkWpasCOqS8ateu8Xxvx1tOKCkARPTgIF4JxdbXLi9oT8oXzDVk7Vd12KoblQbQuWES1TCAc5ZxHBBberQPSrLbwZG2n1jxXkSi8cERWYoUvE8mk0dPnkSSSL9k6YcESqIOOJ4KaRJw3QCxyB_SiTZzZKf2ORDBWzetwqmw",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": 1798664155.047401,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "csv",
+      "value": "2",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": 1833137755.047425,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "edgebucket",
+      "value": "ea1PexXFi7tsvsn4y2",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": 1833137755.047441,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1798577761854,\"i_b\":\"RbpJFFBblP65nNNsqqmzvS818JsQF9Amhr0JlVs6VM4\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1798577761854}",
+      "domain": "old.reddit.com",
+      "path": "/",
+      "expires": 1814129761,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session_tracker",
+      "value": "bhfcbohjaobqkpmfjm.0.1798577768968.Z0FBQUFBQnJOQjVvcTdhQ2dsNFhXclZpNWFqYzdrOGlrZFk2WUM1aFVmUVN1eFZBUk80cU1NZ2M1MURUeEZWR3J2RXJRMU01WlB5Yi1zVEw4bjhEVkVBa3ZJQ19TWXR5NUFOUzBzbnhpWXJZb2xYRlRyNzM0LUh6VXZMVGVoa0ZxMVZlN1hKQkd6RkM",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://old.reddit.com",
+      "localStorage": [
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwiza1UxFnVAVJ7xOHEeHUm7TaeY-RAwI-fZMWwiix6Rv2gmI338SMrDogtnkOugSBjtZklE_-cCeqHUYYUlZ-lqcobKLnMWmW5X_8LV-AjaXYf9ZKKis78fywZH"
+        },
+        {
+          "name": "time-before-unfocus",
+          "value": "7276.5"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "MTZxN3pxMjFqemg4NTM="
+        },
+        {
+          "name": "rc::f",
+          "value": "0aAMwerLfIsE_vxzbF4ecxXpLXsRvhM4ue9ohYGyORphQj_GoOBkzlKurYGu6PIzHuIhPiITI"
+        }
+      ]
+    }
+  ]
+}

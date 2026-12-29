@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-29T20:56:10Z",
+  "run_id": "52611445782",
+  "campaign_id": "sdc-500-20261229",
+  "active_sessions": 0,
+  "accounts": [
+    {
+      "platform": "reddit",
+      "handle": "lena_hoffmann88",
+      "display_name": "Lena Hoffmann",
+      "email": "lenahoffmann88@guerrillamailblock.com",
+      "email_type": "temp",
+      "email_provider": "guerrillamail",
+      "otp_verified": false,
+      "status": "blocked_captcha",
+      "reason": "captcha challenge on signup",
+      "vpn_location": "FastVPN-1",
+      "vpn_country": "DE",
+      "vpn_city": "Frankfurt am Main",
+      "vpn_ip": "216.131.114.40",
+      "vpn_fallback": false,
+      "avatar_uploaded": false,
+      "avatar_reason": "skipped: session not active (blocked_captcha)",
+      "bio_set": false,
+      "created_at": "2026-12-29T20:55:53Z",
+      "records_produced": 0
+    }
+  ]
+}
