@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:21:37Z",
-  "elapsed_sec": 2403,
+  "last_tick_at": "2026-12-29T21:24:21Z",
+  "elapsed_sec": 2567,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,9 +23,9 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 339,
+  "iterations": 362,
   "last_push_ok": true,
-  "last_push_at": "2026-12-29T21:18:35Z",
+  "last_push_at": "2026-12-29T21:21:39Z",
   "directive": {
     "worker": "charlie",
     "mode": "normal",
@@ -38,7 +38,7 @@
     },
     "priority_sources": [],
     "new_seeds": [],
-    "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
-    "updated_at": "2026-12-29T21:19:55Z"
+    "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
+    "updated_at": "2026-12-29T21:22:58Z"
   }
 }
