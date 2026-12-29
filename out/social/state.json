@@ -13,8 +13,8 @@
     "vpn_fallback": false
   },
   "node_pid": 3309,
-  "last_tick_at": "2026-12-29T21:00:53Z",
-  "elapsed_sec": 377,
+  "last_tick_at": "2026-12-29T21:01:28Z",
+  "elapsed_sec": 412,
   "records": 75,
   "by_category": {
     "living_fullz": 25,
@@ -24,5 +24,21 @@
   "node_alive": true,
   "node_exit": null,
   "errors": [],
-  "iterations": 1
+  "iterations": 6,
+  "directive": {
+    "worker": "social",
+    "mode": "normal",
+    "freeze": false,
+    "quota_targets": {
+      "giveaway_contact": 40,
+      "living_fullz": 20,
+      "target_value_usd": 720
+    },
+    "priority_sources": [],
+    "new_seeds": [],
+    "notes": "T+10 checkpoint: keep top-yield sources, drop low-yield after 5 errors; overlay-vpn retry on 403/429.",
+    "updated_at": "2026-12-29T20:58:16Z"
+  },
+  "last_push_ok": true,
+  "last_push_at": "2026-12-29T21:01:03Z"
 }
