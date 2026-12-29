@@ -1,2 +1,5 @@
-2026/12/29-20:55:53.234 d5f Creating DB /home/runner/work/stolen-data-crawl/stolen-data-crawl/out/social/social-out/sessions/reddit-profile/Default/Local Storage/leveldb since it was missing.
-2026/12/29-20:55:53.242 d5f Delete type=3 #1
+2026/12/29-21:21:14.745 ca1 Recovering log #3
+2026/12/29-21:21:14.745 ca1 Level-0 table #5: started
+2026/12/29-21:21:14.748 ca1 Level-0 table #5: 665 bytes OK
+2026/12/29-21:21:14.753 ca1 Delete type=3 #2
+2026/12/29-21:21:14.753 ca1 Delete type=0 #3

@@ -1,2 +1,5 @@
-2026/12/29-20:55:58.795 d57 Creating DB /home/runner/work/stolen-data-crawl/stolen-data-crawl/out/social/social-out/sessions/reddit-profile/Default/IndexedDB/https_old.reddit.com_0.indexeddb.leveldb since it was missing.
-2026/12/29-20:55:58.797 d57 Delete type=3 #1
+2026/12/29-21:21:18.739 ca8 Recovering log #3
+2026/12/29-21:21:18.739 ca8 Level-0 table #5: started
+2026/12/29-21:21:18.740 ca8 Level-0 table #5: 1647 bytes OK
+2026/12/29-21:21:18.742 ca8 Delete type=3 #2
+2026/12/29-21:21:18.742 ca8 Delete type=0 #3

@@ -2,10 +2,10 @@
   "cookies": [
     {
       "name": "_GRECAPTCHA",
-      "value": "09AKhCRwiVYcfW5g8m3GmwBrwidNA2S89GoXHkxqP3p9SL3qd1Lwq_86oZfuz7zujOTf0H00f1ghJ8E4etE-1IUqU",
+      "value": "09AKhCRwiJrzA1z9zVQXNotzFpGJdZUa6x1eey6lqLTmH6B1bhajiSeyjKvK6xDzb32oMAZJjax1jK5BQ3yb15AYk",
       "domain": "www.google.com",
       "path": "/recaptcha",
-      "expires": 1814129762.795274,
+      "expires": 1814131288.844741,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
@@ -19,16 +19,6 @@
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
-    },
-    {
-      "name": "csrf_token",
-      "value": "19ec525b167f4fc6f61caa071cd8df6a",
-      "domain": ".reddit.com",
-      "path": "/",
-      "expires": -1,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "Strict"
     },
     {
       "name": "token_v2",
@@ -61,18 +51,38 @@
       "sameSite": "Lax"
     },
     {
+      "name": "csrf_token",
+      "value": "1cc52d5b0815e7748ee220ae82eb3000",
+      "domain": ".reddit.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Strict"
+    },
+    {
       "name": "g_state",
-      "value": "{\"i_l\":0,\"i_ll\":1798577761854,\"i_b\":\"RbpJFFBblP65nNNsqqmzvS818JsQF9Amhr0JlVs6VM4\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1798577761854}",
+      "value": "{\"i_l\":0,\"i_ll\":1798579278741,\"i_b\":\"RbpJFFBblP65nNNsqqmzvS818JsQF9Amhr0JlVs6VM4\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1798579278741}",
       "domain": "old.reddit.com",
       "path": "/",
-      "expires": 1814129761,
+      "expires": 1814131278,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_state",
+      "value": "{\"i_l\":0,\"i_ll\":1798579281588,\"i_b\":\"BUCap6jHZgeyXpngjbh1t40mrOu7MSzWFpHLNzF1W1E\",\"i_e\":{\"enable_itp_optimization\":24},\"i_et\":1798579281588}",
+      "domain": "www.reddit.com",
+      "path": "/",
+      "expires": 1814131281,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
       "name": "session_tracker",
-      "value": "bhfcbohjaobqkpmfjm.0.1798577768968.Z0FBQUFBQnJOQjVvcTdhQ2dsNFhXclZpNWFqYzdrOGlrZFk2WUM1aFVmUVN1eFZBUk80cU1NZ2M1MURUeEZWR3J2RXJRMU01WlB5Yi1zVEw4bjhEVkVBa3ZJQ19TWXR5NUFOUzBzbnhpWXJZb2xYRlRyNzM0LUh6VXZMVGVoa0ZxMVZlN1hKQkd6RkM",
+      "value": "jncdejlmgrcqmpcchm.0.1798579292118.Z0FBQUFBQnJOQ1JjVmxHOV94YkRyeXI3VDVERU12UmNmVGhuY1VWVVIweUU1RnZkaE9XYlFQWkVmOWtsV19PSVhoQ1N4S0pYYXFhakdZbzNKZlhfaG1jWk84ZEQwSWg2b25HWjN6R2hfbjZyT2ZrNkp5UzJIS1l6RG1LT01yN0oydHdBUlR6T0xCVmw",
       "domain": ".reddit.com",
       "path": "/",
       "expires": -1,
@@ -83,6 +93,15 @@
   ],
   "origins": [
     {
+      "origin": "https://www.reddit.com",
+      "localStorage": [
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwhuiejaVqE4lVWIsbbWNOU_4uXl_ODDySqRDcl3pSw4QYty0FFYhsS8_wuKXtaiO3-5TdBNCWaERa27lq1GoQNZbjD20hGpIUussVr3FAMhzN1HW8JlIMTAvMUO"
+        }
+      ]
+    },
+    {
       "origin": "https://old.reddit.com",
       "localStorage": [
         {
@@ -90,8 +109,12 @@
           "value": "09AKhCRwiza1UxFnVAVJ7xOHEeHUm7TaeY-RAwI-fZMWwiix6Rv2gmI338SMrDogtnkOugSBjtZklE_-cCeqHUYYUlZ-lqcobKLnMWmW5X_8LV-AjaXYf9ZKKis78fywZH"
         },
         {
+          "name": "events-buffer-v3",
+          "value": "[[{\"source\":\"onboarding\",\"action\":\"view\",\"noun\":\"register_email\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278707,\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278707},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\",\"action_info\":{\"page_type\":\"register\",\"route_name\":\"register-standalone\"}},{\"source\":\"cookie_consent\",\"action\":\"show\",\"noun\":\"banner\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278710,\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278710},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\",\"action_info\":{\"page_type\":\"register\",\"route_name\":\"register-standalone\"}},{\"source\":\"auth_modal\",\"action\":\"view\",\"noun\":\"register_email\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278723,\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278723},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\",\"action_info\":{\"page_type\":\"register\",\"route_name\":\"register-standalone\"}},{\"source\":\"client\",\"action\":\"record\",\"noun\":\"platform_health\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278729,\"action_info\":{\"setting_value\":\"aDE6MzkzMA==\",\"reason\":\"djEucTEuaDEuYTEucjEubTEubjIuaTE=\",\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278729},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"client\",\"action\":\"record\",\"noun\":\"platform_health\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278733,\"action_info\":{\"setting_value\":\"cjE6eyJ2ZXJzaW9uIjoxLCJvdXRjb21lIjoiY29tcGxldGUiLCJ3ZWJkcml2ZXIiOiJzYW1lIiwicGx1Z2lucyI6InNhbWUiLCJsYW5ndWFnZXMiOiJzYW1lIiwidXNlckFnZW50RGF0YSI6InNhbWUiLCJwZXJtaXNzaW9uc1F1ZXJ5Ijoic2FtZSJ9\",\"reason\":\"djEucTEuaDEuYTEucjEubTEubjIuaTE=\",\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278734},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"client\",\"action\":\"record\",\"noun\":\"platform_health\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278737,\"action_info\":{\"setting_value\":\"aTE6eyJ2ZXJzaW9uIjoiaW50bC12MSIsIm91dGNvbWUiOiJjb21wbGV0ZSIsImJ1Y2tldCI6IjBiMCJ9\",\"reason\":\"djEucTEuaDEuYTEucjEubTEubjIuaTE=\",\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278737},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"client\",\"action\":\"record\",\"noun\":\"platform_health\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278737,\"action_info\":{\"setting_value\":\"bjI6eyJ2ZXJzaW9uIjoibmF2aWdhdG9yLWhhcmR3YXJlLXYxIiwib3V0Y29tZSI6ImNvbXBsZXRlIiwiYnVja2V0IjoiMjBkIn0=\",\"reason\":\"djEucTEuaDEuYTEucjEubTEubjIuaTE=\",\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278737},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"client\",\"action\":\"record\",\"noun\":\"platform_health\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579278752,\"action_info\":{\"setting_value\":\"YTE6d2ViZHJpdmVyX3NjcnViYmVkLHdlYmRyaXZlcl9kZXNjcmlwdG9yX3RhbXBlcix1YV9jbGllbnRfaGludHNfdmVyc2lvbl9taXNtYXRjaA==\",\"reason\":\"djEucTEuaDEuYTEucjEubTEubjIuaTE=\",\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579278753},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"authentication_flow\",\"action\":\"complete\",\"noun\":\"generate_usernames\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579279151,\"action_info\":{\"type\":\"signup\",\"success\":true,\"page_type\":\"register\",\"trigger_type\":\"auth-flow-register\",\"position\":1,\"route_name\":\"register-standalone\"},\"request_path\":\"/svc/shreddit/graphql\",\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579279151},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"authentication_flow\",\"action\":\"complete\",\"noun\":\"fetch_suggested_usernames\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579279152,\"action_info\":{\"type\":\"unknown\",\"success\":true,\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"client_journey_id\":\"bba117c8-b6ca-4112-bd2f-f70bd95c5092\",\"request_path\":\"/svc/shreddit/graphql\",\"auth_flow\":\"email_signup\",\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579279152},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"global\",\"action\":\"leave\",\"noun\":\"app\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579280096,\"action_info\":{\"trigger_type\":\"other\",\"page_type\":\"register\",\"route_name\":\"register-standalone\"},\"screenview_id\":\"08e7ce45-c841-43cf-a93d-1c195e6fd360\",\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579280096},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\"},{\"source\":\"global\",\"action\":\"leave\",\"noun\":\"screen\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579280096,\"screenview_id\":\"08e7ce45-c841-43cf-a93d-1c195e6fd360\",\"action_info\":{\"page_type\":\"register\",\"type\":\"leave\",\"route_name\":\"register-standalone\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\",\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579280096},\"canonical_url\":\"\"}},{\"source\":\"global\",\"action\":\"record\",\"noun\":\"user_time\",\"referrer\":{\"url\":\"\",\"domain\":\"\"},\"client_timestamp\":1798579280096,\"interval\":{\"duration_ms\":2831,\"time_type\":2,\"flush_reason\":2},\"screen\":{\"device_pixel_ratio\":1,\"width\":1280,\"height\":860,\"viewport_width\":1280,\"viewport_height\":860,\"instance_id\":\"4dac9c6c-5802-4820-9ca6-cdecb1b999a4\"},\"request\":{\"shreddit_client_timestamps\":{\"frontend_start_timestamp\":1798579280096},\"canonical_url\":\"\"},\"correlation_id\":\"7d277812-2002-45e0-9300-3044d9cdab85\",\"action_info\":{\"page_type\":\"register\",\"route_name\":\"register-standalone\"}}]]"
+        },
+        {
           "name": "time-before-unfocus",
-          "value": "7276.5"
+          "value": "5593.899999999994"
         }
       ]
     },
@@ -104,7 +127,7 @@
         },
         {
           "name": "rc::f",
-          "value": "0aAMwerLfIsE_vxzbF4ecxXpLXsRvhM4ue9ohYGyORphQj_GoOBkzlKurYGu6PIzHuIhPiITI"
+          "value": "0aAMwerLeQrr_I20nFBSOSMTdN0lBSSmF6PPfc9mhYunGzbCAQRYdMXi4ffa8DaJtto78qTXQ"
         }
       ]
     }

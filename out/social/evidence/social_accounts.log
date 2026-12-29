@@ -1,1 +1,13 @@
 [2026-12-29T21:20:19Z] waiting 45s for scheduled reddit
+[2026-12-29T21:21:10Z] VPN FastVPN-1 -> 69.16.145.202 DE health=ok
+[2026-12-29T21:21:12Z] mailbox mail.gw failed for reddit: fetch failed
+[2026-12-29T21:21:14Z] mailbox guerrillamail for reddit: lenahoffmann88@guerrillamailblock.com (attempt 1)
+[2026-12-29T21:21:14Z] reddit: mailbox lenahoffmann88@guerrillamailblock.com (guerrillamail) vpn=FastVPN-1 69.16.145.202
+[2026-12-29T21:21:40Z] reddit: status=blocked_captcha otp=false avatar=false reason=captcha challenge on signup
+[2026-12-29T21:21:40Z] waiting 45s for scheduled twitter
+[2026-12-29T21:22:31Z] VPN FastVPN-2 -> 216.131.116.180 GB health=ok
+[2026-12-29T21:22:33Z] mailbox mail.gw failed for twitter: fetch failed
+[2026-12-29T21:22:35Z] mailbox guerrillamail for twitter: danielwhitmoreuk@guerrillamailblock.com (attempt 1)
+[2026-12-29T21:22:35Z] twitter: mailbox danielwhitmoreuk@guerrillamailblock.com (guerrillamail) vpn=FastVPN-2 216.131.116.180
+[2026-12-29T21:22:58Z] twitter: status=blocked_other otp=false avatar=false reason=signup did not yield session cookie
+[2026-12-29T21:22:58Z] waiting 45s for scheduled instagram

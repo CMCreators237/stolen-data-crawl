@@ -1,2 +1,5 @@
-2026/12/29-20:55:58.067 d5d Creating DB /home/runner/work/stolen-data-crawl/stolen-data-crawl/out/social/social-out/sessions/reddit-profile/Default/Service Worker/Database since it was missing.
-2026/12/29-20:55:58.068 d5d Delete type=3 #1
+2026/12/29-21:21:14.754 ca8 Recovering log #3
+2026/12/29-21:21:14.754 ca8 Level-0 table #5: started
+2026/12/29-21:21:14.755 ca8 Level-0 table #5: 561 bytes OK
+2026/12/29-21:21:14.772 ca8 Delete type=3 #2
+2026/12/29-21:21:14.772 ca8 Delete type=0 #3

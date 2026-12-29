@@ -13,18 +13,18 @@
     "vpn_fallback": false
   },
   "node_pid": 3141,
-  "last_tick_at": "2026-12-29T21:20:19Z",
-  "elapsed_sec": 1543,
-  "records": 75,
+  "last_tick_at": "2026-12-29T21:23:27Z",
+  "elapsed_sec": 1731,
+  "records": 120,
   "by_category": {
-    "living_fullz": 25,
+    "living_fullz": 70,
     "giveaway_contact": 50
   },
-  "value_usd": 900.0,
+  "value_usd": 1800.0,
   "node_alive": true,
   "node_exit": null,
   "errors": [],
-  "iterations": 1,
+  "iterations": 2,
   "directive": {
     "worker": "social",
     "mode": "normal",
@@ -36,8 +36,8 @@
     },
     "priority_sources": [],
     "new_seeds": [],
-    "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-    "updated_at": "2026-12-29T21:04:18Z"
+    "notes": "T+30 checkpoint: prioritize secrets/deceased/fullz if behind; keep giveaway effort bounded.",
+    "updated_at": "2026-12-29T21:19:55Z"
   },
   "last_push_ok": true,
   "last_push_at": "2026-12-29T21:04:06Z"
