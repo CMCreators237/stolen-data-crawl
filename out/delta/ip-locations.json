@@ -1,5 +1,29 @@
 {
-  "locations": {},
+  "locations": {
+    "FastVPN-1": {
+      "label": "FastVPN-1",
+      "secret": "FASTVPN_1",
+      "expected_country": "DE",
+      "expected_city": "Frankfurt",
+      "assigned_worker": "delta",
+      "egress_ip": "216.131.114.136",
+      "geo": {
+        "ip": "216.131.114.136",
+        "city": "Frankfurt am Main",
+        "region": "Hesse",
+        "country": "DE",
+        "loc": "50.1137,8.7119",
+        "org": "AS62240 Clouvider Limited",
+        "postal": "60314",
+        "timezone": "Europe/Berlin",
+        "readme": "https://ipinfo.io/missingauth"
+      },
+      "health": "ok",
+      "vpn_fallback": false,
+      "connected_at": "2026-12-29T20:17:42Z",
+      "log_tail": "st_gw result: via 10.1.0.1 dev eth0\n2026-12-29 20:17:40 TUN/TAP device tun0 opened\n2026-12-29 20:17:40 tun/tap device [tun0] opened\n2026-12-29 20:17:40 net_iface_mtu_set: mtu 1500 for tun0\n2026-12-29 20:17:40 net_iface_up: set tun0 up\n2026-12-29 20:17:40 net_addr_v4_add: 172.21.89.203/23 dev tun0\n2026-12-29 20:17:40 /usr/libexec/openvpn/dns-updown\nsetting DNS using resolvconf\n2026-12-29 20:17:40 dns up command exited with status 0\n2026-12-29 20:17:40 net_route_v4_add: 216.131.114.135/32 via 10.1.0.1 dev [NULL] table 0 metric -1\n2026-12-29 20:17:40 net_route_v4_add: 0.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 20:17:40 net_route_v4_add: 128.0.0.0/1 via 172.21.88.1 dev [NULL] table 0 metric -1\n2026-12-29 20:17:40 Initialization Sequence Completed\n2026-12-29 20:17:40 Data Channel: cipher 'AES-256-GCM', peer-id: 1, compression: 'stub'\n2026-12-29 20:17:40 Timers: ping 20, ping-restart 40\n2026-12-29 20:17:40 Protocol options: protocol-flags cc-exit tls-ekm dyn-tls-crypt\n"
+    }
+  },
   "assignments": [
     {
       "worker": "delta",
@@ -8,6 +32,13 @@
       "country": "US",
       "vpn_fallback": true,
       "at": "2026-12-29T19:58:10Z"
+    },
+    {
+      "worker": "delta",
+      "location": "FastVPN-1",
+      "egress_ip": "216.131.114.136",
+      "country": "DE",
+      "at": "2026-12-29T20:17:42Z"
     }
   ],
   "vpn_fallback": true
