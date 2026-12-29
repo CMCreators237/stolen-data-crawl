@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29T21:29:08Z",
+  "updated_at": "2026-12-29T21:29:25Z",
   "campaign_id": "sdc-500-20261229",
   "t0_epoch": 1798576889.0,
-  "elapsed_sec": 2859,
-  "elapsed_min": 47.6,
-  "total_raw": 858,
+  "elapsed_sec": 2876,
+  "elapsed_min": 47.9,
+  "total_raw": 883,
   "total_unique_selected": 500,
-  "total_value_usd": 17977.0,
-  "selected_value_usd": 9862.0,
+  "total_value_usd": 18523.0,
+  "selected_value_usd": 9660.0,
   "raw_by_category": {
-    "credential_log": 146,
-    "high_value_secret": 136,
+    "credential_log": 164,
+    "high_value_secret": 143,
     "living_fullz": 246,
     "giveaway_contact": 175,
     "deceased_identity": 155
   },
   "available_by_category": {
-    "high_value_secret": 104,
+    "high_value_secret": 111,
     "deceased_identity": 136,
     "living_fullz": 198,
-    "credential_log": 111,
+    "credential_log": 129,
     "giveaway_contact": 114
   },
   "selected_by_category": {
     "deceased_identity": 120,
     "living_fullz": 120,
-    "credential_log": 111,
+    "credential_log": 120,
     "giveaway_contact": 100,
     "high_value_secret": 40
   },
   "per_worker": {
     "alpha": {
-      "raw": 134,
-      "value": 3064.0,
+      "raw": 159,
+      "value": 3610.0,
       "categories": {
-        "credential_log": 67,
-        "high_value_secret": 37,
+        "credential_log": 85,
+        "high_value_secret": 44,
         "living_fullz": 30
       }
     },
@@ -93,7 +93,20 @@
         "country": "DE",
         "health": "ok",
         "vpn_fallback": false
-      }
+      },
+      "gh_query_index": 0,
+      "gh_page": 2,
+      "last_tick_at": "2026-12-29T21:28:23Z",
+      "elapsed_sec": 2769,
+      "records": 134,
+      "by_category": {
+        "credential_log": 67,
+        "high_value_secret": 37,
+        "living_fullz": 30
+      },
+      "value_usd": 3064.0,
+      "errors": [],
+      "iterations": 1
     },
     "bravo": {
       "worker": "bravo",
@@ -247,15 +260,15 @@
         "health": "ok",
         "vpn_fallback": false
       },
-      "last_tick_at": "2026-12-29T21:26:06Z",
-      "elapsed_min": 44.6,
-      "total_raw": 818,
+      "last_tick_at": "2026-12-29T21:29:08Z",
+      "elapsed_min": 47.6,
+      "total_raw": 858,
       "selected": 500,
       "selected_value_usd": 9862.0,
       "raw_by_category": {
-        "credential_log": 145,
-        "high_value_secret": 112,
-        "living_fullz": 231,
+        "credential_log": 146,
+        "high_value_secret": 136,
+        "living_fullz": 246,
         "giveaway_contact": 175,
         "deceased_identity": 155
       },
@@ -266,15 +279,15 @@
   "heartbeats": {
     "alpha": {
       "worker": "alpha",
-      "updated_at": "2026-12-29T21:28:08Z",
-      "elapsed_sec": 2793,
-      "records": 119,
+      "updated_at": "2026-12-29T21:28:23Z",
+      "elapsed_sec": 2769,
+      "records": 134,
       "by_category": {
         "credential_log": 67,
         "high_value_secret": 37,
-        "living_fullz": 15
+        "living_fullz": 30
       },
-      "value_usd": 2764.0,
+      "value_usd": 3064.0,
       "vpn": {
         "label": "FastVPN-1",
         "egress_ip": "216.131.114.118",
@@ -346,8 +359,8 @@
     },
     "delta": {
       "worker": "delta",
-      "updated_at": "2026-12-29T21:26:06Z",
-      "elapsed_min": 44.6,
+      "updated_at": "2026-12-29T21:29:08Z",
+      "elapsed_min": 47.6,
       "selected": 500,
       "value_usd": 9862.0,
       "finalized": false,
@@ -356,7 +369,7 @@
     }
   },
   "gap_to_500": 0,
-  "gap_to_10k": 138.0,
+  "gap_to_10k": 340.0,
   "directives": {
     "alpha": {
       "worker": "alpha",
@@ -371,7 +384,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-      "updated_at": "2026-12-29T21:29:08Z"
+      "updated_at": "2026-12-29T21:29:25Z"
     },
     "bravo": {
       "worker": "bravo",
@@ -386,7 +399,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-      "updated_at": "2026-12-29T21:29:08Z"
+      "updated_at": "2026-12-29T21:29:25Z"
     },
     "charlie": {
       "worker": "charlie",
@@ -401,7 +414,7 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-      "updated_at": "2026-12-29T21:29:08Z"
+      "updated_at": "2026-12-29T21:29:25Z"
     },
     "social": {
       "worker": "social",
@@ -415,13 +428,13 @@
       "priority_sources": [],
       "new_seeds": [],
       "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-      "updated_at": "2026-12-29T21:29:08Z"
+      "updated_at": "2026-12-29T21:29:25Z"
     },
     "delta": {
       "worker": "delta",
       "mode": "normal",
       "freeze": false,
-      "updated_at": "2026-12-29T21:29:08Z",
+      "updated_at": "2026-12-29T21:29:25Z",
       "notes": "Monitor/finalize: merge w/alpha,w/bravo,w/charlie,w/social + out/delta."
     }
   }

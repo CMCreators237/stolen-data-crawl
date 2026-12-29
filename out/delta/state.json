@@ -13,14 +13,14 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:29:08Z",
-  "elapsed_min": 47.6,
-  "total_raw": 858,
+  "last_tick_at": "2026-12-29T21:29:25Z",
+  "elapsed_min": 47.9,
+  "total_raw": 883,
   "selected": 500,
-  "selected_value_usd": 9862.0,
+  "selected_value_usd": 9660.0,
   "raw_by_category": {
-    "credential_log": 146,
-    "high_value_secret": 136,
+    "credential_log": 164,
+    "high_value_secret": 143,
     "living_fullz": 246,
     "giveaway_contact": 175,
     "deceased_identity": 155
