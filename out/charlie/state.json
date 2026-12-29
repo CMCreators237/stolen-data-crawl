@@ -13,8 +13,8 @@
     "health": "ok",
     "vpn_fallback": false
   },
-  "last_tick_at": "2026-12-29T21:12:24Z",
-  "elapsed_sec": 1850,
+  "last_tick_at": "2026-12-29T21:15:14Z",
+  "elapsed_sec": 2020,
   "records": 185,
   "by_category": {
     "giveaway_contact": 25,
@@ -23,9 +23,9 @@
   },
   "value_usd": 4075.0,
   "errors": [],
-  "iterations": 261,
+  "iterations": 285,
   "last_push_ok": true,
-  "last_push_at": "2026-12-29T21:09:21Z",
+  "last_push_at": "2026-12-29T21:12:25Z",
   "directive": {
     "worker": "charlie",
     "mode": "normal",
@@ -39,6 +39,6 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+20 checkpoint: push records; prioritize known high-yield seeds (Alpha .env/secrets, Bravo pastes/telegram/giveaways, Charlie Wikidata).",
-    "updated_at": "2026-12-29T21:07:27Z"
+    "updated_at": "2026-12-29T21:10:36Z"
   }
 }
