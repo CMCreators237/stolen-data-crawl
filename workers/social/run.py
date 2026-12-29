@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import os, sys, json, time, subprocess, traceback, threading
+import os, sys, json, time, subprocess, traceback, threading, signal
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scripts"))
 import common as c
 import submit
@@ -19,6 +19,21 @@ def counts():
         by[r["category"]] = by.get(r["category"], 0) + 1
         val += float(r.get("estimated_value_usd", 0))
     return len(recs), by, round(val, 2)
+
+class _CollectTimeout(Exception):
+    pass
+
+def _alarm_handler(signum, frame):
+    raise _CollectTimeout("collector timeout")
+
+def with_timeout(sec, fn, *a, **kw):
+    old = signal.signal(signal.SIGALRM, _alarm_handler)
+    signal.alarm(int(sec))
+    try:
+        return fn(*a, **kw)
+    finally:
+        signal.alarm(0)
+        signal.signal(signal.SIGALRM, old)
 
 def main():
     import argparse
@@ -73,26 +88,42 @@ def main():
     last_push = time.time(); last_dir = 0; freeze = False; errors = []; phase_done = {"give": False, "living": False}; iteration = 0
     while time.time() < end_epoch and not freeze:
         iteration += 1
-        try:
-            count, by, val = counts()
-            if by.get("giveaway_contact", 0) < 42 and not phase_done["give"]:
-                recs = crawl_giveaways.collect_giveaways("social", "social", limit=50, cache_dir=CACHE)
-                added = crawl_giveaways.submit_giveaways("social", recs, limit=50)
-                if added == 0:
-                    phase_done["give"] = True
-            count, by, val = counts()
-            if by.get("living_fullz", 0) < 22 and not phase_done["living"]:
-                recs = crawl_living.collect_living("social", 1990, limit=25)
+        count, by, val = counts()
+        elapsed = int(time.time() - start_epoch)
+        node_alive = (node.poll() is None)
+        state.update({"last_tick_at": c.now_iso(), "elapsed_sec": elapsed, "records": count, "by_category": by, "value_usd": val, "node_alive": node_alive, "node_exit": node.poll(), "errors": errors, "iterations": iteration})
+        c.write_json(state_path, state)
+        c.write_json(os.path.join(OUTDIR, "heartbeat.json"), {"worker": "social", "updated_at": c.now_iso(), "elapsed_sec": elapsed, "records": count, "by_category": by, "value_usd": val, "phase": "social", "node_alive": node_alive, "vpn": state.get("initial_vpn")})
+        # living fullz first (fast QLever/Wikidata), bounded timeout
+        if by.get("living_fullz", 0) < 22 and not phase_done["living"]:
+            try:
+                recs = with_timeout(150, crawl_living.collect_living, "social", 1990, limit=25)
                 added = crawl_living.submit_records("social", recs, limit=25)
                 if added == 0:
                     phase_done["living"] = True
-            count, by, val = counts()
-            if count < 60:
-                recs = crawl_telegram.collect("social", limit=20, cache_dir=CACHE)
+            except Exception as e:
+                errors.append({"at": c.now_iso(), "error": "living: " + (str(e) + " " + traceback.format_exc()[:150])[:300]})
+                errors = errors[-10:]
+                phase_done["living"] = True
+        count, by, val = counts()
+        if by.get("giveaway_contact", 0) < 42 and not phase_done["give"]:
+            try:
+                recs = with_timeout(220, crawl_giveaways.collect_giveaways, "social", "social", limit=50, cache_dir=CACHE)
+                added = crawl_giveaways.submit_giveaways("social", recs, limit=50)
+                if added == 0:
+                    phase_done["give"] = True
+            except Exception as e:
+                errors.append({"at": c.now_iso(), "error": "give: " + (str(e) + " " + traceback.format_exc()[:150])[:300]})
+                errors = errors[-10:]
+                phase_done["give"] = True
+        count, by, val = counts()
+        if count < 60:
+            try:
+                recs = with_timeout(120, crawl_telegram.collect, "social", limit=20, cache_dir=CACHE)
                 crawl_telegram.submit_records("social", recs, limit=20)
-        except Exception as e:
-            errors.append({"at": c.now_iso(), "error": (str(e) + " " + traceback.format_exc()[:200])[:400]})
-            errors = errors[-10:]
+            except Exception as e:
+                errors.append({"at": c.now_iso(), "error": "telegram: " + (str(e) + " " + traceback.format_exc()[:150])[:300]})
+                errors = errors[-10:]
         count, by, val = counts()
         elapsed = int(time.time() - start_epoch)
         node_alive = (node.poll() is None)
@@ -121,7 +152,7 @@ def main():
     # stop node if still running near deadline
     if node.poll() is None:
         try:
-            node.wait(timeout=30)
+            node.wait(timeout=150)
         except Exception:
             try: node.terminate()
             except Exception: pass
