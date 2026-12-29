@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:27:09Z",
+  "generated_at": "2026-12-29T21:28:48Z",
   "run_id": "52615248528",
   "campaign_id": "sdc-500-20261229",
   "active_sessions": 0,
@@ -107,6 +107,27 @@
       "avatar_reason": "skipped: session not active (blocked_phone)",
       "bio_set": false,
       "created_at": "2026-12-29T21:26:58Z",
+      "records_produced": 0
+    },
+    {
+      "platform": "tiktok",
+      "handle": "ethanbrooks_us",
+      "display_name": "Ethan Brooks",
+      "email": "ethanbrooksus@guerrillamailblock.com",
+      "email_type": "temp",
+      "email_provider": "guerrillamail",
+      "otp_verified": false,
+      "status": "email_unverified",
+      "reason": "OTP not received/confirmed within poll window",
+      "vpn_location": "FastVPN-3",
+      "vpn_country": "US",
+      "vpn_city": "New York City",
+      "vpn_ip": "216.131.83.8",
+      "vpn_fallback": false,
+      "avatar_uploaded": false,
+      "avatar_reason": "skipped: session not active (email_unverified)",
+      "bio_set": false,
+      "created_at": "2026-12-29T21:27:17Z",
       "records_produced": 0
     }
   ]

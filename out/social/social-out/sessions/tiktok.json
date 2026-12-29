@@ -1,0 +1,173 @@
+{
+  "cookies": [
+    {
+      "name": "tt_csrf_token",
+      "value": "0jP9hpV4-CArnLXegZyE31Nsu-iujJg5khTk",
+      "domain": ".tiktok.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "tiktok_webapp_theme_source",
+      "value": "auto",
+      "domain": ".www.tiktok.com",
+      "path": "/",
+      "expires": 1824499642,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "tiktok_webapp_theme",
+      "value": "light",
+      "domain": ".www.tiktok.com",
+      "path": "/",
+      "expires": 1824499642,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ttwid",
+      "value": "1%7CbP5qhGilr27lWVJHv5hvDQ6mFvHzSMFZFdZ0IhlFoMo%7C1798579642%7Ca2b2ea0ac7a7cf4917ca41203b3f8711e6c2c34a4dda38cb2b46bce348fbcd2c",
+      "domain": ".tiktok.com",
+      "path": "/",
+      "expires": 1830115642.594426,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "msToken",
+      "value": "jfNO6OdQqiAtdw5HCHXYM9CY-b9N5Op-K_CemhF9iPpuLTQwPpbwSO8pX6r8Kspdi4XCNwHdIv-ewehGRAtr-lwTW4uAr9QjnTsrpXL0cwCvI1rLaR4W",
+      "domain": ".tiktok.com",
+      "path": "/",
+      "expires": 1799443643.507193,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "msToken",
+      "value": "FoibPqEXVL8uvHJm0RW54bLVcy6Hg0S65YEXL3uu6-EDdkBH1lhqxp01VTj2BeiouCK2bnxt8bCdnQLfGLbicmg9fNJDtmoR0kD5o7hkwNTjjdy2waxAzS6T-1jobY6--egR6OVVCP7KHwsqgjnpCqhVXLH7",
+      "domain": ".tiktokw.us",
+      "path": "/",
+      "expires": 1799443646.543532,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "msToken",
+      "value": "FoibPqEXVL8uvHJm0RW54bLVcy6Hg0S65YEXL3uu6-EDdkBH1lhqxp01VTj2BeiouCK2bnxt8bCdnQLfGLbicmg9fNJDtmoR0kD5o7hkwNTjjdy2waxAzS6T-1jobY6--egR6OVVCP7KHwsqgjnpCqhVXLH7",
+      "domain": "www.tiktok.com",
+      "path": "/",
+      "expires": 1806355646,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.tiktok.com",
+      "localStorage": [
+        {
+          "name": "__tea_cache_first_1988",
+          "value": "1"
+        },
+        {
+          "name": "SLARDARwebmssdk",
+          "value": "JTdCJTIydXNlcklkJTIyOiUyMjdiNmFhMTc4LTcyYmEtNGUyMC1iMDRmLTU5NmQ0OTNmMTg4NSUyMiwlMjJkZXZpY2VJZCUyMjolMjJiMTNkMzQxZi01NDVjLTQ5MzYtOTNmMC1iOGIwNWQyNGEwYWYlMjIsJTIyZXhwaXJlcyUyMjoxODA2MzU1NjQyNjI0JTdE"
+        },
+        {
+          "name": "SLARDARpns_cookie_banner_slardar",
+          "value": "JTdCJTIydXNlcklkJTIyOiUyMmIwOWQwMjE0LWRiZjQtNDJkYy1hZWRlLTA2YjEzMWFjY2Q0OCUyMiwlMjJkZXZpY2VJZCUyMjolMjIxM2Q2ZjMwZS0yMDY2LTQ0ZWItOWFiMS04N2FhOWU0MTk1OGUlMjIsJTIyZXhwaXJlcyUyMjoxODA2MzU1NjQyODA2JTdE"
+        },
+        {
+          "name": "xmst",
+          "value": "FoibPqEXVL8uvHJm0RW54bLVcy6Hg0S65YEXL3uu6-EDdkBH1lhqxp01VTj2BeiouCK2bnxt8bCdnQLfGLbicmg9fNJDtmoR0kD5o7hkwNTjjdy2waxAzS6T-1jobY6--egR6OVVCP7KHwsqgjnpCqhVXLH7"
+        },
+        {
+          "name": "__tea_sdk_ab_version_1988",
+          "value": "{\"data\":{\"can_show_podcast_page\":{\"val\":false,\"vid\":\"121374463\"},\"cr_blocking_popup\":{\"val\":true,\"vid\":\"121468990\"},\"creation_use_zti\":{\"val\":true,\"vid\":\"121439635\"},\"csi_tabs_fe_fallback\":{\"val\":{\"events\":{\"E_COMMERCE\":{\"SINGLE_TAB\":{\"forYou\":\"E-commerce\",\"inspirationType\":\"ecom\",\"pageTab\":\"E-commerce\",\"tooltip_token_type\":\"ecommerce_bubble\",\"trending\":\"all\"}},\"FOR_YOU\":{\"ALL\":{\"forYou\":\"all\",\"pageTab\":\"For you\",\"trending\":\"all\"},\"CONTENT_GAP\":{\"forYou\":\"Content gap\",\"pageTab\":\"Content gap\",\"tooltip_token_type\":\"content_gap_bubble\",\"trending\":\"all\"},\"E_COMMERCE\":{\"forYou\":\"E-commerce\",\"inspirationType\":\"ecom\",\"pageTab\":\"E-commerce\",\"tooltip_token_type\":\"ecommerce_bubble\",\"trending\":\"all\"},\"LIFESTYLE\":{\"forYou\":\"Lifestyle\",\"pageTab\":\"Lifestyle\",\"tooltip_token_type\":\"poi_bubble\",\"trending\":\"all\"},\"SEARCHES_BY_FOLLOWERS\":{\"forYou\":\"Searches by followers\",\"pageTab\":\"Followers Searched\",\"trending\":\"all\"}},\"GAMING_LEVEL1\":{\"SINGLE_TAB\":{\"forYou\":\"all\",\"pageTab\":\"gaming_single\",\"tooltip_token_type\":\"gaming_single_bubble\",\"trending\":\"all\"}},\"LIFESTYLE\":{\"SINGLE_TAB\":{\"forYou\":\"Lifestyle\",\"pageTab\":\"Lifestyle\",\"tooltip_token_type\":\"poi_bubble\",\"trending\":\"all\"}},\"TRENDING\":{\"ALL\":{\"forYou\":\"all\",\"pageTab\":\"Trending\",\"trending\":\"all\"},\"CHALLENGES\":{\"forYou\":\"all\",\"pageTab\":\"trending_viral_activities\",\"trending\":\"trending_viral_activities\"},\"EFFECTS\":{\"forYou\":\"all\",\"pageTab\":\"trending_effects\",\"trending\":\"trending_effects\"},\"EVENTS\":{\"forYou\":\"all\",\"pageTab\":\"trending_events\",\"trending\":\"trending_events\"},\"FASHION\":{\"forYou\":\"all\",\"pageTab\":\"Fashion\",\"trending\":\"Fashion\"},\"FOOD\":{\"forYou\":\"all\",\"pageTab\":\"Food\",\"trending\":\"Food\"},\"GAMING\":{\"forYou\":\"all\",\"pageTab\":\"Gaming\",\"trending\":\"Gaming\"},\"HASHTAGS\":{\"forYou\":\"all\",\"pageTab\":\"trending_hashtags\",\"trending\":\"trending_hashtags\"},\"LOCAL_TRENDS\":{\"forYou\":\"all\",\"pageTab\":\"Local trends\",\"trending\":\"Local trends\"},\"SCIENCE\":{\"forYou\":\"all\",\"pageTab\":\"Science\",\"trending\":\"Science\"},\"SOUNDS\":{\"forYou\":\"all\",\"pageTab\":\"trending_sounds\",\"trending\":\"trending_sounds\"},\"SPORTS\":{\"forYou\":\"all\",\"pageTab\":\"Sports\",\"trending\":\"Sports\"},\"TEMPLATES\":{\"forYou\":\"all\",\"pageTab\":\"trending_templates\",\"trending\":\"trending_templates\"},\"TOPICS\":{\"forYou\":\"all\",\"pageTab\":\"trending_topic\",\"trending\":\"trending_topic\"},\"TOURISM\":{\"forYou\":\"all\",\"pageTab\":\"Tourism\",\"trending\":\"Tourism\"}}},\"fallbackTabs\":[{\"channel_key\":\"FOR_YOU\",\"channel_starling_key\":\"suggested\",\"tabs\":[{\"enable_user_set_language\":true,\"endpoint\":\"comprehensive\",\"key\":\"ALL\",\"query_key\":\"all\",\"refresh\":\"enable\",\"starling_key\":\"all\"},{\"enable_user_set_language\":true,\"endpoint\":\"comprehensive\",\"key\":\"CONTENT_GAP\",\"query_key\":\"content_gap\",\"refresh\":\"enable\",\"starling_key\":\"content_gap\",\"tooltip\":{\"tooltip_content_starling\":\"content_gap_tooltip\",\"tooltip_show\":\"click\"}},{\"endpoint\":\"comprehensive\",\"key\":\"SEARCHES_BY_FOLLOWERS\",\"query_key\":\"follower_searched\",\"refresh\":\"enable\",\"starling_key\":\"searches_by_followers\"}]},{\"channel_key\":\"TRENDING\",\"channel_starling_key\":\"trending\",\"tabs\":[{\"endpoint\":\"trending\",\"key\":\"ALL\",\"query_key\":\"all\",\"refresh\":\"enable\",\"starling_key\":\"all\"},{\"endpoint\":\"trending\",\"key\":\"FASHION\",\"query_key\":\"Fashion\",\"refresh\":\"enable\",\"starling_key\":\"fashion\"},{\"endpoint\":\"trending\",\"key\":\"FOOD\",\"query_key\":\"Food\",\"refresh\":\"enable\",\"starling_key\":\"food\"},{\"endpoint\":\"trending\",\"key\":\"SPORTS\",\"query_key\":\"Sports\",\"refresh\":\"enable\",\"starling_key\":\"sports\"},{\"endpoint\":\"trending\",\"key\":\"TOURISM\",\"query_key\":\"Tourism\",\"refresh\":\"enable\",\"starling_key\":\"tourism\"},{\"endpoint\":\"trending\",\"key\":\"GAMING\",\"query_key\":\"Gaming\",\"refresh\":\"enable\",\"starling_key\":\"gaming\"},{\"endpoint\":\"trending\",\"key\":\"SCIENCE\",\"query_key\":\"Science\",\"refresh\":\"enable\",\"starling_key\":\"science\"}]}]},\"vid\":\"121749182\"},\"data_selection\":{\"val\":{\"enable\":true},\"vid\":\"121433650\"},\"data_selection_eu\":{\"val\":{\"enable\":false},\"vid\":\"121404359\"},\"dsr_onestand_config_v1\":{\"val\":false,\"vid\":\"122775750\"},\"dyd_drill\":{\"val\":{\"enable\":false},\"vid\":\"121497414\"},\"enable_new_web_deletion_and_deactivation\":{\"val\":true,\"vid\":\"122349556\"},\"enable_new_web_deletion_and_deactivation_experience\":{\"val\":false,\"vid\":\"122221973\"},\"expanded_data_types\":{\"val\":{\"enable\":true},\"vid\":\"122122240\"},\"facebook_login_reauthentication\":{\"val\":{\"vid\":\"v2\"},\"vid\":\"121351166\"},\"improved_selfie\":{\"val\":{\"enable\":true},\"vid\":\"121811500\"},\"is_deletion_pipo\":{\"val\":{\"enable\":true},\"vid\":\"121960941\"},\"is_new_precheck_api\":{\"val\":false,\"vid\":\"122780352\"},\"is_new_softblock\":{\"val\":false,\"vid\":\"122774852\"},\"is_prioritized\":{\"val\":{\"enable\":true},\"vid\":\"122122244\"},\"is_short_description\":{\"val\":false,\"vid\":\"122774848\"},\"is_v0_ui_expanded\":{\"val\":{\"enable\":false},\"vid\":\"122122243\"},\"live_bean_emoji_comment_enable\":{\"val\":true,\"vid\":\"121844502\"},\"live_chat_other_animate_downgrade\":{\"val\":{\"vid\":\"v1\"},\"vid\":\"121701813\"},\"no_default_selection\":{\"val\":{\"enable\":false},\"vid\":\"122122242\"},\"tiktok-zti-crypto\":{\"val\":\"0.1.11\",\"vid\":\"121487028\"},\"tt_ecom\":{\"val\":{\"enable_category_nav\":true,\"is_new_pdp\":true,\"shouldJumpH5Pay\":1},\"vid\":\"122809469\"},\"universal_popup_webapp_new_style_whitelist\":{\"val\":{\"v1_pc_banner_businesses\":[\"test_v1_long_content_one_button\",\"test_v1_one_button\",\"test_v1_no_title\",\"test_v1_no_title_long_body\",\"eea_dpc_pp_202511\"],\"v2_pop_businesses\":[\"test_pop_one_button\",\"test_pop_three_buttons\",\"test_pop_bullet_points\",\"test_pop_mixed_three\",\"test_pop_mixed_long\",\"test_pop_no_title\",\"test_pop_internal_webview\",\"test_pop_no_buttons\",\"tos_pp_2027_eea\",\"tos_pp_2027_brca\",\"tos_pp_2027_row\"]},\"vid\":\"123277860\"},\"videoEmbedIterationsPlayer\":{\"val\":{\"autoplayOnShow\":true,\"useControllableProgressBar\":false},\"vid\":\"121331973\"},\"video_embed_iterations\":{\"val\":{\"show_description_on_player\":false,\"show_description_only_on_interaction\":false,\"use_mobile_ratio_on_pc\":true,\"use_new_CTA_text\":true},\"vid\":\"120811592\"},\"video_embed_user_flow\":{\"val\":{\"should_redirect_to_download_page\":false},\"vid\":\"120810756\"},\"zti_package_version\":{\"val\":{\"eu\":\"1.0.0.37\",\"oci\":\"2.0.0.40\",\"sg\":\"1.0.0.37\",\"va\":\"1.0.0.37\"},\"vid\":\"121885509\"}},\"uuid\":\"7724840716359452173\",\"timestamp\":1798579642605,\"ab_version_multilink\":[],\"ab_ext_version\":[],\"ab_version\":[]}"
+        },
+        {
+          "name": "HYBRID_SLARDAR_WEBtiktok_pns_web_runtime",
+          "value": "{\"userId\":\"a71e934a-61e3-42e6-bc31-82384c3cca22\",\"deviceId\":\"56a549c8-d819-40ef-989e-185bcc344285\"}"
+        },
+        {
+          "name": "__tea_cache_tokens_1988",
+          "value": "{\"web_id\":\"7724840726269838861\",\"user_unique_id\":\"7724840716359452173\",\"timestamp\":1798579642703,\"_type_\":\"default\"}"
+        },
+        {
+          "name": "LOCAL_IS_EFFECTIVE",
+          "value": "0"
+        },
+        {
+          "name": "ppf_eligibility_v2",
+          "value": "[{\"decision_code\":\"0\",\"id_value\":\"account_control\",\"is_eligible\":true,\"source\":\"ppf\"}]"
+        },
+        {
+          "name": "__tea_cache_tokens_345918",
+          "value": "{\"web_id\":\"7724840725376730637\",\"user_unique_id\":\"7724840725376730637\",\"timestamp\":1798579642699,\"_type_\":\"default\"}"
+        },
+        {
+          "name": "__tea_cache_tokens_1992",
+          "value": "{\"web_id\":\"1141213815314134749\",\"user_unique_id\":\"7724840716359452173\",\"timestamp\":1798579642533,\"_type_\":\"default\"}"
+        },
+        {
+          "name": "xmsi",
+          "value": "2"
+        },
+        {
+          "name": "SLARDARpns_communication_service",
+          "value": "JTdCJTIydXNlcklkJTIyOiUyMjljMzhkYTAzLTQyYmQtNDA1OC1hNTBkLTkwMDY3YTIxMGQwZiUyMiwlMjJkZXZpY2VJZCUyMjolMjIwYWRiMGU1YS1hODk4LTQyMTItOTQyYy05NjU2YWZiYzU1ZTclMjIsJTIyZXhwaXJlcyUyMjoxODA2MzU1NjQyNjA0JTdE"
+        },
+        {
+          "name": "f_s_1",
+          "value": "{\"12/29/2026\":{\"7724840716359452173\":{\"session_last_update_time\":1798579647627,\"stay_duration\":0.12,\"session_cnt\":1,\"os\":\"linux\",\"browser_brand\":\"chrome\",\"screen_resolution\":1100800,\"screen_orientation\":1,\"cpu_core_number\":4,\"network_downlink\":10,\"network_rtt\":0,\"network_speed_effective_type\":\"4g\",\"region\":\"US\",\"launch_mode\":\"direct\",\"landing_page\":\"login\",\"language_system\":\"en-us\",\"language_app\":\"en\",\"timezone\":-6,\"time_of_day_landing\":15,\"day_of_week\":2,\"is_local_daytime\":1,\"is_login\":0,\"max_touch_points\":0,\"ret_acc\":1,\"page_view\":2,\"login_page_view\":2,\"slardar_perf_fcp_acc\":2.21,\"slardar_perf_fcp_cnt\":2,\"slardar_perf_lcp_acc\":2.3,\"slardar_perf_lcp_cnt\":2}}}"
+        },
+        {
+          "name": "__tea_cache_first_1992",
+          "value": "1"
+        },
+        {
+          "name": "PUMBAA_FREQ",
+          "value": "{\"AbsoluteOrientationSensor\":2,\"Accelerometer\":2,\"addEventListener('devicemotion')\":0.01,\"addEventListener('deviceorientation')\":0.01,\"addEventListener('deviceorientationabsolute')\":0.1,\"addEventListener('MozOrientation')\":2,\"document.addEventListener('copy')\":0,\"document.addEventListener('cut')\":0,\"document.addEventListener('paste')\":0,\"navigator.geolocation.clearWatch\":2,\"document.cookie\":0,\"navigator.credentials.create\":0,\"CookieStore.delete\":0,\"document.execCommand('cut')\":0,\"document.execCommand('copy')\":2,\"document.execCommand('paste')\":2,\"CookieStore.get\":0,\"navigator.credentials.get\":0,\"CookieStore.getAll\":0,\"navigator.getBattery\":0,\"navigator.geolocation.getCurrentPosition\":2,\"navigator.mediaDevices.getDisplayMedia\":2,\"navigator.mediaDevices.getUserMedia\":2,\"navigator.getUserMedia\":2,\"GravitySensor\":2,\"Gyroscope\":2,\"LinearAccelerationSensor\":2,\"Magnetometer\":2,\"navigator.mozGetUserMedia\":2,\"navigator.mozNotification\":2,\"navigator.mozVibrate\":2,\"navigator.msVibrate\":2,\"Notification\":2,\"ondevicemotion\":0,\"ondeviceorientation\":2,\"ondeviceorientationabsolute\":2,\"open\":0,\"OrientationSensor\":0,\"PaymentRequest\":0,\"navigator.clipboard.read\":0,\"navigator.clipboard.readText\":2,\"document.referrer\":0.0001,\"RelativeOrientationSensor\":2,\"RTCPeerConnection\":0,\"screen\":0,\"CookieStore.set\":0,\"navigator.share\":0,\"navigator.userAgent\":0,\"navigator.vibrate\":2,\"navigator.geolocation.watchPosition\":2,\"navigator.webkitGetUserMedia\":2,\"webkitNotification\":2,\"navigator.webkitVibrate\":2,\"WebSocket\":0,\"navigator.clipboard.write\":0,\"navigator.clipboard.writeText\":2,\"network_ga\":2}"
+        },
+        {
+          "name": "ttwid",
+          "value": "7724840716359452173"
+        },
+        {
+          "name": "SLARDARtiktok_webapp_login",
+          "value": "JTdCJTIydXNlcklkJTIyOiUyMjc3MjQ4NDA3MTYzNTk0NTIxNzMlMjIsJTIyZGV2aWNlSWQlMjI6JTIyODg1NDk4ZTAtNTJkNS00YzYxLWFhYjktYzNiYzA4NjBlMTM0JTIyLCUyMmV4cGlyZXMlMjI6MTgwNjM1NTY0MjU0MiU3RA=="
+        },
+        {
+          "name": "__tea_cache_first_345918",
+          "value": "1"
+        },
+        {
+          "name": "SLARDARucenter_tiktok_zti_sdk",
+          "value": "JTdCJTIydXNlcklkJTIyOiUyMjc3MjQ4NDA3MTYzNTk0NTIxNzMlMjIsJTIyZGV2aWNlSWQlMjI6JTIyZWMxMjRiMTMtNjEzNC00NmEwLTg5OGItYjcwM2U1Y2VjNTUxJTIyLCUyMmV4cGlyZXMlMjI6MTgwNjM1NTY0Mjc0NyU3RA=="
+        },
+        {
+          "name": "msToken",
+          "value": "FoibPqEXVL8uvHJm0RW54bLVcy6Hg0S65YEXL3uu6-EDdkBH1lhqxp01VTj2BeiouCK2bnxt8bCdnQLfGLbicmg9fNJDtmoR0kD5o7hkwNTjjdy2waxAzS6T-1jobY6--egR6OVVCP7KHwsqgjnpCqhVXLH7"
+        },
+        {
+          "name": "security-sdk/s_sdk_crypt_sdk",
+          "value": "{\"data\":\"{\\\"ec_privateKey\\\":\\\"-----BEGIN PRIVATE KEY-----\\\\r\\\\nMIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgxvg1NI6wMvA48rAU\\\\r\\\\nM4FlVhryHoNSWEBsxN081MpPUr+hRANCAAQK/aFOKUHrSsc96/ZAQaANcEaEu4bs\\\\r\\\\nDMlytJsR4yb51HK16Vdzn4+MD3VrPvuaRSKz9lHhMsEGTJYmBl6TAOox\\\\r\\\\n-----END PRIVATE KEY-----\\\\r\\\\n\\\",\\\"ec_publicKey\\\":\\\"-----BEGIN PUBLIC KEY-----\\\\r\\\\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAECv2hTilB60rHPev2QEGgDXBGhLuG\\\\r\\\\n7AzJcrSbEeMm+dRytelXc5+PjA91az77mkUis/ZR4TLBBkyWJgZekwDqMQ==\\\\r\\\\n-----END PUBLIC KEY-----\\\\r\\\\n\\\",\\\"ec_csr\\\":\\\"\\\"}\"}"
+        },
+        {
+          "name": "SLARDARpns_consent_system",
+          "value": "JTdCJTIydXNlcklkJTIyOiUyMmEzM2JmM2Y0LTY1ZjUtNGQzYy1hODY1LWU2MTUwOTU3M2Y0YyUyMiwlMjJkZXZpY2VJZCUyMjolMjI1M2VhYzIwYS05Mjk5LTRmM2ItYTBmNy1kZDc4NDliMjhhNjYlMjIsJTIyZXhwaXJlcyUyMjoxODA2MzU1NjQyODI1JTdE"
+        }
+      ]
+    }
+  ]
+}

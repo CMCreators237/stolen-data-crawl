@@ -31,3 +31,5 @@
 [2026-12-29T21:27:16Z] mailbox mail.gw failed for tiktok: fetch failed
 [2026-12-29T21:27:17Z] mailbox guerrillamail for tiktok: ethanbrooksus@guerrillamailblock.com (attempt 1)
 [2026-12-29T21:27:17Z] tiktok: mailbox ethanbrooksus@guerrillamailblock.com (guerrillamail) vpn=FastVPN-3 216.131.83.8
+[2026-12-29T21:28:48Z] tiktok: status=email_unverified otp=false avatar=false reason=OTP not received/confirmed within poll window
+[2026-12-29T21:28:48Z] social_accounts done: reddit=blocked_captcha, twitter=blocked_other, instagram=blocked_other, facebook=blocked_other, telegram=blocked_phone, tiktok=email_unverified
