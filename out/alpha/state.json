@@ -39,6 +39,8 @@
     "priority_sources": [],
     "new_seeds": [],
     "notes": "T+40 checkpoint: Delta gapfill active; workers focus on remaining quota gaps and flush evidence.",
-    "updated_at": "2026-12-29T21:26:06Z"
-  }
+    "updated_at": "2026-12-29T21:29:25Z"
+  },
+  "last_push_ok": true,
+  "last_push_at": "2026-12-29T21:31:43Z"
 }
